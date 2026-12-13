@@ -1,0 +1,5 @@
+﻿protocole;methode;origine;management_fee.rate_pct;nominal;management_fee.basis;management_fee.day_count;vl_schedule.frequency;moyenne;prospectus_entiers;n_docs;secondes
+E1;regex;code_v3;1.0;1.0;1.0;0.917;1.0;0.983;0.917;12;0.0
+E1;v3_hybride;code_v3;1.0;1.0;1.0;0.917;1.0;0.983;0.917;12;3.2
+E1;hf_llm;hugging_face;1.0;1.0;0.5;0.917;1.0;0.883;0.5;12;0.0
+E1;llm_retenu;code_v4 (retenue);1.0;1.0;0.667;1.0;1.0;0.933;0.667;12;11.8

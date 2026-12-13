@@ -1,0 +1,8 @@
+.venv/
+cache/
+modeles/
+__pycache__/
+.DS_Store
+registre_regles/
+dataset_genere/
+dataset_test/

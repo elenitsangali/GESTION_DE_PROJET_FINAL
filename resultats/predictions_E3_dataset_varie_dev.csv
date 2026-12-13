@@ -1,0 +1,201 @@
+﻿protocole;methode;origine;doc;champ;attendu;predit;correct;phrase_source
+E3;llm_retenu;code_v4 (retenue);varie:cas_0001;management_fee.rate_pct;2.65;2.65;1;"Sablons Investissement perçoit annuellement 2,65 % de l'Assiette de Calcul ; ces frais sont calculés au prorata du nombre de jours calendaires rapporté à 365."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0001;nominal;10000.0;10000.0;1;La valeur liquidative est établie tous les trois mois. Lors de la constitution du fonds, une part vaut 10 000 €.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0001;management_fee.basis;initial_nav_x_units;initial_nav_x_units;1;Assiette de Calcul : le capital souscrit, soit le nombre de parts émises multiplié par leur valeur d'origine.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0001;management_fee.day_count;365;365;1;"Sablons Investissement perçoit annuellement 2,65 % de l'Assiette de Calcul ; ces frais sont calculés au prorata du nombre de jours calendaires rapporté à 365."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0001;vl_schedule.frequency;quarterly;quarterly;1;La valeur liquidative est établie tous les trois mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0002;management_fee.rate_pct;0.7;0.7;1;Taux annuel : 0,70 %
+E3;llm_retenu;code_v4 (retenue);varie:cas_0002;nominal;500.0;500.0;1;Parts : A2 - valeur d'origine 500 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0002;management_fee.basis;prev_nav_plus_subscriptions;prev_nav_plus_subscriptions;1;Base de calcul : l'actif net d'ouverture de la période, souscriptions nouvelles incluses
+E3;llm_retenu;code_v4 (retenue);varie:cas_0002;management_fee.day_count;365;365;1;Décompte : sur la base d'une année de 365 jours
+E3;llm_retenu;code_v4 (retenue);varie:cas_0002;vl_schedule.frequency;semiannual;semiannual;1;Valorisation • Périodicité : semestrielle (30/06 et 31/12)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0003;management_fee.rate_pct;0.92;0.92;1;Les frais de constitution, prélevés une seule fois, sont plafonnés à 0.92 % du montant total des souscriptions.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0003;nominal;10000.0;;0;
+E3;llm_retenu;code_v4 (retenue);varie:cas_0003;management_fee.basis;nav_before_period_fees;initial_nav_x_units;0;Les frais de constitution, prélevés une seule fois, sont plafonnés à 0,56 DOCUMENT D'INFORMATIONS CLÉS - SLP % du montant total des souscriptions.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0003;management_fee.day_count;365;365;1;Les frais de constitution, prélevés une seule fois, sont plafonnés à 0.92 % du montant total des souscriptions.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0003;vl_schedule.frequency;monthly;monthly;1;Les frais de constitution, prélevés une seule fois, sont plafonnés à 0.92 % du montant total des souscriptions.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0004;management_fee.rate_pct;0.89;0.89;1;Chaque année, Lanterne Capital prélève 0,89 pour cent pour gérer le fonds.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0004;nominal;20.0;20.0;1;Les parts sont émises à un prix initial de 20 euros chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0004;management_fee.basis;prev_nav_plus_subscriptions;prev_nav_plus_subscriptions;1;auquel s'ajoutent les capitaux souscrits depuis lors, sur une base ACT/360.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0004;management_fee.day_count;360;360;1;Le pourcentage s'applique à l'actif net constaté lors de la précédente valorisation, auquel s'ajoutent les capitaux souscrits depuis lors, sur une base ACT/360.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0004;vl_schedule.frequency;semiannual;quarterly;0;La valeur liquidative est établie deux fois l'an, aux 30 juin et 31 décembre.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0005;management_fee.rate_pct;0.52;0.52;1;"Pour sa gestion, Cassini Gestion reçoit 0,52 pour cent par an, calculés sur la valorisation des parts existantes sur la base de la dernière valeur liquidative arrêtée ; le décompte se fait à chaque valorisation."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0005;nominal;50.0;50.0;1;Lors de la constitution du fonds, une part vaut cinquante (50) euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0005;management_fee.basis;last_nav_x_units;last_nav_x_units;1;calculés sur la valorisation des parts existantes sur la base de la dernière valeur liquidative arrêtée
+E3;llm_retenu;code_v4 (retenue);varie:cas_0005;management_fee.day_count;;;1;Les parts sont valorisées douze fois par an, en fin de mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0005;vl_schedule.frequency;monthly;monthly;1;Les parts sont valorisées douze fois par an, en fin de mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0006;management_fee.rate_pct;1.24;1.24;1;La société de gestion perçoit une rémunération annuelle de 1,24 pour cent nets de toutes taxes.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0006;nominal;5000.0;5000.0;1;Les parts sont émises à un prix initial de 5 000 € chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0006;management_fee.basis;average_nav;average_nav;1;La rémunération est assise sur la moyenne de l'actif net observé en début et en fin de période.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0006;management_fee.day_count;365;365;1;Elle est provisionnée à chaque valorisation, au prorata du nombre de jours calendaires rapporté à 365, et payée trimestriellement à terme échu.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0006;vl_schedule.frequency;daily;daily;1;Les parts sont valorisées quotidiennement.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0007;management_fee.rate_pct;2.0;2.0;1;Taux annuel : 2.00%
+E3;llm_retenu;code_v4 (retenue);varie:cas_0007;nominal;10000.0;10000.0;1;valeur d'origine 10 000,00 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0007;management_fee.basis;last_nav_x_units;last_nav_x_units;1;la valorisation des parts existantes sur la base de la dernière valeur liquidative arrêtée
+E3;llm_retenu;code_v4 (retenue);varie:cas_0007;management_fee.day_count;365;365;1;Décompte : sur la base d'une année de 365 jours
+E3;llm_retenu;code_v4 (retenue);varie:cas_0007;vl_schedule.frequency;weekly;weekly;1;Valorisation • Périodicité : hebdomadaire (vendredi)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0008;management_fee.rate_pct;2.9;2.9;1;Frais de gestion annuels 2,90 % (soit 2 virgule 90 pour cent) HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0008;nominal;500.0;500.0;1;Valeur d'origine de la part 500 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0008;management_fee.basis;nav_before_period_fees;nav_before_period_fees;1;Assiette des frais de gestion actif net avant frais de la période
+E3;llm_retenu;code_v4 (retenue);varie:cas_0008;management_fee.day_count;;;1;Décompte des frais prorata temporis
+E3;llm_retenu;code_v4 (retenue);varie:cas_0008;vl_schedule.frequency;quarterly;quarterly;1;Périodicité de la valeur liquidative Trimestrielle
+E3;llm_retenu;code_v4 (retenue);varie:cas_0009;management_fee.rate_pct;0.82;0.82;1;Frais de gestion annuels 0.82%
+E3;llm_retenu;code_v4 (retenue);varie:cas_0009;nominal;1000.0;1000.0;1;Valeur d'origine de la part 1 000,00 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0009;management_fee.basis;last_nav_x_units;last_nav_x_units;1;parts en circulation × VL précédente
+E3;llm_retenu;code_v4 (retenue);varie:cas_0009;management_fee.day_count;;;1;Décompte des frais prorata temporis
+E3;llm_retenu;code_v4 (retenue);varie:cas_0009;vl_schedule.frequency;semimonthly;semimonthly;1;Périodicité de la valeur liquidative Bimensuelle (15 et fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0010;management_fee.rate_pct;1.7;1.7;1;La société de gestion perçoit une rémunération annuelle de 1.70% HT.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0010;nominal;250.0;250.0;1;La valeur d'origine de chaque part est de 250 euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0010;management_fee.basis;nav_before_period_fees;nav_before_period_fees;1;Cette rémunération est assise sur l'actif net brut de frais à la date de valorisation.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0010;management_fee.day_count;;;1;Elle est provisionnée à chaque valorisation, prorata temporis.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0010;vl_schedule.frequency;daily;daily;1;Les parts sont valorisées quotidiennement.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0011;management_fee.rate_pct;2.1;2.1;1;Frais de gestion annuels 2,10 % HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0011;nominal;100.0;100.0;1;Valeur d'origine de la part cent (100) euros
+E3;llm_retenu;code_v4 (retenue);varie:cas_0011;management_fee.basis;current_nav_x_units;current_nav_x_units;1;VL du jour × nombre de parts
+E3;llm_retenu;code_v4 (retenue);varie:cas_0011;management_fee.day_count;30/360;30/360;1;Décompte des frais 30/360
+E3;llm_retenu;code_v4 (retenue);varie:cas_0011;vl_schedule.frequency;monthly;monthly;1;Périodicité de la valeur liquidative Mensuelle (fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0012;management_fee.rate_pct;0.7;0.7;1;La société de gestion perçoit une rémunération annuelle de 0,70 % nets de toutes taxes.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0012;nominal;50.0;50.0;1;Les parts sont émises à un prix initial de 50 euros chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0012;management_fee.basis;current_nav_x_units;current_nav_x_units;1;La rémunération est assise sur le nombre de parts en circulation multiplié par la valeur liquidative établie à la date de calcul.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0012;management_fee.day_count;;;1;Elle est communiquée à tout porteur qui en fait la demande.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0012;vl_schedule.frequency;weekly;monthly;0;Une lettre d'information trimestrielle est envoyée aux porteurs.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0013;management_fee.rate_pct;0.77;0.77;1;Taux annuel : 0,77 % TTC
+E3;llm_retenu;code_v4 (retenue);varie:cas_0013;nominal;1000.0;1000.0;1;Parts : A2 – valeur d'origine 1 000 euros
+E3;llm_retenu;code_v4 (retenue);varie:cas_0013;management_fee.basis;initial_nav_x_units;initial_nav_x_units;1;le nombre de parts émises multiplié par leur valeur d'origine
+E3;llm_retenu;code_v4 (retenue);varie:cas_0013;management_fee.day_count;;;1;Décompte : prorata temporis
+E3;llm_retenu;code_v4 (retenue);varie:cas_0013;vl_schedule.frequency;semiannual;quarterly;0;La valorisation intervient à la clôture de chaque semestre civil.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0014;management_fee.rate_pct;2.2;2.2;1;2.20% nets de toutes taxes
+E3;llm_retenu;code_v4 (retenue);varie:cas_0014;nominal;20.0;20.0;1;valeur d'origine de la part vingt (20) euros
+E3;llm_retenu;code_v4 (retenue);varie:cas_0014;management_fee.basis;average_nav;nav_before_period_fees;0;Assiette des frais de gestion actif net moyen de la période
+E3;llm_retenu;code_v4 (retenue);varie:cas_0014;management_fee.day_count;365;365;1;Décompte des frais Exact/365
+E3;llm_retenu;code_v4 (retenue);varie:cas_0014;vl_schedule.frequency;monthly;monthly;1;Périodicité de la valeur liquidative Mensuelle (fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0015;management_fee.rate_pct;1.54;1.54;1;"Pour sa gestion, Sablons Investissement reçoit 1.54% HT par an, calculés sur l'actif net constaté lors de la précédente valorisation, auquel s'ajoutent les capitaux souscrits depuis lors ; le décompte se fait sur une base ACT/360."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0015;nominal;500.0;500.0;1;Lors de la constitution du fonds, une part vaut 500 euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0015;management_fee.basis;prev_nav_plus_subscriptions;nav_before_period_fees;0;calculés sur l'actif net constaté lors de la précédente valorisation
+E3;llm_retenu;code_v4 (retenue);varie:cas_0015;management_fee.day_count;360;360;1;"Pour sa gestion, Sablons Investissement reçoit 1.54% HT par an, calculés sur l'actif net constaté lors de la précédente valorisation, auquel s'ajoutent les capitaux souscrits depuis lors ; le décompte se fait sur une base ACT/360."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0015;vl_schedule.frequency;monthly;monthly;1;La valeur des parts est déterminée mensuellement.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0016;management_fee.rate_pct;1.75;1.75;1;Chaque année, Montsoscis Gestion prélève 1,75 % TTC pour gérer le fonds.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0016;nominal;150.0;150.0;1;Lors de la constitution du fonds, une part vaut EUR 150.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0016;management_fee.basis;last_nav_x_units;current_nav_x_units;0;Chaque année, Montsoscis Gestion prélève 1,75 % TTC pour gérer le fonds.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0016;management_fee.day_count;30/360;;0;Chaque année, Montsoscis Gestion prélève 1,75 % TTC pour gérer le fonds.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0016;vl_schedule.frequency;monthly;monthly;1;La valeur liquidative est arrêtée le dernier jour calendaire de chaque mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0017;management_fee.rate_pct;0.83;0.83;1;Frais de gestion annuels 0,83 % HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0017;nominal;250.0;250.0;1;Valeur d'origine de la part 250 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0017;management_fee.basis;average_nav;average_nav;1;Assiette des frais de gestion moyenne début / fin de période de l'actif net
+E3;llm_retenu;code_v4 (retenue);varie:cas_0017;management_fee.day_count;;;1;Décompte des frais prorata temporis
+E3;llm_retenu;code_v4 (retenue);varie:cas_0017;vl_schedule.frequency;annual;annual;1;Périodicité de la valeur liquidative Annuelle (31/12)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0018;management_fee.rate_pct;1.41;1.41;1;Taux annuel : 1,41 % HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0018;nominal;10.0;10.0;1;valeur d'origine 10,00 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0018;management_fee.basis;average_nav;average_nav;1;Base de calcul : l'encours moyen du fonds sur la période considérée
+E3;llm_retenu;code_v4 (retenue);varie:cas_0018;management_fee.day_count;360;360;1;Décompte : au prorata du nombre de jours réels, l'année comptant 360 jours
+E3;llm_retenu;code_v4 (retenue);varie:cas_0018;vl_schedule.frequency;monthly;monthly;1;Périodicité : mensuelle (fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0019;management_fee.rate_pct;1.38;1.38;1;"Rivoli Asset Management perçoit annuellement 1,38 % de l'Assiette de Calcul ; ces frais sont calculés sur une base ACT/360."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0019;nominal;10000.0;10000.0;1;Les parts sont émises à un prix initial de 10 000 € chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0019;management_fee.basis;prev_nav_plus_subscriptions;prev_nav_plus_subscriptions;1;Assiette de Calcul : l'actif net d'ouverture de la période, souscriptions nouvelles incluses.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0019;management_fee.day_count;360;360;1;"Rivoli Asset Management perçoit annuellement 1,38 % de l'Assiette de Calcul ; ces frais sont calculés sur une base ACT/360."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0019;vl_schedule.frequency;annual;annual;1;La valeur liquidative est établie une fois par an, à la date de clôture de l'exercice.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0020;management_fee.rate_pct;2.08;2.08;1;La société de gestion perçoit une rémunération annuelle de 2,08 % HT.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0020;nominal;5000.0;5000.0;1;Les parts sont émises à un prix initial de EUR 5 000 chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0020;management_fee.basis;nav_before_period_fees;prev_nav_plus_subscriptions;0;Cette rémunération est assise sur la valeur des actifs nets à la date de calcul, hors frais courus sur la période.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0020;management_fee.day_count;360;360;1;Elle est provisionnée à chaque valorisation, sur une base ACT/360, et payée trimestriellement à terme échu.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0020;vl_schedule.frequency;daily;daily;1;Les parts sont valorisées quotidiennement.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0021;management_fee.rate_pct;1.8;1.8;1;180 points de base
+E3;llm_retenu;code_v4 (retenue);varie:cas_0021;nominal;50.0;50.0;1;50,00 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0021;management_fee.basis;nav_before_period_fees;average_nav;0;Le total des frais annuels moyens (TEAM) supportés par le porteur ne pourra excéder 3,30 %.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0021;management_fee.day_count;365;365;1;Exact/365
+E3;llm_retenu;code_v4 (retenue);varie:cas_0021;vl_schedule.frequency;monthly;monthly;1;Mensuelle (fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0022;management_fee.rate_pct;0.7;0.7;1;"Lanterne Capital perçoit annuellement 0,70 pour cent de l'Assiette de Calcul ; ces frais sont calculés au prorata de la durée écoulée."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0022;nominal;10000.0;10000.0;1;La valeur d'origine de chaque part est de dix mille (10 000) euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0022;management_fee.basis;nav_before_period_fees;nav_before_period_fees;1;"l'Assiette de Calcul ; ces frais sont calculés au prorata de la durée écoulée."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0022;management_fee.day_count;;;1;La valeur liquidative est établie une fois par an, à la date de clôture de l'exercice.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0022;vl_schedule.frequency;annual;annual;1;La valeur liquidative est établie une fois par an, à la date de clôture de l'exercice.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0023;management_fee.rate_pct;0.9;0.9;1;La société de gestion perçoit une rémunération annuelle de 0,90 % TTC.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0023;nominal;10.0;10.0;1;Les parts sont émises à un prix initial de dix (10) euros chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0023;management_fee.basis;last_nav_x_units;last_nav_x_units;1;La rémunération est assise sur la valorisation des parts existantes sur la base de la dernière valeur liquidative arrêtée.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0023;management_fee.day_count;30/360;30/360;1;Elle est provisionnée à chaque valorisation, sur une base 30E/360, chaque mois comptant trente jours, et payée trimestriellement à terme échu.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0023;vl_schedule.frequency;weekly;monthly;0;La valorisation intervient chaque vendredi, ou le jour ouvré qui le précise, et elle est communiquée à tout porteur qui en fait la demande.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0024;management_fee.rate_pct;2.55;2.55;1;Chaque année, Montsoscis Gestion prélève 2.55% TTC pour gérer le fonds.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0024;nominal;1000.0;1000.0;1;Les parts sont émises à un prix initial de mille (1 000) euros chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0024;management_fee.basis;average_nav;current_nav_x_units;0;Le pourcentage s'applique à l'encours moyen du fonds sur la période considérée, selon la convention 30/360.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0024;management_fee.day_count;30/360;;0;Le pourcentage s'applique à l'encours moyen du fonds sur la période considérée, selon la convention 30/360.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0024;vl_schedule.frequency;quarterly;quarterly;1;La valeur liquidative est établie tous les trois mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0025;management_fee.rate_pct;0.5;1.62;0;Le total des frais annuels moyens (TFAM) supportés par le porteur ne pourra excéder 1,62 %.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0025;nominal;10000.0;10000.0;1;Les parts sont émises à un prix initial de 10 000 euros chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0025;management_fee.basis;prev_nav_plus_subscriptions;prev_nav_plus_subscriptions;1;Les frais de fonctionnement (dépositaire, commissaire aux comptes, délégataire comptable) sont estimés à 0,17 % par an de l'actif net.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0025;management_fee.day_count;;;1;La valeur liquidative est établie une fois par an, à la date de clôture de l'exercice.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0025;vl_schedule.frequency;annual;annual;1;La valeur liquidative est établie une fois par an, à la date de clôture de l'exercice.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0026;management_fee.rate_pct;2.94;2.94;1;Taux annuel : 2,94 % (soit 2 virgule 94 pour cent) HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0026;nominal;5000.0;5000.0;1;valeur d'origine cinq mille (5 000) euros
+E3;llm_retenu;code_v4 (retenue);varie:cas_0026;management_fee.basis;current_nav_x_units;current_nav_x_units;1;le nombre de parts en circulation multiplié par la valeur liquidative établie à la date de calcul
+E3;llm_retenu;code_v4 (retenue);varie:cas_0026;management_fee.day_count;;;1;Décompte : au prorata de la durée écoulée
+E3;llm_retenu;code_v4 (retenue);varie:cas_0026;vl_schedule.frequency;quarterly;quarterly;1;Valorisation • Périodicité : trimestrielle
+E3;llm_retenu;code_v4 (retenue);varie:cas_0027;management_fee.rate_pct;2.4;2.4;1;La société de gestion perçoit une rémunération annuelle de 2.40% TTC.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0027;nominal;250.0;250.0;1;Les parts sont émises à un prix initial de 250 euros chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0027;management_fee.basis;prev_nav_plus_subscriptions;prev_nav_plus_subscriptions;1;La rémunération est assise sur l'actif net d'ouverture de la période, souscriptions nouvelles incluses.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0027;management_fee.day_count;360;360;1;Elle est provisionnée à chaque valorisation, sur une base ACT/360, et payée trimestriellement à terme échu.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0027;vl_schedule.frequency;quarterly;quarterly;1;La valeur des parts est déterminée quatre fois par an, aux 31 mars, 30 juin, 30 septembre et 31 décembre.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0028;management_fee.rate_pct;3.08;3.08;1;La société de gestion perçoit une rémunération annuelle de 3,08 pour cent TTC.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0028;nominal;500.0;500.0;1;La valeur d'origine de chaque part est de 500 euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0028;management_fee.basis;prev_nav_plus_subscriptions;prev_nav_plus_subscriptions;1;Cette rémunération est assise sur l'actif net d'ouverture de la période, souscriptions nouvelles incluses.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0028;management_fee.day_count;365;365;1;Elle est provisionnée à chaque valorisation, au prorata du nombre de jours calendaires rapporté à 365, et payée trimestriellement à terme échu.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0028;vl_schedule.frequency;monthly;monthly;1;La valeur des parts est déterminée mensuellement.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0029;management_fee.rate_pct;0.6;0.6;1;Taux annuel : 0.60%
+E3;llm_retenu;code_v4 (retenue);varie:cas_0029;nominal;1000.0;1000.0;1;valeur d'origine 1 000 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0029;management_fee.basis;last_nav_x_units;last_nav_x_units;1;l'encours de parts évalué à la valeur liquidative antérieure
+E3;llm_retenu;code_v4 (retenue);varie:cas_0029;management_fee.day_count;;;1;Décompte : prorata temporis
+E3;llm_retenu;code_v4 (retenue);varie:cas_0029;vl_schedule.frequency;monthly;monthly;1;Périodicité : mensuelle (fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0030;management_fee.rate_pct;2.94;2.94;1;Taux annuel : 2,94 % HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0030;nominal;10000.0;10000.0;1;Parts : B – valeur d'origine 10 000 €
+E3;llm_retenu;code_v4 (retenue);varie:cas_0030;management_fee.basis;nav_before_period_fees;nav_before_period_fees;1;la valeur des actifs nets à la date de calcul, hors frais courus sur la période
+E3;llm_retenu;code_v4 (retenue);varie:cas_0030;management_fee.day_count;;;1;Décompte : à chaque valorisation
+E3;llm_retenu;code_v4 (retenue);varie:cas_0030;vl_schedule.frequency;monthly;monthly;1;Valorisation • Périodicité : mensuelle (fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0031;management_fee.rate_pct;1.6;1.6;1;Frais de gestion annuels 1,60 pour cent HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0031;nominal;10.0;10.0;1;Valeur d'origine de la part 10 euros
+E3;llm_retenu;code_v4 (retenue);varie:cas_0031;management_fee.basis;initial_nav_x_units;initial_nav_x_units;1;assiette des frais de gestion valeur d'origine × nombre de parts
+E3;llm_retenu;code_v4 (retenue);varie:cas_0031;management_fee.day_count;;;1;Décompte des frais prorata temporis
+E3;llm_retenu;code_v4 (retenue);varie:cas_0031;vl_schedule.frequency;semimonthly;semimonthly;1;Périodicité de la valeur liquidative Bimensuelle (15 et fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0032;management_fee.rate_pct;1.26;1.26;1;1,26 % nets de toutes taxes s frais de gestion VL de la date de calcul × parts en circulation nctionnement 0,07 % par an des frais prorata temporis rée (maximum) 5 % imal 2,32 %
+E3;llm_retenu;code_v4 (retenue);varie:cas_0032;nominal;1000.0;1000.0;1;1 000 € n minimale 100 000 € de la valeur liquidative Annuelle (31/12)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0032;management_fee.basis;current_nav_x_units;current_nav_x_units;1;VL de la date de calcul × parts en circulation
+E3;llm_retenu;code_v4 (retenue);varie:cas_0032;management_fee.day_count;;;1;Le total des frais annuels moyens (TFAM) supportés par le porteur ne pourra excéder 2,32 %.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0032;vl_schedule.frequency;annual;annual;1;Les comptes du fonds sont arrêtés annuellement et certifiés par le commissaire aux comptes.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0033;management_fee.rate_pct;2.1;2.1;1;Taux annuel : 2,10 % HT
+E3;llm_retenu;code_v4 (retenue);varie:cas_0033;nominal;100.0;;0;
+E3;llm_retenu;code_v4 (retenue);varie:cas_0033;management_fee.basis;average_nav;average_nav;1;la demi-somme de l'actif net d'ouverture et de l'actif net de clôture de la période
+E3;llm_retenu;code_v4 (retenue);varie:cas_0033;management_fee.day_count;360;360;1;Décompte : selon la convention Exact /360
+E3;llm_retenu;code_v4 (retenue);varie:cas_0033;vl_schedule.frequency;quarterly;quarterly;1;Périodicité : trimestrielle
+E3;llm_retenu;code_v4 (retenue);varie:cas_0034;management_fee.rate_pct;1.79;1.79;1;La rémunération de Cassini Gestion est égale à 1,79 % TTC l'an de l'Assiette de Calcul, décomptée selon la convention Exact/360.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0034;nominal;100.0;100.0;1;Les parts sont émises à un prix initial de 100 € chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0034;management_fee.basis;prev_nav_plus_subscriptions;initial_nav_x_units;0;l'Assiette de Calcul
+E3;llm_retenu;code_v4 (retenue);varie:cas_0034;management_fee.day_count;360;360;1;La rémunération de Cassini Gestion est égale à 1,79 % TTC l'an de l'Assiette de Calcul, décomptée selon la convention Exact/360.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0034;vl_schedule.frequency;quarterly;quarterly;1;La valorisation a lieu à chaque fin de trimestre civil.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0035;management_fee.rate_pct;2.16;2.16;1;Taux annuel : 2,16 % (soit 2 virgule 16 pour cent) nets de toutes taxes
+E3;llm_retenu;code_v4 (retenue);varie:cas_0035;nominal;1000.0;1000.0;1;Parts : B - valeur d'origine 1.000 euros
+E3;llm_retenu;code_v4 (retenue);varie:cas_0035;management_fee.basis;nav_before_period_fees;nav_before_period_fees;1;Base de calcul : l'actif net brut de frais à la date de valorisation
+E3;llm_retenu;code_v4 (retenue);varie:cas_0035;management_fee.day_count;360;360;1;Décompte : au prorata du nombre de jours réels, l'année comptant 360 jours
+E3;llm_retenu;code_v4 (retenue);varie:cas_0035;vl_schedule.frequency;monthly;monthly;1;Valorisation • Périodicité : mensuelle (fin de mois)
+E3;llm_retenu;code_v4 (retenue);varie:cas_0036;management_fee.rate_pct;1.33;1.33;1;Les frais de gestion nets de toutes taxes sont de 1,33 % annuels.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0036;nominal;1000.0;1000.0;1;La valeur d'origine / nominale / initiale des parts est de 1 000 euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0036;management_fee.basis;last_nav_x_units;prev_nav_plus_subscriptions;0;Les frais de gestion sont calculés sur l'actif net précédent augmenté des souscriptions / apports de la période.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0036;management_fee.day_count;365;365;1;Le décompte du prorata des frais est effectué sur 365 jours.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0036;vl_schedule.frequency;quarterly;quarterly;1;La valeur liquidative est calculée trimestrielle.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0037;management_fee.rate_pct;2.2;2.2;1;Chaque année, Sablons Investissement prélève 2,20 % HT pour gérer le fonds.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0037;nominal;5000.0;5000.0;1;La valeur d'origine de chaque part est de 5 000 euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0037;management_fee.basis;initial_nav_x_units;initial_nav_x_units;1;Ce pourcentage s'applique à le montant des souscriptions libérées, évalué à la valeur d'origine des parts, au prorata du nombre de jours calendaires rapporté à 365.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0037;management_fee.day_count;365;365;1;Chaque année, Sablons Investissement prélève 2,20 % HT pour gérer le fonds. Ce pourcentage s'applique à le montant des souscriptions libérées, évalué à la valeur d'origine des parts, au prorata du nombre de jours calendaires rapporté à 365.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0037;vl_schedule.frequency;monthly;monthly;1;Les parts sont valorisées douze fois par an, en fin de mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0038;management_fee.rate_pct;2.34;2.34;1;La rémunération de Rivoli Asset Management est égale à 2,34 % HT l'an de l'Assiette de Calcul, décomptée selon la convention Exact/365.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0038;nominal;150.0;150.0;1;La valeur d'origine de chaque part est de cent cinquante (150) euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0038;management_fee.basis;last_nav_x_units;last_nav_x_units;1;la valorisation des parts existantes sur la base de la dernière valeur liquidative arrêtée.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0038;management_fee.day_count;365;365;1;La rémunération de Rivoli Asset Management est égale à 2,34 % HT l'an de l'Assiette de Calcul, décomptée selon la convention Exact/365.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0038;vl_schedule.frequency;monthly;monthly;1;La valeur liquidative est arrêtée le dernier jour calendaire de chaque mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0039;management_fee.rate_pct;2.8;2.8;1;"Pour sa gestion, Rivoli Asset Management reçoit 2,80 % (soit 2 virgule 80 pour cent) HT par an, calculés sur la dernière évaluation de l'actif net, complétée des apports libérés au cours de la période ; le décompte se fait sur la base d'une année de 365 jours."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0039;nominal;1000.0;1000.0;1;Lors de la constitution du fonds, une part vaut 1 000 euros.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0039;management_fee.basis;prev_nav_plus_subscriptions;prev_nav_plus_subscriptions;1;calculés sur la dernière évaluation de l'actif net, complétée des apports libérés au cours de la période
+E3;llm_retenu;code_v4 (retenue);varie:cas_0039;management_fee.day_count;365;365;1;"Pour sa gestion, Rivoli Asset Management reçoit 2,80 % (soit 2 virgule 80 pour cent) HT par an, calculés sur la dernière évaluation de l'actif net, complétée des apports libérés au cours de la période ; le décompte se fait sur la base d'une année de 365 jours."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0039;vl_schedule.frequency;monthly;monthly;1;La valeur liquidative est arrêtée le dernier jour calendaire de chaque mois.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0040;management_fee.rate_pct;1.34;1.34;1;"Cassini Gestion perçoit annuellement 1,34 pour cent TTC de l'Assiette de Calcul ; ces frais sont calculés au prorata de la durée écoulée."
+E3;llm_retenu;code_v4 (retenue);varie:cas_0040;nominal;50.0;50.0;1;Les parts sont émises à un prix initial de 50 euros chacune.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0040;management_fee.basis;average_nav;average_nav;1;la moyenne de l'actif net observé en début et en fin de période.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0040;management_fee.day_count;;;1;La valorisation a lieu à chaque fin de trimestre civil.
+E3;llm_retenu;code_v4 (retenue);varie:cas_0040;vl_schedule.frequency;quarterly;quarterly;1;La valorisation a lieu à chaque fin de trimestre civil.

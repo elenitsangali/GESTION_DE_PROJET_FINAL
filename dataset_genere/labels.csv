@@ -1,0 +1,1001 @@
+﻿id_cas;label;types_anomalies;description;dates_anomalies;categories_anomalies;nb_valeurs_erronees;nom_fonds;forme;date_constitution;nominal;categories;frequence_vl;taux_frais_gestion_pct;assiette_frais;convention_jours;convention_dans_prospectus;taux_frais_admin_pct;frais_specifiques;nb_dates_vl;nb_souscriptions
+cas_0001;1;frais_doubles;Frais de la période prélevés deux fois;2018-12-31;;13;Garance Entreprises;FIVG;2018-11-01;1000;A1D|A2D|A3D;trimestrielle;1.02;nominal_x_parts;exact/365;0;0.23;;5;3
+cas_0002;0;;;;;0;Calliope Transmission;FPCI;2023-06-01;100;A3D;trimestrielle;1.3;vl_prec_x_parts;exact/365;1;0.0;;5;2
+cas_0003;0;;;;;0;Alizé Avenir III;FIVG;2017-09-01;10;A3D;mensuelle;0.92;actif_net_avant_frais;exact/365;0;0.0;;12;6
+cas_0004;0;;;;;0;Méridien Patrimoine;FIVG;2017-12-01;1000;A1D|A2D|A4C|A4D;hebdomadaire;0.81;vl_prec_x_parts;exact/365;0;0.0;;12;12
+cas_0005;1;frais_doubles;Frais de la période prélevés deux fois;2015-04-30;;2;Sénéchal Rendement IV;FIVG;2015-02-01;1000;A1C;mensuelle;1.68;actif_net_avant_frais;30/360;1;0.0;;10;5
+cas_0006;0;;;;;0;Equinoxe Développement II;FPCI;2017-08-01;1000;A2C;trimestrielle;0.73;actif_net_moyen;30/360;0;0.0;;11;2
+cas_0007;0;;;;;0;Pléiade Expansion V;FIVG;2018-09-01;10;A2D|A4D;mensuelle;1.54;actif_net_avant_frais;30/360;1;0.18;A4D:0.4;10;6
+cas_0008;0;;;;;0;Rubicon Innovation;FIVG;2022-07-01;1000;A1C|A2C|A2D|A3C;trimestrielle;0.85;actif_net_moyen;30/360;1;0.0;A1C:0.63;10;9
+cas_0009;0;;;;;0;Quartz Entreprises III;FPCI;2019-07-01;100;A1D|A2D|A3C|A4D;mensuelle;1.07;nominal_x_parts;exact/360;1;0.0;;10;10
+cas_0010;1;frais_doubles;Frais de la période prélevés deux fois;2015-12-11;;41;Zénith Avenir III;FPCI;2015-12-01;1000;A1D|A2C|A2D|A4D;hebdomadaire;1.0;vl_prec_x_parts;exact/360;1;0.0;;14;6
+cas_0011;1;taux_frais_errone|inversion_chiffres;Taux de frais de gestion appliqué différent du prospectus | Inversion de deux chiffres dans la VL publiée;2014-02-07|2014-02-07;|A2C;42;Héliade Innovation II;FIVG;2014-02-01;1000;A1D|A2C|A2D;hebdomadaire;1.51;nominal_x_parts;exact/365;1;0.0;A2C:0.62;8;6
+cas_0012;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2024-08-30;;8;Ménestrel Entreprises;FPCI;2023-09-01;1000;A1C|A1D|A2C|A4D;mensuelle;1.0;nominal_x_parts;30/360;0;0.0;A4D:0.78;13;12
+cas_0013;0;;;;;0;Orféo Expansion II;FPCI;2017-04-01;1000;A4C;trimestrielle;0.86;an_prec_plus_souscriptions;30/360;1;0.14;;8;5
+cas_0014;0;;;;;0;Bastide Innovation;FPCI;2019-07-01;1000;A1C|A2C;hebdomadaire;0.93;nominal_x_parts;exact/365;1;0.0;A2C:0.15;12;7
+cas_0015;1;frais_doubles;Frais de la période prélevés deux fois;2019-05-31;;26;Lumen Rendement;FPCI;2019-04-01;1000;A2D|A3D|A4D;mensuelle;1.49;nominal_x_parts;30/360;1;0.26;;11;12
+cas_0016;0;;;;;0;Solstice Avenir V;FPCI;2019-08-01;1000;A1C|A2D|A4D;mensuelle;0.77;an_prec_plus_souscriptions;exact/360;1;0.0;A4D:0.35;10;8
+cas_0017;0;;;;;0;Cobalt Patrimoine II;FPCI;2019-12-01;100;A1D|A3C|A3D;trimestrielle;1.63;an_prec_plus_souscriptions;exact/360;1;0.0;;8;4
+cas_0018;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2017-06-30;A3C;1;Pléiade Patrimoine V;FPCI;2016-11-01;1000;A3C|A4D;semestrielle;2.41;vl_prec_x_parts;exact/365;1;0.0;A3C:0.24;7;3
+cas_0019;0;;;;;0;Cobalt Avenir;FPCI;2020-03-01;1000;A4C;mensuelle;0.54;actif_net_avant_frais;exact/365;1;0.12;;13;4
+cas_0020;0;;;;;0;Zénith Capital;FPCI;2018-07-01;100;A1C;mensuelle;1.71;actif_net_avant_frais;exact/360;1;0.0;;6;2
+cas_0021;0;;;;;0;Calliope Horizon V;FPCI;2017-06-01;1000;A1C|A2C|A4C|A4D;semestrielle;1.59;actif_net_moyen;30/360;1;0.0;;7;10
+cas_0022;0;;;;;0;Pléiade Horizon;FPCI;2020-03-01;100;A3C|A3D|A4D;semestrielle;0.75;actif_net_avant_frais;exact/360;1;0.0;;7;8
+cas_0023;0;;;;;0;Rubicon Développement V;FPCI;2022-11-01;100;A2C|A4C;trimestrielle;1.31;actif_net_moyen;exact/365;1;0.0;A2C:0.68;11;4
+cas_0024;0;;;;;0;Obsidienne Croissance;FIVG;2023-10-01;1000;A1D|A2C|A4C|A4D;trimestrielle;0.87;actif_net_avant_frais;exact/365;0;0.0;A2C:0.13;8;10
+cas_0025;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-08-31;;6;Rubicon Horizon II;FPCI;2020-11-01;1000;A1C|A1D|A2C;mensuelle;0.69;nominal_x_parts;30/360;1;0.0;A2C:0.41;11;7
+cas_0026;0;;;;;0;Ravel Capital IV;FPCI;2015-12-01;1000;A3C|A4C;trimestrielle;2.22;nominal_x_parts;exact/360;1;0.0;A4C:0.15;7;2
+cas_0027;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2017-12-29;;36;Héliade Capital II;FIVG;2017-11-01;1000;A1C|A1D|A3D;mensuelle;1.82;an_prec_plus_souscriptions;exact/360;1;0.0;;10;7
+cas_0028;0;;;;;0;Sénéchal Horizon;FIVG;2014-01-01;10;A1C|A2C|A3D;trimestrielle;1.62;actif_net_moyen;exact/360;0;0.2;A1C:0.2;5;5
+cas_0029;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2018-06-29;;16;Tramontane Horizon III;FIVG;2015-07-01;1000;A1C|A3C|A3D|A4C;semestrielle;1.02;nominal_x_parts;30/360;1;0.11;A4C:0.42;8;6
+cas_0030;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2018-03-30;;24;Solstice Horizon V;FIVG;2017-10-01;1000;A2C|A3C|A3D;trimestrielle;2.29;nominal_x_parts;30/360;1;0.0;;6;5
+cas_0031;0;;;;;0;Alizé Patrimoine II;FPCI;2016-12-01;1000;A3C|A3D|A4C;hebdomadaire;2.28;vl_prec_x_parts;exact/365;1;0.0;A4C:0.33;11;6
+cas_0032;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-12-31;A3D;1;Cobalt Innovation IV;FIVG;2019-08-01;100;A1D|A3D;mensuelle;2.41;actif_net_avant_frais;exact/360;1;0.0;A1D:0.23;6;2
+cas_0033;0;;;;;0;Orféo Avenir V;FPCI;2016-01-01;100;A1C|A1D|A2D|A3D;hebdomadaire;1.45;nominal_x_parts;exact/360;1;0.0;A1C:0.56;9;13
+cas_0034;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-06-30;;8;Opale Rendement III;FPCI;2017-04-01;10;A2D;mensuelle;2.45;an_prec_plus_souscriptions;30/360;0;0.15;;11;3
+cas_0035;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-06-30;;24;Ménestrel Transmission;FPCI;2020-11-01;1000;A2C|A2D|A3C|A3D;semestrielle;0.93;nominal_x_parts;30/360;1;0.11;;5;5
+cas_0036;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2015-01-30;A2D;1;Rubicon Entreprises V;FIVG;2014-03-01;1000;A2D|A4D;mensuelle;2.25;vl_prec_x_parts;exact/365;1;0.13;A2D:0.58;12;6
+cas_0037;0;;;;;0;Sénéchal Innovation V;FIVG;2020-08-01;1000;A1C|A2C;trimestrielle;1.02;an_prec_plus_souscriptions;exact/360;1;0.27;A2C:0.36;6;4
+cas_0038;1;frais_doubles|inversion_chiffres;Frais de la période prélevés deux fois | Inversion de deux chiffres dans la VL publiée;2022-06-30|2022-06-30;|A3D;4;Quartz Innovation II;FIVG;2021-12-01;1000;A3D|A4D;trimestrielle;1.72;actif_net_avant_frais;30/360;1;0.14;;5;3
+cas_0039;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2024-12-31;A3D;21;Azuré Capital;FIVG;2023-07-01;100;A1D|A2D|A3D;trimestrielle;2.47;an_prec_plus_souscriptions;exact/365;1;0.2;;9;9
+cas_0040;1;frais_doubles|inversion_chiffres;Frais de la période prélevés deux fois | Inversion de deux chiffres dans la VL publiée;2018-06-29|2017-09-29;|A4D;9;Lumen Horizon V;FIVG;2017-08-01;1000;A2C|A3D|A4C|A4D;trimestrielle;1.03;an_prec_plus_souscriptions;30/360;1;0.3;;5;6
+cas_0041;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2015-01-30;A3D;1;Héliade Avenir II;FPCI;2014-12-01;10;A1C|A2D|A3D|A4C;hebdomadaire;0.96;nominal_x_parts;exact/365;1;0.0;;12;8
+cas_0042;0;;;;;0;Vermeil Développement;FPCI;2022-12-01;100;A1D|A2C;trimestrielle;2.49;actif_net_moyen;exact/365;0;0.0;A1D:0.66;5;4
+cas_0043;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2024-05-31;;6;Ménestrel Innovation III;FIVG;2023-07-01;100;A1C|A4C|A4D;mensuelle;2.08;an_prec_plus_souscriptions;30/360;1;0.15;;12;12
+cas_0044;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-12-31;;12;Vermeil Expansion IV;FPCI;2019-06-01;100;A1C|A2C|A3C|A4C;mensuelle;1.18;an_prec_plus_souscriptions;exact/360;1;0.11;;9;10
+cas_0045;1;frais_doubles;Frais de la période prélevés deux fois;2016-01-29;;11;Azuré Rendement V;FPCI;2015-05-01;10;A1D|A3D;mensuelle;0.84;an_prec_plus_souscriptions;exact/365;1;0.19;A1D:0.75;13;6
+cas_0046;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-09-30;;4;Alizé Innovation V;FIVG;2019-12-01;1000;A1C|A1D;trimestrielle;1.69;an_prec_plus_souscriptions;exact/360;1;0.0;A1C:0.18;9;7
+cas_0047;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-04-30;;2;Cobalt Croissance;FIVG;2019-11-01;100;A4C;mensuelle;1.66;an_prec_plus_souscriptions;exact/365;1;0.0;;8;1
+cas_0048;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-04-29;A1D;1;Bastide Entreprises V;FIVG;2015-06-01;10;A1D|A2D|A3D|A4D;mensuelle;1.29;an_prec_plus_souscriptions;exact/365;0;0.0;;12;10
+cas_0049;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-12-31;;55;Equinoxe Rendement;FIVG;2021-09-01;1000;A1C|A2D|A4C|A4D;mensuelle;0.74;an_prec_plus_souscriptions;exact/360;1;0.2;A4D:0.38;13;12
+cas_0050;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-06-30;;18;Tramontane Avenir;FPCI;2015-11-01;1000;A2D|A3D|A4C;trimestrielle;2.27;actif_net_avant_frais;30/360;1;0.1;;6;4
+cas_0051;0;;;;;0;Obsidienne Transmission V;FPCI;2018-03-01;1000;A1D|A4C;trimestrielle;0.52;an_prec_plus_souscriptions;30/360;1;0.0;A1D:0.68;7;4
+cas_0052;1;taux_frais_errone|inversion_chiffres;Taux de frais de gestion appliqué différent du prospectus | Inversion de deux chiffres dans la VL publiée;2023-03-31|2022-12-30;|A4D;6;Ravel Expansion;FIVG;2022-08-01;10;A4C|A4D;mensuelle;1.85;actif_net_avant_frais;exact/360;1;0.0;;10;7
+cas_0053;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-12-29;A4D;1;Quartz Développement II;FPCI;2023-08-01;1000;A1C|A2D|A4D;mensuelle;1.26;vl_prec_x_parts;exact/360;1;0.0;A1C:0.39;6;8
+cas_0054;0;;;;;0;Opale Expansion II;FPCI;2016-11-01;10;A2C|A3D|A4D;semestrielle;1.3;vl_prec_x_parts;30/360;0;0.0;A3D:0.62;7;6
+cas_0055;0;;;;;0;Obsidienne Patrimoine;FIVG;2022-07-01;100;A3C;trimestrielle;0.62;vl_prec_x_parts;exact/365;1;0.06;;10;1
+cas_0056;0;;;;;0;Rubicon Rendement;FIVG;2018-03-01;1000;A4C;hebdomadaire;1.04;vl_prec_x_parts;exact/365;1;0.0;;13;3
+cas_0057;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-09-30;A4D;2;Orféo Entreprises;FPCI;2016-07-01;10;A4D;mensuelle;1.61;nominal_x_parts;exact/365;1;0.19;;12;3
+cas_0058;0;;;;;0;Opale Développement;FPCI;2019-08-01;10;A4C;hebdomadaire;0.54;actif_net_avant_frais;exact/360;1;0.27;;13;2
+cas_0059;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-08-31;;8;Calliope Avenir IV;FIVG;2023-01-01;1000;A1C|A1D|A2C|A4C;mensuelle;1.0;nominal_x_parts;exact/360;1;0.19;;9;7
+cas_0060;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2015-12-31;A1D;52;Cobalt Développement II;FIVG;2014-10-01;1000;A1D|A2C|A3D|A4C;semestrielle;1.21;an_prec_plus_souscriptions;exact/360;0;0.1;;9;12
+cas_0061;0;;;;;0;Cobalt Horizon;FPCI;2022-03-01;1000;A1D|A2D|A4D;hebdomadaire;0.96;vl_prec_x_parts;30/360;1;0.25;;8;8
+cas_0062;0;;;;;0;Cobalt Patrimoine IV;FIVG;2022-10-01;1000;A2D|A4C;hebdomadaire;0.76;actif_net_moyen;30/360;0;0.24;;7;2
+cas_0063;0;;;;;0;Zénith Capital IV;FPCI;2017-06-01;1000;A2D;semestrielle;1.26;actif_net_avant_frais;exact/365;1;0.06;;5;1
+cas_0064;1;nombre_parts_errone;Nombre de parts publié différent du registre;2022-06-30;A1D;2;Ravel Horizon V;FIVG;2021-08-01;100;A1D|A3D|A4C;trimestrielle;0.91;actif_net_avant_frais;30/360;1;0.0;;9;8
+cas_0065;0;;;;;0;Sirocco Innovation V;FPCI;2018-06-01;10;A1D|A4D;trimestrielle;1.52;actif_net_avant_frais;exact/360;0;0.0;;9;6
+cas_0066;0;;;;;0;Ravel Transmission V;FIVG;2015-05-01;1000;A1D|A2C|A2D|A4D;mensuelle;1.98;actif_net_moyen;30/360;0;0.2;A2C:0.44;10;15
+cas_0067;0;;;;;0;Cobalt Expansion IV;FIVG;2017-11-01;1000;A2C;mensuelle;1.76;vl_prec_x_parts;exact/360;1;0.0;;13;5
+cas_0068;1;assiette_frais_erronee|nombre_parts_errone;Assiette des frais de gestion différente du prospectus | Nombre de parts publié différent du registre;2017-12-29|2018-09-28;|A3C;19;Quartz Innovation V;FIVG;2017-11-01;1000;A1D|A3C|A3D|A4C;trimestrielle;1.95;an_prec_plus_souscriptions;exact/360;1;0.0;;8;10
+cas_0069;1;frais_doubles;Frais de la période prélevés deux fois;2015-03-31;;23;Tramontane Avenir V;FIVG;2014-12-01;100;A1D|A4D;mensuelle;2.15;an_prec_plus_souscriptions;exact/365;1;0.0;A4D:0.28;10;5
+cas_0070;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2016-09-30;;7;Zénith Expansion;FPCI;2016-05-01;1000;A1D;mensuelle;1.3;vl_prec_x_parts;30/360;1;0.2;;9;3
+cas_0071;1;nombre_parts_errone;Nombre de parts publié différent du registre;2024-09-30;A2D;2;Vermeil Développement III;FPCI;2023-11-01;100;A2D|A3C;trimestrielle;1.31;an_prec_plus_souscriptions;exact/360;0;0.17;;8;4
+cas_0072;0;;;;;0;Cobalt Transmission;FIVG;2015-02-01;10;A2C|A3C;trimestrielle;1.79;vl_prec_x_parts;30/360;1;0.11;A2C:0.23;6;2
+cas_0073;0;;;;;0;Rubicon Expansion;FPCI;2022-10-01;100;A3D;trimestrielle;1.11;vl_prec_x_parts;30/360;1;0.06;;7;1
+cas_0074;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2015-11-30;A3D;35;Bastide Expansion II;FPCI;2015-07-01;10;A2D|A3D|A4D;mensuelle;1.11;nominal_x_parts;exact/365;0;0.29;;10;7
+cas_0075;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2022-12-16;;32;Opale Entreprises;FIVG;2022-12-01;1000;A1C|A3C|A3D|A4C;hebdomadaire;1.24;an_prec_plus_souscriptions;30/360;1;0.0;;7;7
+cas_0076;0;;;;;0;Azuré Rendement II;FIVG;2023-11-01;10;A3C|A3D|A4C;semestrielle;0.95;vl_prec_x_parts;exact/360;1;0.0;A3C:0.48;6;10
+cas_0077;0;;;;;0;Pléiade Horizon V;FPCI;2016-02-01;1000;A3C;mensuelle;0.8;actif_net_avant_frais;exact/365;0;0.12;;12;2
+cas_0078;1;taux_frais_errone|nombre_parts_errone;Taux de frais de gestion appliqué différent du prospectus | Nombre de parts publié différent du registre;2023-01-13|2022-12-16;|A4D;11;Héliade Avenir;FPCI;2022-12-01;10;A1D|A2C|A3C|A4D;hebdomadaire;1.13;actif_net_avant_frais;exact/365;1;0.0;;9;7
+cas_0079;0;;;;;0;Tramontane Expansion;FPCI;2023-09-01;1000;A2C|A2D|A3D;mensuelle;2.28;actif_net_avant_frais;exact/360;1;0.17;;8;6
+cas_0080;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-03-15;A2D;1;Bastide Entreprises III;FPCI;2019-03-01;100;A2C|A2D;hebdomadaire;1.74;vl_prec_x_parts;exact/360;1;0.28;;7;6
+cas_0081;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2022-07-29;;28;Méridien Patrimoine III;FPCI;2022-04-01;100;A2C|A2D|A4C|A4D;mensuelle;1.76;nominal_x_parts;exact/360;1;0.1;A4D:0.43;9;8
+cas_0082;1;frais_doubles;Frais de la période prélevés deux fois;2020-11-30;;12;Alizé Innovation III;FPCI;2020-07-01;10;A2D|A4C|A4D;mensuelle;2.43;actif_net_moyen;exact/365;0;0.13;;8;8
+cas_0083;0;;;;;0;Lumen Entreprises V;FPCI;2015-10-01;1000;A1C|A2D;mensuelle;2.4;actif_net_moyen;exact/365;0;0.0;A1C:0.28;6;6
+cas_0084;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2014-05-30;;28;Zénith Capital II;FIVG;2014-05-01;1000;A1C|A3D;mensuelle;0.92;an_prec_plus_souscriptions;exact/365;0;0.0;;8;5
+cas_0085;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2020-11-20;A4D;36;Obsidienne Horizon;FPCI;2020-11-01;1000;A1D|A2C|A3C|A4D;hebdomadaire;0.51;nominal_x_parts;exact/365;1;0.29;A2C:0.51;8;7
+cas_0086;0;;;;;0;Bastide Patrimoine;FPCI;2020-05-01;1000;A3C;trimestrielle;2.13;nominal_x_parts;exact/360;1;0.0;;5;3
+cas_0087;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-12-29;;9;Tramontane Innovation V;FIVG;2023-07-01;100;A2C;trimestrielle;2.38;an_prec_plus_souscriptions;exact/360;1;0.0;;7;3
+cas_0088;0;;;;;0;Azuré Croissance III;FIVG;2017-10-01;1000;A1C|A1D|A3D;mensuelle;2.09;actif_net_moyen;30/360;0;0.21;A1D:0.14;6;6
+cas_0089;0;;;;;0;Méridien Entreprises II;FPCI;2015-12-01;100;A3C;mensuelle;2.15;actif_net_moyen;exact/365;1;0.0;;11;4
+cas_0090;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2017-07-31;A4C;5;Orféo Avenir;FIVG;2016-11-01;10;A4C|A4D;mensuelle;1.64;actif_net_moyen;exact/365;1;0.0;A4C:0.73;10;8
+cas_0091;0;;;;;0;Calliope Entreprises IV;FPCI;2022-04-01;100;A2C|A3C|A3D|A4D;trimestrielle;2.03;vl_prec_x_parts;exact/360;0;0.26;;10;9
+cas_0092;0;;;;;0;Solstice Innovation;FIVG;2017-02-01;100;A1C|A2C|A4C;trimestrielle;1.87;actif_net_avant_frais;exact/365;1;0.0;A4C:0.23;6;6
+cas_0093;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-07-31;A3D;1;Sénéchal Entreprises II;FIVG;2022-10-01;100;A3D;mensuelle;1.24;vl_prec_x_parts;exact/360;0;0.0;;11;3
+cas_0094;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2014-08-29;;8;Sirocco Développement;FIVG;2014-01-01;1000;A4C;mensuelle;1.59;an_prec_plus_souscriptions;30/360;1;0.0;;12;7
+cas_0095;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-01-29;A1C;23;Rubicon Patrimoine III;FPCI;2015-11-01;1000;A1C|A1D|A3C;mensuelle;1.03;actif_net_avant_frais;exact/365;0;0.0;A3C:0.37;7;5
+cas_0096;0;;;;;0;Zénith Croissance V;FPCI;2017-02-01;100;A2C|A2D|A3D|A4D;trimestrielle;2.04;vl_prec_x_parts;30/360;1;0.0;A2D:0.44;10;6
+cas_0097;0;;;;;0;Rubicon Capital III;FIVG;2014-01-01;1000;A2C;mensuelle;2.29;vl_prec_x_parts;exact/360;1;0.0;;7;3
+cas_0098;0;;;;;0;Vermeil Innovation;FIVG;2015-07-01;100;A1C|A3D|A4D;mensuelle;2.23;an_prec_plus_souscriptions;exact/365;1;0.0;;7;5
+cas_0099;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-03-31;A2C;1;Zénith Croissance II;FPCI;2016-01-01;1000;A2C;mensuelle;0.85;an_prec_plus_souscriptions;30/360;1;0.0;;13;3
+cas_0100;1;frais_doubles;Frais de la période prélevés deux fois;2014-12-31;;28;Solstice Développement;FPCI;2014-05-01;100;A1C|A2D|A4C;semestrielle;1.02;nominal_x_parts;30/360;1;0.0;A1C:0.65;8;10
+cas_0101;0;;;;;0;Vermeil Transmission IV;FPCI;2017-07-01;1000;A1C|A2C|A2D|A4D;mensuelle;2.32;actif_net_moyen;exact/365;1;0.22;A4D:0.62;11;11
+cas_0102;0;;;;;0;Opale Patrimoine II;FPCI;2020-05-01;1000;A1D;mensuelle;1.78;an_prec_plus_souscriptions;exact/360;0;0.0;;12;5
+cas_0103;0;;;;;0;Ravel Développement;FPCI;2016-08-01;1000;A3C|A4C;trimestrielle;0.74;actif_net_moyen;30/360;1;0.0;;10;4
+cas_0104;0;;;;;0;Pléiade Croissance;FIVG;2015-09-01;100;A1C|A1D|A4D;mensuelle;1.25;vl_prec_x_parts;30/360;1;0.0;A1C:0.12;6;7
+cas_0105;0;;;;;0;Pléiade Avenir V;FPCI;2022-05-01;1000;A2D|A4D;mensuelle;2.46;actif_net_moyen;exact/360;1;0.0;A2D:0.23;10;3
+cas_0106;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-09-30;A1D;1;Azuré Transmission;FPCI;2019-05-01;1000;A1D;trimestrielle;2.45;actif_net_moyen;exact/365;1;0.0;;5;2
+cas_0107;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2024-12-31;;24;Tramontane Transmission;FIVG;2022-08-01;1000;A1D|A2D|A3C|A3D;semestrielle;2.29;an_prec_plus_souscriptions;exact/360;0;0.0;;8;7
+cas_0108;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2022-06-30;;54;Zénith Transmission V;FIVG;2022-04-01;1000;A2C|A3D|A4D;trimestrielle;1.4;vl_prec_x_parts;exact/365;1;0.0;;11;10
+cas_0109;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2017-06-30;;48;Equinoxe Horizon;FIVG;2016-11-01;1000;A1C|A1D|A3C;trimestrielle;1.09;nominal_x_parts;exact/360;1;0.0;A1C:0.1;11;8
+cas_0110;0;;;;;0;Obsidienne Croissance;FIVG;2017-01-01;1000;A4C|A4D;mensuelle;1.34;an_prec_plus_souscriptions;30/360;1;0.09;;11;7
+cas_0111;1;frais_doubles;Frais de la période prélevés deux fois;2022-05-27;;3;Azuré Patrimoine;FIVG;2022-05-01;1000;A3D;hebdomadaire;1.78;actif_net_moyen;exact/365;1;0.0;;12;2
+cas_0112;1;nombre_parts_errone;Nombre de parts publié différent du registre;2015-04-30;A4D;2;Orféo Capital V;FPCI;2015-02-01;1000;A1D|A3C|A4C|A4D;mensuelle;1.75;actif_net_moyen;30/360;0;0.0;;10;7
+cas_0113;1;nombre_parts_errone;Nombre de parts publié différent du registre;2014-10-31;A4D;2;Opale Patrimoine;FPCI;2014-01-01;1000;A1C|A2D|A3D|A4D;mensuelle;2.45;nominal_x_parts;30/360;1;0.0;A2D:0.74;13;9
+cas_0114;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2020-03-31;;20;Obsidienne Innovation;FPCI;2019-11-01;100;A1D|A2D|A3C;trimestrielle;1.98;nominal_x_parts;exact/360;1;0.23;A3C:0.61;6;5
+cas_0115;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-03-29;;16;Ménestrel Avenir V;FIVG;2018-07-01;1000;A1C|A1D;mensuelle;1.16;nominal_x_parts;exact/360;1;0.0;;13;6
+cas_0116;0;;;;;0;Zénith Expansion IV;FIVG;2020-04-01;100;A2C|A2D|A3C;mensuelle;1.3;vl_prec_x_parts;exact/360;0;0.0;;10;7
+cas_0117;0;;;;;0;Obsidienne Horizon V;FPCI;2021-08-01;100;A1D|A2D|A3C|A3D;mensuelle;1.63;actif_net_moyen;exact/365;1;0.11;A1D:0.62;8;8
+cas_0118;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2022-06-30;A2D;1;Obsidienne Avenir IV;FIVG;2021-01-01;1000;A2D|A4D;semestrielle;2.11;actif_net_avant_frais;exact/365;1;0.0;;6;3
+cas_0119;0;;;;;0;Sirocco Expansion III;FIVG;2018-05-01;100;A1D|A3D|A4C;trimestrielle;1.0;vl_prec_x_parts;30/360;0;0.0;;5;6
+cas_0120;0;;;;;0;Tramontane Patrimoine;FIVG;2022-08-01;100;A2D;hebdomadaire;1.35;nominal_x_parts;exact/365;1;0.24;;15;4
+cas_0121;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2022-12-30|2023-01-31;|A1D;15;Quartz Horizon;FPCI;2022-11-01;100;A1D|A3C|A4C;mensuelle;2.13;an_prec_plus_souscriptions;exact/360;0;0.08;;8;8
+cas_0122;0;;;;;0;Bastide Développement;FIVG;2018-09-01;10;A3D|A4D;mensuelle;1.02;actif_net_avant_frais;exact/365;0;0.28;;9;3
+cas_0123;0;;;;;0;Zénith Développement IV;FPCI;2021-03-01;10;A1C|A2D|A3C|A3D;mensuelle;1.89;nominal_x_parts;30/360;1;0.0;;13;10
+cas_0124;0;;;;;0;Pléiade Expansion II;FPCI;2020-07-01;100;A1C;hebdomadaire;1.15;nominal_x_parts;30/360;1;0.0;;13;3
+cas_0125;0;;;;;0;Solstice Capital III;FPCI;2018-11-01;1000;A1C;trimestrielle;1.91;actif_net_moyen;exact/365;1;0.0;;6;3
+cas_0126;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2015-12-31;;24;Equinoxe Avenir;FPCI;2015-08-01;1000;A3C|A4D;mensuelle;2.44;an_prec_plus_souscriptions;exact/360;1;0.17;A3C:0.19;11;6
+cas_0127;0;;;;;0;Quartz Développement IV;FPCI;2017-05-01;1000;A3C|A4C;trimestrielle;1.93;vl_prec_x_parts;exact/365;1;0.1;;11;8
+cas_0128;1;nombre_parts_errone;Nombre de parts publié différent du registre;2015-12-31;A2C;2;Garance Expansion III;FIVG;2015-08-01;100;A1D|A2C|A3C;semestrielle;1.14;an_prec_plus_souscriptions;exact/365;1;0.0;A2C:0.17;9;9
+cas_0129;0;;;;;0;Sirocco Développement V;FPCI;2016-10-01;100;A1D;mensuelle;0.68;actif_net_avant_frais;exact/360;0;0.0;;11;3
+cas_0130;0;;;;;0;Méridien Horizon IV;FIVG;2019-10-01;100;A4D;trimestrielle;1.66;actif_net_moyen;exact/365;0;0.12;;8;2
+cas_0131;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2023-03-31;A1C;43;Sénéchal Innovation V;FIVG;2022-09-01;100;A1C|A2D|A3D|A4C;trimestrielle;0.93;nominal_x_parts;exact/365;1;0.0;A2D:0.44;8;10
+cas_0132;0;;;;;0;Calliope Innovation;FIVG;2019-01-01;1000;A4D;semestrielle;2.4;actif_net_moyen;30/360;0;0.0;;6;1
+cas_0133;0;;;;;0;Calliope Transmission V;FIVG;2020-06-01;1000;A2D|A3C|A4C;hebdomadaire;0.77;vl_prec_x_parts;exact/365;0;0.0;A4C:0.13;7;5
+cas_0134;0;;;;;0;Bastide Patrimoine;FIVG;2020-02-01;100;A3D|A4C;mensuelle;0.67;nominal_x_parts;exact/360;0;0.0;;7;3
+cas_0135;0;;;;;0;Méridien Expansion;FIVG;2014-06-01;10;A3C;mensuelle;2.12;actif_net_moyen;30/360;1;0.11;;13;1
+cas_0136;0;;;;;0;Equinoxe Croissance II;FIVG;2023-01-01;1000;A1C;mensuelle;2.22;actif_net_moyen;30/360;1;0.0;;9;2
+cas_0137;1;frais_doubles|nombre_parts_errone;Frais de la période prélevés deux fois | Nombre de parts publié différent du registre;2023-09-29|2023-07-31;|A1C;20;Orféo Rendement IV;FIVG;2023-06-01;100;A1C|A2C|A2D;mensuelle;2.36;vl_prec_x_parts;exact/360;0;0.0;;9;9
+cas_0138;1;nombre_parts_errone;Nombre de parts publié différent du registre;2018-09-28;A4C;2;Equinoxe Transmission;FPCI;2018-03-01;100;A2C|A2D|A3D|A4C;trimestrielle;1.85;actif_net_avant_frais;exact/360;1;0.28;;9;9
+cas_0139;1;frais_doubles;Frais de la période prélevés deux fois;2021-12-31;;6;Pléiade Innovation;FPCI;2021-01-01;1000;A1C|A2D|A4D;trimestrielle;1.84;vl_prec_x_parts;exact/365;0;0.0;;5;4
+cas_0140;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2019-06-28;A3D;6;Ravel Avenir IV;FIVG;2018-10-01;1000;A3D;mensuelle;1.9;vl_prec_x_parts;exact/365;1;0.15;;11;3
+cas_0141;0;;;;;0;Pléiade Innovation;FPCI;2018-01-01;100;A2D;semestrielle;0.91;vl_prec_x_parts;30/360;1;0.3;;5;1
+cas_0142;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2020-03-31;;4;Vermeil Expansion;FPCI;2019-02-01;1000;A2D|A3C;trimestrielle;1.56;an_prec_plus_souscriptions;exact/360;1;0.0;;6;5
+cas_0143;0;;;;;0;Tramontane Rendement;FPCI;2019-09-01;1000;A1D|A2C|A3D|A4C;mensuelle;2.0;actif_net_moyen;exact/360;0;0.0;;9;9
+cas_0144;1;assiette_frais_erronee|nombre_parts_errone;Assiette des frais de gestion différente du prospectus | Nombre de parts publié différent du registre;2021-06-30|2021-08-31;|A1C;72;Opale Rendement V;FIVG;2021-06-01;100;A1C|A2C|A3D|A4D;mensuelle;2.07;nominal_x_parts;30/360;0;0.19;A2C:0.57;12;13
+cas_0145;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2021-01-08;;6;Cobalt Croissance IV;FIVG;2021-01-01;10;A2D|A3D|A4D;hebdomadaire;1.24;vl_prec_x_parts;30/360;0;0.0;;7;6
+cas_0146;0;;;;;0;Azuré Capital;FPCI;2015-05-01;100;A2C;trimestrielle;1.82;vl_prec_x_parts;exact/360;1;0.2;;11;5
+cas_0147;0;;;;;0;Héliade Expansion II;FPCI;2022-02-01;1000;A2D|A4C|A4D;trimestrielle;2.41;actif_net_moyen;30/360;1;0.16;;9;7
+cas_0148;0;;;;;0;Lumen Développement IV;FIVG;2021-12-01;10;A1C|A1D|A4D;mensuelle;2.14;an_prec_plus_souscriptions;30/360;1;0.0;;11;9
+cas_0149;0;;;;;0;Garance Croissance V;FIVG;2017-10-01;1000;A1D|A3C|A3D|A4D;semestrielle;1.99;vl_prec_x_parts;30/360;0;0.0;;5;3
+cas_0150;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2023-06-30;;6;Ravel Rendement II;FPCI;2022-02-01;1000;A3C;trimestrielle;0.71;vl_prec_x_parts;exact/365;1;0.0;;9;3
+cas_0151;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-09-30;A1C;1;Orféo Avenir III;FPCI;2020-12-01;1000;A1C|A4D;mensuelle;2.27;nominal_x_parts;exact/360;1;0.0;A4D:0.3;12;8
+cas_0152;0;;;;;0;Sirocco Transmission;FPCI;2014-05-01;100;A1D;mensuelle;1.57;an_prec_plus_souscriptions;exact/365;1;0.0;;13;5
+cas_0153;0;;;;;0;Vermeil Patrimoine V;FPCI;2019-11-01;1000;A1D|A3C|A3D|A4C;mensuelle;0.57;vl_prec_x_parts;exact/360;1;0.0;;6;6
+cas_0154;0;;;;;0;Solstice Rendement IV;FPCI;2020-08-01;100;A1C|A4C;trimestrielle;1.3;an_prec_plus_souscriptions;exact/360;1;0.0;;5;2
+cas_0155;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2020-06-30|2020-06-30;|A2D;11;Cobalt Rendement II;FIVG;2019-10-01;10;A2C|A2D;semestrielle;1.89;actif_net_moyen;exact/365;1;0.0;A2C:0.66;6;4
+cas_0156;0;;;;;0;Sirocco Croissance;FIVG;2014-03-01;1000;A1C|A1D|A4C|A4D;hebdomadaire;1.87;actif_net_avant_frais;exact/360;1;0.1;;11;9
+cas_0157;0;;;;;0;Ménestrel Patrimoine II;FPCI;2014-11-01;1000;A1D|A2C|A3D|A4D;semestrielle;2.26;actif_net_avant_frais;30/360;1;0.0;A2C:0.58;5;6
+cas_0158;0;;;;;0;Sénéchal Rendement V;FPCI;2015-11-01;1000;A1D|A3D|A4D;hebdomadaire;1.23;actif_net_avant_frais;exact/365;1;0.0;A4D:0.28;12;7
+cas_0159;1;nombre_parts_errone;Nombre de parts publié différent du registre;2017-01-31;A2D;2;Bastide Transmission III;FIVG;2016-07-01;1000;A1D|A2D;mensuelle;1.34;actif_net_moyen;30/360;1;0.12;A2D:0.59;9;5
+cas_0160;0;;;;;0;Solstice Expansion V;FPCI;2018-03-01;1000;A2D;trimestrielle;2.42;an_prec_plus_souscriptions;exact/360;0;0.0;;10;2
+cas_0161;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-11-30;;16;Equinoxe Croissance;FIVG;2021-09-01;1000;A1D|A2C|A2D|A4D;mensuelle;1.31;vl_prec_x_parts;exact/365;1;0.17;;6;9
+cas_0162;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2016-11-30;;21;Calliope Rendement V;FPCI;2016-10-01;100;A3C|A4D;mensuelle;0.7;an_prec_plus_souscriptions;exact/365;1;0.0;A3C:0.2;12;5
+cas_0163;0;;;;;0;Obsidienne Croissance;FIVG;2019-03-01;100;A4D;mensuelle;2.21;vl_prec_x_parts;exact/365;1;0.11;;12;5
+cas_0164;0;;;;;0;Héliade Capital;FPCI;2016-11-01;1000;A2D;mensuelle;1.84;an_prec_plus_souscriptions;exact/365;1;0.0;;6;2
+cas_0165;0;;;;;0;Cobalt Croissance V;FIVG;2023-05-01;1000;A3C;trimestrielle;2.18;nominal_x_parts;30/360;1;0.28;;7;1
+cas_0166;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2022-11-30;;26;Garance Développement V;FPCI;2022-10-01;1000;A1D|A4D;mensuelle;1.61;vl_prec_x_parts;exact/360;1;0.0;;9;4
+cas_0167;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2022-12-16;;18;Bastide Expansion;FPCI;2022-11-01;1000;A2C|A2D|A3C|A3D;hebdomadaire;1.38;an_prec_plus_souscriptions;30/360;1;0.0;;10;12
+cas_0168;0;;;;;0;Vermeil Développement;FIVG;2019-08-01;1000;A3C;hebdomadaire;0.73;vl_prec_x_parts;exact/360;0;0.0;;8;1
+cas_0169;0;;;;;0;Obsidienne Capital V;FPCI;2020-09-01;100;A2C;semestrielle;1.13;nominal_x_parts;exact/360;1;0.12;;7;3
+cas_0170;0;;;;;0;Alizé Rendement V;FPCI;2014-10-01;1000;A1C|A1D|A4C;mensuelle;1.51;actif_net_avant_frais;exact/365;0;0.0;A4C:0.34;11;5
+cas_0171;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2021-09-30;A4C;24;Méridien Développement III;FPCI;2021-05-01;1000;A4C;mensuelle;1.92;nominal_x_parts;exact/360;1;0.0;;13;3
+cas_0172;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2017-05-31;;12;Opale Avenir II;FIVG;2017-05-01;1000;A1D;mensuelle;1.62;vl_prec_x_parts;30/360;1;0.0;;7;1
+cas_0173;0;;;;;0;Cobalt Transmission;FPCI;2019-04-01;1000;A3C;trimestrielle;2.27;an_prec_plus_souscriptions;exact/360;1;0.0;;9;5
+cas_0174;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-09-30;;32;Azuré Patrimoine;FIVG;2019-01-01;100;A3C|A3D|A4C;trimestrielle;2.38;vl_prec_x_parts;30/360;1;0.11;;9;5
+cas_0175;1;frais_doubles;Frais de la période prélevés deux fois;2017-11-30;;3;Azuré Patrimoine II;FIVG;2017-11-01;100;A1D;mensuelle;1.86;an_prec_plus_souscriptions;30/360;0;0.1;;13;3
+cas_0176;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2019-09-30;;7;Vermeil Capital II;FIVG;2018-02-01;100;A2D;trimestrielle;2.49;vl_prec_x_parts;30/360;1;0.0;;11;3
+cas_0177;1;frais_doubles;Frais de la période prélevés deux fois;2021-12-31;;13;Ménestrel Horizon II;FIVG;2021-11-01;100;A2C|A3C|A3D|A4D;trimestrielle;1.32;actif_net_moyen;30/360;1;0.29;;6;7
+cas_0178;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2020-06-30;;28;Azuré Innovation V;FIVG;2019-08-01;100;A1C|A2C|A2D;semestrielle;2.37;vl_prec_x_parts;exact/360;1;0.0;A2C:0.69;7;5
+cas_0179;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-11-30;;36;Sénéchal Expansion;FPCI;2016-10-01;1000;A2C|A3D|A4D;mensuelle;0.82;actif_net_moyen;30/360;1;0.0;;8;8
+cas_0180;0;;;;;0;Zénith Entreprises;FIVG;2015-04-01;1000;A1C|A2D|A3D|A4C;hebdomadaire;2.04;vl_prec_x_parts;exact/360;0;0.0;;13;12
+cas_0181;0;;;;;0;Calliope Développement III;FPCI;2023-05-01;1000;A4D;mensuelle;2.33;actif_net_moyen;30/360;0;0.0;;7;2
+cas_0182;0;;;;;0;Lumen Développement;FPCI;2023-11-01;100;A2C;trimestrielle;2.21;actif_net_avant_frais;exact/360;0;0.14;;6;2
+cas_0183;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2020-07-03;A4C;60;Tramontane Patrimoine II;FIVG;2020-07-01;100;A1D|A2C|A3D|A4C;hebdomadaire;0.68;an_prec_plus_souscriptions;exact/360;1;0.14;A3D:0.26;13;14
+cas_0184;0;;;;;0;Alizé Avenir IV;FIVG;2021-11-01;100;A1C|A4C|A4D;trimestrielle;1.06;actif_net_moyen;30/360;1;0.0;A4C:0.26;5;5
+cas_0185;1;frais_specifiques_mal_affectes|inversion_chiffres;Frais propres à une catégorie imputés à une autre catégorie | Inversion de deux chiffres dans la VL publiée;2020-02-28|2020-04-30;A1D|A4D;20;Alizé Rendement III;FIVG;2019-11-01;1000;A1D|A4D;mensuelle;0.5;vl_prec_x_parts;exact/360;1;0.0;A4D:0.61;9;4
+cas_0186;0;;;;;0;Calliope Transmission III;FPCI;2016-01-01;1000;A1D|A2D|A3C|A4C;mensuelle;1.3;an_prec_plus_souscriptions;exact/365;0;0.21;A4C:0.28;7;7
+cas_0187;0;;;;;0;Méridien Capital;FIVG;2016-05-01;10;A1C|A4C;trimestrielle;2.28;nominal_x_parts;exact/365;1;0.0;A1C:0.6;10;6
+cas_0188;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-03-29;A1D;2;Méridien Transmission IV;FIVG;2017-12-01;1000;A1D;trimestrielle;2.49;actif_net_avant_frais;30/360;1;0.0;;8;4
+cas_0189;0;;;;;0;Ménestrel Rendement V;FIVG;2015-03-01;1000;A1C|A2C|A2D|A4C;mensuelle;0.96;vl_prec_x_parts;exact/360;1;0.14;A2D:0.6;8;6
+cas_0190;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-09-30;;2;Orféo Entreprises;FPCI;2020-10-01;1000;A2C;trimestrielle;1.94;actif_net_moyen;exact/360;1;0.0;;5;2
+cas_0191;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2021-06-30;A1D;9;Equinoxe Horizon V;FPCI;2020-05-01;100;A1D;semestrielle;1.36;actif_net_moyen;exact/360;1;0.0;;6;2
+cas_0192;0;;;;;0;Sirocco Capital II;FIVG;2014-08-01;10;A2D|A3C|A3D;trimestrielle;1.43;actif_net_moyen;exact/365;1;0.0;;5;3
+cas_0193;0;;;;;0;Opale Patrimoine;FIVG;2020-07-01;100;A1C|A2C|A4C|A4D;mensuelle;0.59;nominal_x_parts;30/360;1;0.09;A4C:0.56;7;6
+cas_0194;1;frais_doubles;Frais de la période prélevés deux fois;2020-09-30;;2;Azuré Patrimoine II;FPCI;2019-05-01;1000;A1C;trimestrielle;1.54;nominal_x_parts;30/360;1;0.16;;8;3
+cas_0195;0;;;;;0;Ravel Innovation;FIVG;2020-02-01;1000;A1D|A3D;mensuelle;2.12;an_prec_plus_souscriptions;exact/360;1;0.0;A1D:0.2;10;7
+cas_0196;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2017-09-29;;4;Sirocco Développement III;FPCI;2016-10-01;10;A3D|A4C;mensuelle;2.04;an_prec_plus_souscriptions;30/360;1;0.19;;13;6
+cas_0197;0;;;;;0;Solstice Développement;FIVG;2021-06-01;1000;A3D;mensuelle;0.61;an_prec_plus_souscriptions;30/360;1;0.0;;13;4
+cas_0198;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-03-31;;21;Zénith Croissance V;FIVG;2023-03-01;1000;A2D|A3D|A4C;mensuelle;0.71;actif_net_moyen;exact/360;0;0.0;A3D:0.56;6;5
+cas_0199;0;;;;;0;Ménestrel Horizon;FPCI;2019-02-01;100;A2C;mensuelle;1.11;nominal_x_parts;exact/360;0;0.0;;12;7
+cas_0200;0;;;;;0;Cobalt Innovation V;FPCI;2021-01-01;1000;A2D|A3C;trimestrielle;0.77;actif_net_avant_frais;exact/360;0;0.21;A2D:0.48;10;4
+cas_0201;1;frais_doubles;Frais de la période prélevés deux fois;2021-03-31;;6;Equinoxe Expansion III;FIVG;2020-12-01;10;A2D|A4D;mensuelle;0.98;actif_net_moyen;30/360;1;0.0;;6;3
+cas_0202;0;;;;;0;Sirocco Croissance;FPCI;2020-03-01;1000;A2D|A3D;mensuelle;1.69;actif_net_avant_frais;30/360;0;0.06;;7;4
+cas_0203;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-06-30;A1D;2;Calliope Patrimoine;FPCI;2016-03-01;100;A1D|A4C;mensuelle;0.94;vl_prec_x_parts;exact/365;1;0.0;;13;5
+cas_0204;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-04-29;A4C;20;Azuré Patrimoine;FPCI;2015-12-01;100;A1C|A4C;mensuelle;1.75;vl_prec_x_parts;exact/365;1;0.0;;9;6
+cas_0205;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2022-01-31;;16;Obsidienne Croissance;FPCI;2021-10-01;100;A1C|A2D|A3C|A4D;mensuelle;1.48;nominal_x_parts;30/360;1;0.0;;6;7
+cas_0206;0;;;;;0;Méridien Croissance;FIVG;2022-09-01;1000;A3D;trimestrielle;0.93;actif_net_avant_frais;30/360;1;0.05;;5;2
+cas_0207;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2015-08-31;;9;Ravel Entreprises V;FIVG;2015-07-01;100;A1C;mensuelle;1.4;actif_net_avant_frais;exact/365;0;0.0;;9;3
+cas_0208;0;;;;;0;Vermeil Entreprises V;FPCI;2020-05-01;100;A2C;semestrielle;0.79;actif_net_avant_frais;30/360;1;0.11;;7;1
+cas_0209;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2024-03-29;;8;Opale Capital;FIVG;2023-08-01;1000;A3C;trimestrielle;2.39;vl_prec_x_parts;exact/365;1;0.26;;7;2
+cas_0210;0;;;;;0;Zénith Patrimoine II;FPCI;2018-06-01;10;A1D;trimestrielle;2.06;an_prec_plus_souscriptions;30/360;0;0.13;;11;1
+cas_0211;1;frais_doubles;Frais de la période prélevés deux fois;2019-12-31;;6;Garance Expansion V;FIVG;2018-11-01;100;A1D;semestrielle;1.74;an_prec_plus_souscriptions;30/360;1;0.0;;8;1
+cas_0212;0;;;;;0;Rubicon Expansion;FPCI;2018-01-01;1000;A1C;semestrielle;0.92;an_prec_plus_souscriptions;exact/365;1;0.0;;6;3
+cas_0213;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-03-31;;4;Héliade Entreprises;FIVG;2019-01-01;1000;A4C;trimestrielle;2.34;an_prec_plus_souscriptions;exact/365;0;0.0;;7;1
+cas_0214;0;;;;;0;Héliade Développement III;FIVG;2015-02-01;10;A1D|A2D;mensuelle;1.3;actif_net_avant_frais;exact/365;1;0.09;;10;5
+cas_0215;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2020-04-30;;48;Lumen Avenir III;FPCI;2020-03-01;1000;A2D|A3D|A4C;mensuelle;0.94;an_prec_plus_souscriptions;exact/365;1;0.22;A2D:0.23;10;8
+cas_0216;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-04-30;A3D;1;Héliade Croissance;FIVG;2021-03-01;100;A1C|A1D|A3C|A3D;mensuelle;2.33;actif_net_moyen;exact/360;0;0.26;;9;6
+cas_0217;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-08-31;;32;Equinoxe Transmission;FIVG;2016-01-01;1000;A1D|A2C|A2D|A3C;mensuelle;1.23;nominal_x_parts;30/360;1;0.17;;12;17
+cas_0218;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2017-03-31;;2;Opale Rendement III;FPCI;2016-06-01;10;A4D;trimestrielle;2.49;actif_net_avant_frais;exact/360;1;0.0;;5;1
+cas_0219;1;frais_doubles;Frais de la période prélevés deux fois;2020-07-10;;13;Ravel Innovation III;FPCI;2020-05-01;1000;A1D|A2D;hebdomadaire;1.32;nominal_x_parts;30/360;0;0.14;;14;7
+cas_0220;0;;;;;0;Garance Avenir IV;FPCI;2014-01-01;100;A2D;trimestrielle;2.08;an_prec_plus_souscriptions;exact/365;1;0.25;;9;3
+cas_0221;1;convention_jours_erronee|nombre_parts_errone;Convention de décompte des jours différente du prospectus | Nombre de parts publié différent du registre;2020-12-31|2020-06-30;|A4C;19;Alizé Transmission;FPCI;2019-09-01;10;A1D|A2D|A4C;semestrielle;1.29;vl_prec_x_parts;exact/365;0;0.11;;8;7
+cas_0222;0;;;;;0;Héliade Croissance IV;FIVG;2018-02-01;100;A1D|A2C|A3D|A4D;mensuelle;1.11;actif_net_avant_frais;exact/360;1;0.0;;13;16
+cas_0223;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-11-30;A4C;1;Garance Horizon V;FIVG;2023-08-01;1000;A1D|A3C|A4C;mensuelle;1.5;vl_prec_x_parts;30/360;0;0.0;;12;12
+cas_0224;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-02-28;;10;Quartz Développement;FIVG;2018-05-01;10;A1C|A4C;mensuelle;1.69;nominal_x_parts;exact/365;1;0.09;A4C:0.29;13;6
+cas_0225;0;;;;;0;Lumen Transmission;FIVG;2018-01-01;10;A4C;trimestrielle;0.8;nominal_x_parts;exact/365;1;0.0;;11;4
+cas_0226;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2018-12-31;;2;Azuré Croissance;FPCI;2015-06-01;1000;A3D;semestrielle;2.33;actif_net_avant_frais;30/360;1;0.0;;9;4
+cas_0227;0;;;;;0;Calliope Expansion IV;FPCI;2015-10-01;1000;A2C;hebdomadaire;1.96;an_prec_plus_souscriptions;exact/365;1;0.29;;14;4
+cas_0228;0;;;;;0;Sénéchal Patrimoine;FPCI;2020-06-01;1000;A1C|A3D|A4D;mensuelle;1.8;an_prec_plus_souscriptions;30/360;1;0.0;;9;6
+cas_0229;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-02-28;A1C;1;Tramontane Transmission III;FIVG;2020-02-01;1000;A1C|A3D;mensuelle;0.73;nominal_x_parts;exact/365;1;0.25;;8;4
+cas_0230;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2024-12-31;A1C;9;Sénéchal Patrimoine;FIVG;2023-11-01;1000;A1C;trimestrielle;1.33;nominal_x_parts;exact/365;1;0.0;;8;2
+cas_0231;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2018-05-31;;2;Sénéchal Croissance V;FIVG;2017-09-01;100;A3D;mensuelle;2.32;actif_net_moyen;30/360;0;0.0;;10;1
+cas_0232;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-12-31;A1D;1;Lumen Croissance;FPCI;2020-06-01;10;A1D|A3C;mensuelle;2.16;actif_net_moyen;30/360;0;0.08;;9;5
+cas_0233;0;;;;;0;Vermeil Expansion;FPCI;2019-06-01;100;A3C;mensuelle;2.45;actif_net_moyen;exact/360;0;0.06;;11;5
+cas_0234;0;;;;;0;Equinoxe Croissance;FPCI;2019-04-01;1000;A2C;mensuelle;1.55;vl_prec_x_parts;30/360;1;0.17;;8;2
+cas_0235;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2017-12-29;;6;Rubicon Patrimoine;FIVG;2017-04-01;100;A3D;trimestrielle;1.54;an_prec_plus_souscriptions;exact/365;1;0.0;;7;2
+cas_0236;0;;;;;0;Rubicon Transmission III;FIVG;2020-10-01;1000;A1C|A3C|A3D|A4D;trimestrielle;2.21;vl_prec_x_parts;exact/365;1;0.28;;10;8
+cas_0237;0;;;;;0;Alizé Transmission V;FPCI;2017-04-01;10;A4D;mensuelle;1.18;actif_net_avant_frais;exact/365;1;0.11;;6;4
+cas_0238;0;;;;;0;Equinoxe Développement IV;FPCI;2014-05-01;10;A1C;trimestrielle;2.24;nominal_x_parts;exact/360;1;0.0;;7;3
+cas_0239;0;;;;;0;Ravel Développement;FIVG;2016-02-01;1000;A2D;semestrielle;1.81;vl_prec_x_parts;exact/365;0;0.05;;9;3
+cas_0240;0;;;;;0;Ménestrel Patrimoine II;FIVG;2017-09-01;100;A2C|A3C|A3D|A4D;mensuelle;1.54;vl_prec_x_parts;exact/360;1;0.0;A2C:0.57;10;9
+cas_0241;0;;;;;0;Solstice Entreprises IV;FIVG;2016-02-01;1000;A1D;trimestrielle;0.7;nominal_x_parts;30/360;1;0.3;;11;3
+cas_0242;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2023-02-28;;10;Obsidienne Croissance II;FIVG;2022-12-01;10;A2D;mensuelle;1.26;vl_prec_x_parts;30/360;1;0.22;;10;3
+cas_0243;1;frais_doubles|nombre_parts_errone;Frais de la période prélevés deux fois | Nombre de parts publié différent du registre;2019-03-29|2018-12-31;|A3C;4;Orféo Innovation II;FIVG;2018-06-01;1000;A3C;trimestrielle;2.02;nominal_x_parts;30/360;1;0.29;;7;2
+cas_0244;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2020-11-30;;6;Equinoxe Innovation V;FPCI;2020-04-01;100;A1C;mensuelle;1.19;actif_net_avant_frais;exact/360;1;0.0;;11;3
+cas_0245;0;;;;;0;Alizé Développement;FPCI;2021-10-01;1000;A4C;semestrielle;0.79;actif_net_moyen;exact/360;0;0.14;;9;2
+cas_0246;0;;;;;0;Opale Transmission;FPCI;2016-10-01;100;A1D|A4D;semestrielle;1.91;actif_net_avant_frais;30/360;1;0.25;A1D:0.53;5;5
+cas_0247;0;;;;;0;Tramontane Expansion;FPCI;2020-07-01;1000;A4C;mensuelle;1.99;vl_prec_x_parts;exact/360;1;0.0;;8;3
+cas_0248;0;;;;;0;Sénéchal Croissance V;FPCI;2016-05-01;1000;A2C|A2D|A3C;trimestrielle;1.71;an_prec_plus_souscriptions;exact/365;1;0.0;;5;5
+cas_0249;0;;;;;0;Alizé Rendement II;FIVG;2015-03-01;1000;A4C;trimestrielle;1.21;an_prec_plus_souscriptions;30/360;0;0.0;;10;5
+cas_0250;0;;;;;0;Azuré Entreprises II;FIVG;2016-02-01;100;A1C|A1D|A2D|A4D;trimestrielle;1.37;vl_prec_x_parts;30/360;1;0.0;A1C:0.7;8;7
+cas_0251;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2018-09-28;;2;Héliade Expansion III;FIVG;2016-12-01;1000;A3C;trimestrielle;0.54;actif_net_moyen;exact/365;1;0.0;;9;4
+cas_0252;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-03-31;;16;Alizé Rendement;FPCI;2014-11-01;1000;A2C|A2D|A4C|A4D;trimestrielle;1.29;nominal_x_parts;exact/360;0;0.0;A4D:0.43;8;6
+cas_0253;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2017-08-04;A3C;44;Opale Horizon;FPCI;2017-07-01;1000;A1D|A3C|A3D|A4C;hebdomadaire;1.81;actif_net_avant_frais;exact/365;0;0.28;A3D:0.72;11;13
+cas_0254;0;;;;;0;Orféo Transmission;FIVG;2021-11-01;1000;A2C;mensuelle;1.46;an_prec_plus_souscriptions;exact/365;1;0.27;;13;1
+cas_0255;0;;;;;0;Vermeil Patrimoine III;FIVG;2015-08-01;1000;A1C|A2C;trimestrielle;1.84;actif_net_avant_frais;exact/360;1;0.2;;9;6
+cas_0256;1;frais_doubles;Frais de la période prélevés deux fois;2019-12-31;;2;Ménestrel Patrimoine II;FIVG;2018-03-01;100;A3C;semestrielle;1.18;nominal_x_parts;30/360;1;0.0;;6;2
+cas_0257;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-06-30;;5;Tramontane Entreprises III;FIVG;2016-10-01;100;A1C|A3C|A3D|A4C;trimestrielle;1.99;actif_net_moyen;30/360;1;0.0;A4C:0.15;5;3
+cas_0258;0;;;;;0;Héliade Expansion;FPCI;2022-09-01;100;A2C|A4D;trimestrielle;1.85;actif_net_moyen;exact/365;1;0.0;;8;4
+cas_0259;0;;;;;0;Sénéchal Rendement V;FIVG;2021-03-01;1000;A1D;mensuelle;1.2;nominal_x_parts;exact/365;1;0.0;;12;3
+cas_0260;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-10-31;A4C;2;Solstice Rendement III;FIVG;2019-02-01;10;A4C;mensuelle;2.4;nominal_x_parts;exact/360;1;0.06;;13;5
+cas_0261;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2020-06-30;;4;Rubicon Développement;FPCI;2018-05-01;100;A2C|A4D;semestrielle;1.51;nominal_x_parts;exact/365;1;0.1;;6;3
+cas_0262;0;;;;;0;Quartz Avenir V;FPCI;2017-06-01;100;A2D|A3D;trimestrielle;1.22;an_prec_plus_souscriptions;30/360;0;0.12;A3D:0.43;10;8
+cas_0263;0;;;;;0;Sénéchal Croissance III;FPCI;2021-12-01;100;A4D;mensuelle;1.71;an_prec_plus_souscriptions;exact/365;1;0.0;;12;2
+cas_0264;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2020-11-30;A2D;32;Quartz Développement;FPCI;2020-09-01;1000;A2D|A4C|A4D;mensuelle;1.98;actif_net_moyen;30/360;1;0.0;A4C:0.35;9;7
+cas_0265;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-02-28;;24;Alizé Croissance II;FPCI;2019-07-01;1000;A1C|A1D|A3C|A3D;mensuelle;1.39;an_prec_plus_souscriptions;exact/365;1;0.08;;11;10
+cas_0266;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-04-15;A2D;2;Obsidienne Transmission;FPCI;2016-04-01;100;A1D|A2C|A2D|A3D;hebdomadaire;0.74;nominal_x_parts;exact/365;1;0.05;;8;7
+cas_0267;1;nombre_parts_errone;Nombre de parts publié différent du registre;2022-04-22;A3D;2;Lumen Patrimoine IV;FPCI;2022-04-01;1000;A2D|A3C|A3D|A4D;hebdomadaire;2.31;an_prec_plus_souscriptions;exact/360;1;0.0;A3D:0.25;13;12
+cas_0268;0;;;;;0;Cobalt Patrimoine;FPCI;2018-07-01;1000;A1D|A3D|A4C;mensuelle;1.84;an_prec_plus_souscriptions;exact/360;1;0.0;;7;8
+cas_0269;1;nombre_parts_errone;Nombre de parts publié différent du registre;2015-03-13;A3C;2;Equinoxe Croissance;FPCI;2015-02-01;100;A3C;hebdomadaire;1.95;actif_net_avant_frais;exact/365;1;0.0;;15;2
+cas_0270;0;;;;;0;Ravel Expansion;FPCI;2019-01-01;1000;A3C|A4C;mensuelle;2.18;vl_prec_x_parts;30/360;0;0.0;;7;3
+cas_0271;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2019-06-28;;2;Obsidienne Expansion IV;FIVG;2017-10-01;1000;A1D;semestrielle;2.49;an_prec_plus_souscriptions;exact/365;0;0.26;;5;2
+cas_0272;0;;;;;0;Rubicon Avenir;FIVG;2020-07-01;1000;A1D|A2C|A3D|A4C;semestrielle;2.13;nominal_x_parts;30/360;1;0.0;;6;8
+cas_0273;0;;;;;0;Lumen Horizon IV;FIVG;2022-12-01;1000;A4D;trimestrielle;1.35;actif_net_moyen;30/360;1;0.0;;9;2
+cas_0274;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2015-04-03;;16;Cobalt Transmission III;FPCI;2015-04-01;1000;A1D|A3D;hebdomadaire;2.02;actif_net_avant_frais;30/360;1;0.14;A1D:0.19;8;3
+cas_0275;1;taux_frais_errone|inversion_chiffres;Taux de frais de gestion appliqué différent du prospectus | Inversion de deux chiffres dans la VL publiée;2020-06-30|2020-06-30;|A4C;24;Rubicon Patrimoine V;FIVG;2018-02-01;1000;A1D|A4C|A4D;semestrielle;1.27;actif_net_avant_frais;30/360;1;0.0;A4D:0.53;9;6
+cas_0276;1;nombre_parts_errone;Nombre de parts publié différent du registre;2017-12-29;A1D;2;Azuré Expansion;FPCI;2015-07-01;1000;A1C|A1D|A2C|A4D;semestrielle;1.35;actif_net_avant_frais;exact/365;1;0.22;A2C:0.71;7;6
+cas_0277;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-02-28;A2D;2;Ravel Innovation;FPCI;2018-09-01;1000;A2D|A3D|A4D;mensuelle;1.01;nominal_x_parts;exact/365;1;0.0;;7;4
+cas_0278;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2021-05-31;A2C;40;Alizé Rendement IV;FIVG;2021-04-01;1000;A2C|A4D;mensuelle;1.38;nominal_x_parts;30/360;1;0.0;A4D:0.2;12;6
+cas_0279;0;;;;;0;Azuré Entreprises;FIVG;2019-07-01;10;A2C|A2D|A3D|A4C;trimestrielle;1.49;actif_net_moyen;exact/360;0;0.29;;11;14
+cas_0280;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2016-12-30;;5;Rubicon Rendement;FIVG;2016-10-01;1000;A1D;mensuelle;0.73;an_prec_plus_souscriptions;exact/360;1;0.07;;8;2
+cas_0281;0;;;;;0;Pléiade Avenir V;FPCI;2016-12-01;10;A2C|A3C|A4C;mensuelle;0.87;vl_prec_x_parts;30/360;1;0.0;A3C:0.36;8;6
+cas_0282;0;;;;;0;Sirocco Patrimoine IV;FPCI;2016-06-01;100;A4D;mensuelle;0.87;an_prec_plus_souscriptions;exact/360;1;0.0;;10;2
+cas_0283;0;;;;;0;Zénith Transmission III;FIVG;2019-11-01;100;A1C;semestrielle;1.68;an_prec_plus_souscriptions;exact/360;1;0.25;;5;1
+cas_0284;0;;;;;0;Rubicon Patrimoine;FIVG;2020-01-01;1000;A4C;semestrielle;2.06;an_prec_plus_souscriptions;exact/365;1;0.0;;9;2
+cas_0285;0;;;;;0;Rubicon Rendement III;FIVG;2014-07-01;100;A1D|A4D;semestrielle;1.53;actif_net_moyen;exact/365;1;0.0;;6;3
+cas_0286;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2017-12-29;A2D;1;Equinoxe Développement II;FPCI;2017-07-01;10;A2C|A2D;trimestrielle;0.86;actif_net_moyen;exact/360;1;0.0;;5;5
+cas_0287;1;nombre_parts_errone;Nombre de parts publié différent du registre;2024-04-30;A2D;2;Calliope Rendement V;FPCI;2023-11-01;100;A2D;mensuelle;1.51;nominal_x_parts;30/360;1;0.13;;8;2
+cas_0288;1;frais_doubles;Frais de la période prélevés deux fois;2020-12-31;;21;Calliope Avenir IV;FPCI;2020-05-01;100;A1C|A1D|A2C|A3C;semestrielle;2.01;actif_net_moyen;exact/365;0;0.0;;6;8
+cas_0289;0;;;;;0;Vermeil Entreprises;FIVG;2020-02-01;1000;A3D;semestrielle;1.32;an_prec_plus_souscriptions;30/360;1;0.11;;9;1
+cas_0290;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2017-08-31;A2D;1;Obsidienne Patrimoine;FPCI;2017-05-01;100;A1C|A2D|A3D|A4C;mensuelle;1.85;vl_prec_x_parts;exact/360;1;0.0;;6;3
+cas_0291;0;;;;;0;Ravel Capital III;FPCI;2019-12-01;1000;A1D|A4C;trimestrielle;1.29;actif_net_avant_frais;exact/365;0;0.23;;11;3
+cas_0292;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2017-06-30;;7;Pléiade Développement V;FPCI;2017-05-01;1000;A1D;trimestrielle;0.97;vl_prec_x_parts;30/360;1;0.0;;5;1
+cas_0293;0;;;;;0;Solstice Transmission;FPCI;2019-02-01;100;A2C;trimestrielle;2.06;an_prec_plus_souscriptions;exact/365;0;0.0;;11;3
+cas_0294;0;;;;;0;Tramontane Croissance IV;FIVG;2018-04-01;100;A1D|A2D|A3C|A3D;trimestrielle;2.42;nominal_x_parts;exact/360;0;0.0;A3C:0.27;6;3
+cas_0295;0;;;;;0;Cobalt Capital;FIVG;2022-09-01;10;A2C;mensuelle;2.16;an_prec_plus_souscriptions;exact/365;1;0.29;;9;2
+cas_0296;0;;;;;0;Azuré Capital;FIVG;2020-02-01;1000;A3D;semestrielle;2.46;actif_net_moyen;30/360;0;0.15;;8;2
+cas_0297;0;;;;;0;Sénéchal Développement V;FIVG;2019-01-01;1000;A1D;mensuelle;1.46;actif_net_moyen;exact/360;1;0.0;;6;3
+cas_0298;0;;;;;0;Lumen Innovation;FIVG;2018-07-01;1000;A1C|A2C|A4C;hebdomadaire;0.55;nominal_x_parts;30/360;1;0.0;;15;11
+cas_0299;0;;;;;0;Héliade Expansion;FIVG;2017-12-01;1000;A1C;hebdomadaire;1.81;an_prec_plus_souscriptions;exact/365;1;0.12;;13;2
+cas_0300;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-03-31;;15;Méridien Horizon;FPCI;2020-10-01;100;A4D;trimestrielle;1.83;actif_net_avant_frais;exact/360;1;0.0;;10;3
+cas_0301;0;;;;;0;Sirocco Avenir;FPCI;2018-03-01;100;A1C|A2C|A3C|A4D;mensuelle;1.27;nominal_x_parts;30/360;1;0.28;A4D:0.11;13;15
+cas_0302;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2018-12-31;;4;Garance Rendement;FPCI;2016-03-01;1000;A1C|A4D;semestrielle;2.05;nominal_x_parts;exact/360;0;0.16;;7;3
+cas_0303;0;;;;;0;Quartz Développement IV;FIVG;2023-07-01;1000;A1D|A2C|A4C;mensuelle;1.72;an_prec_plus_souscriptions;exact/360;1;0.0;;8;9
+cas_0304;0;;;;;0;Alizé Croissance;FPCI;2021-12-01;1000;A1D|A2C|A3D|A4C;semestrielle;1.63;nominal_x_parts;30/360;0;0.13;;6;11
+cas_0305;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2019-07-31;;12;Zénith Rendement;FPCI;2018-10-01;100;A2D|A3D;mensuelle;0.64;an_prec_plus_souscriptions;30/360;1;0.0;;13;4
+cas_0306;1;nombre_parts_errone;Nombre de parts publié différent du registre;2017-09-29;A1C;2;Lumen Patrimoine;FIVG;2017-03-01;100;A1C|A2C|A3D|A4D;mensuelle;1.79;an_prec_plus_souscriptions;exact/360;1;0.0;;8;10
+cas_0307;1;frais_doubles;Frais de la période prélevés deux fois;2017-12-29;;13;Lumen Transmission IV;FIVG;2017-01-01;100;A1C|A1D|A2C|A2D;trimestrielle;1.55;vl_prec_x_parts;exact/360;1;0.0;;6;7
+cas_0308;1;frais_specifiques_mal_affectes|nombre_parts_errone;Frais propres à une catégorie imputés à une autre catégorie | Nombre de parts publié différent du registre;2020-12-31|2021-02-26;A1C|A2C;13;Solstice Développement;FIVG;2020-11-01;1000;A1C|A2C;mensuelle;0.51;actif_net_avant_frais;exact/360;1;0.14;A2C:0.31;6;2
+cas_0309;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2018-03-30;A2D;1;Méridien Innovation II;FIVG;2018-03-01;10;A2D;mensuelle;1.78;actif_net_moyen;30/360;1;0.0;;6;1
+cas_0310;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-12-29;;8;Obsidienne Capital II;FPCI;2015-08-01;100;A1D;semestrielle;1.65;vl_prec_x_parts;exact/360;1;0.12;;9;4
+cas_0311;0;;;;;0;Garance Croissance III;FIVG;2019-09-01;10;A1D|A3D|A4C;semestrielle;0.64;an_prec_plus_souscriptions;30/360;0;0.0;;6;6
+cas_0312;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-06-28;A2D;1;Quartz Patrimoine;FPCI;2017-09-01;100;A2C|A2D;semestrielle;2.25;nominal_x_parts;exact/365;1;0.13;;9;6
+cas_0313;0;;;;;0;Obsidienne Entreprises;FIVG;2018-01-01;1000;A2C|A3C;mensuelle;1.68;actif_net_avant_frais;30/360;1;0.0;A3C:0.65;11;5
+cas_0314;0;;;;;0;Méridien Avenir;FIVG;2020-03-01;100;A1C|A2D;trimestrielle;1.34;vl_prec_x_parts;exact/360;1;0.0;A1C:0.14;6;3
+cas_0315;0;;;;;0;Cobalt Expansion;FIVG;2022-10-01;1000;A1C|A2C|A2D|A3D;mensuelle;0.96;actif_net_moyen;exact/365;1;0.0;;13;14
+cas_0316;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2022-05-31;;8;Garance Rendement IV;FPCI;2021-10-01;100;A1C|A2C|A3C|A3D;mensuelle;1.15;actif_net_moyen;exact/365;0;0.0;A3C:0.23;9;11
+cas_0317;0;;;;;0;Solstice Expansion III;FIVG;2019-09-01;1000;A4C;mensuelle;1.21;vl_prec_x_parts;exact/360;1;0.0;;10;1
+cas_0318;0;;;;;0;Equinoxe Croissance III;FPCI;2019-11-01;10;A1C|A1D;mensuelle;0.67;actif_net_avant_frais;exact/365;1;0.0;A1D:0.51;13;6
+cas_0319;0;;;;;0;Lumen Croissance IV;FIVG;2021-07-01;1000;A3C;mensuelle;1.58;actif_net_moyen;exact/360;1;0.09;;12;4
+cas_0320;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-07-26;A4C;2;Rubicon Entreprises;FPCI;2019-07-01;1000;A1C|A1D|A4C|A4D;hebdomadaire;0.97;actif_net_avant_frais;exact/365;1;0.0;;15;11
+cas_0321;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2017-02-03;A2C;27;Calliope Horizon V;FPCI;2017-01-01;100;A1C|A2C|A3C|A3D;hebdomadaire;1.35;nominal_x_parts;exact/365;1;0.06;;8;7
+cas_0322;0;;;;;0;Méridien Capital III;FPCI;2016-07-01;1000;A1C|A2C|A2D|A3D;mensuelle;2.29;nominal_x_parts;30/360;1;0.0;A2D:0.33;7;7
+cas_0323;0;;;;;0;Azuré Horizon;FIVG;2022-08-01;1000;A2D|A3C|A4D;mensuelle;0.89;an_prec_plus_souscriptions;30/360;1;0.0;;11;6
+cas_0324;0;;;;;0;Zénith Expansion II;FIVG;2022-11-01;1000;A1C|A2D;mensuelle;0.53;actif_net_avant_frais;30/360;1;0.16;;6;5
+cas_0325;0;;;;;0;Sénéchal Rendement V;FIVG;2021-06-01;1000;A1C|A3C|A3D;mensuelle;1.24;an_prec_plus_souscriptions;exact/360;1;0.0;A1C:0.45;12;5
+cas_0326;0;;;;;0;Sirocco Rendement;FPCI;2023-09-01;100;A2C;trimestrielle;1.12;vl_prec_x_parts;exact/365;0;0.0;;6;2
+cas_0327;0;;;;;0;Sénéchal Expansion II;FIVG;2022-02-01;100;A1D|A3D;mensuelle;1.07;actif_net_moyen;30/360;0;0.18;;12;6
+cas_0328;1;inversion_chiffres|nombre_parts_errone;Inversion de deux chiffres dans la VL publiée | Nombre de parts publié différent du registre;2018-08-31|2018-10-31;A3C|A3C;3;Calliope Transmission;FPCI;2018-06-01;100;A3C;mensuelle;1.78;actif_net_avant_frais;exact/365;1;0.0;;10;4
+cas_0329;1;frais_doubles;Frais de la période prélevés deux fois;2014-04-11;;28;Sénéchal Capital;FIVG;2014-04-01;1000;A1C|A1D|A3D;hebdomadaire;1.3;vl_prec_x_parts;exact/365;1;0.2;;9;8
+cas_0330;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2019-06-28;A3C;8;Méridien Horizon;FIVG;2019-05-01;1000;A3C;trimestrielle;1.59;actif_net_avant_frais;exact/360;0;0.23;;5;2
+cas_0331;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2014-01-31;;12;Calliope Avenir IV;FPCI;2014-01-01;1000;A1C;mensuelle;1.08;actif_net_avant_frais;30/360;0;0.0;;11;4
+cas_0332;0;;;;;0;Rubicon Patrimoine IV;FPCI;2023-05-01;1000;A1C|A3C|A4D;semestrielle;1.81;vl_prec_x_parts;exact/360;0;0.0;;6;4
+cas_0333;1;assiette_frais_erronee|nombre_parts_errone;Assiette des frais de gestion différente du prospectus | Nombre de parts publié différent du registre;2021-11-19|2021-12-03;|A3D;48;Garance Patrimoine V;FIVG;2021-10-01;1000;A1D|A3D|A4D;hebdomadaire;0.78;nominal_x_parts;exact/360;1;0.16;;15;11
+cas_0334;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2015-02-27;;58;Obsidienne Développement;FIVG;2015-01-01;1000;A2C|A3D|A4C|A4D;mensuelle;1.5;nominal_x_parts;exact/365;1;0.0;;11;11
+cas_0335;1;convention_jours_erronee|nombre_parts_errone;Convention de décompte des jours différente du prospectus | Nombre de parts publié différent du registre;2019-10-31|2019-08-30;|A2C;10;Garance Patrimoine II;FIVG;2019-07-01;1000;A1C|A2C;mensuelle;1.26;actif_net_avant_frais;exact/365;1;0.0;;6;3
+cas_0336;0;;;;;0;Obsidienne Entreprises III;FPCI;2014-07-01;10;A2C|A3C;semestrielle;2.03;actif_net_moyen;exact/365;1;0.0;A3C:0.54;6;4
+cas_0337;1;nombre_parts_errone;Nombre de parts publié différent du registre;2023-06-30;A4D;2;Sirocco Horizon II;FIVG;2021-04-01;100;A3C|A4C|A4D;semestrielle;2.02;an_prec_plus_souscriptions;30/360;1;0.0;A4C:0.2;8;5
+cas_0338;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2017-06-30;;12;Pléiade Patrimoine IV;FIVG;2016-10-01;1000;A1D|A2C;trimestrielle;0.78;an_prec_plus_souscriptions;exact/360;1;0.19;A2C:0.16;6;4
+cas_0339;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2015-06-26;;2;Bastide Entreprises;FPCI;2015-04-01;100;A2D;hebdomadaire;1.84;an_prec_plus_souscriptions;exact/365;0;0.0;;15;5
+cas_0340;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2014-12-26;;16;Alizé Rendement II;FPCI;2014-12-01;1000;A1D|A4D;hebdomadaire;1.82;nominal_x_parts;30/360;1;0.0;A4D:0.26;8;3
+cas_0341;0;;;;;0;Vermeil Capital V;FIVG;2022-09-01;100;A3D;trimestrielle;1.47;vl_prec_x_parts;exact/360;1;0.0;;5;1
+cas_0342;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-01-20;;9;Ravel Patrimoine III;FIVG;2022-11-01;100;A1D|A3D|A4C|A4D;hebdomadaire;1.09;actif_net_avant_frais;30/360;1;0.08;;14;14
+cas_0343;0;;;;;0;Pléiade Patrimoine II;FIVG;2021-12-01;100;A1D|A2C|A3C|A3D;semestrielle;2.47;actif_net_moyen;30/360;0;0.0;A1D:0.35;9;9
+cas_0344;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2018-12-31;;2;Calliope Expansion III;FPCI;2018-06-01;1000;A2D;mensuelle;1.44;vl_prec_x_parts;exact/360;0;0.23;;8;2
+cas_0345;0;;;;;0;Orféo Capital II;FPCI;2016-10-01;100;A2C|A3D;mensuelle;0.91;vl_prec_x_parts;30/360;1;0.25;A2C:0.73;9;5
+cas_0346;0;;;;;0;Equinoxe Entreprises;FIVG;2022-08-01;1000;A2C;trimestrielle;2.02;actif_net_moyen;exact/365;0;0.0;;9;2
+cas_0347;0;;;;;0;Obsidienne Transmission V;FIVG;2015-07-01;10;A2C|A4C;hebdomadaire;0.71;an_prec_plus_souscriptions;exact/360;1;0.0;;14;10
+cas_0348;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2018-09-28;;17;Ravel Avenir;FPCI;2018-05-01;1000;A1D|A2D|A3C|A3D;trimestrielle;2.11;vl_prec_x_parts;30/360;0;0.05;;8;8
+cas_0349;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2021-11-30;;24;Zénith Innovation;FIVG;2021-10-01;1000;A1D|A2D;mensuelle;2.07;an_prec_plus_souscriptions;exact/360;0;0.0;;9;2
+cas_0350;0;;;;;0;Tramontane Capital II;FIVG;2021-07-01;10;A1D|A2D|A3C;trimestrielle;1.95;actif_net_moyen;exact/365;0;0.27;A3C:0.76;8;5
+cas_0351;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2019-06-28;;3;Sirocco Développement V;FIVG;2017-11-01;100;A1C|A4D;semestrielle;1.23;nominal_x_parts;exact/365;1;0.0;;5;4
+cas_0352;0;;;;;0;Bastide Innovation;FIVG;2014-06-01;1000;A3C;trimestrielle;1.17;vl_prec_x_parts;exact/360;0;0.0;;6;1
+cas_0353;0;;;;;0;Vermeil Horizon IV;FPCI;2020-10-01;100;A2D|A3C;trimestrielle;0.62;vl_prec_x_parts;exact/360;0;0.0;;11;3
+cas_0354;0;;;;;0;Pléiade Rendement;FIVG;2015-11-01;1000;A2D|A3C;mensuelle;1.83;an_prec_plus_souscriptions;exact/365;1;0.0;;11;5
+cas_0355;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2020-06-30;;8;Rubicon Horizon;FIVG;2020-01-01;1000;A4C|A4D;mensuelle;2.45;actif_net_avant_frais;exact/365;1;0.1;A4C:0.14;8;5
+cas_0356;0;;;;;0;Cobalt Capital V;FPCI;2023-05-01;100;A1D|A2C|A3C;mensuelle;1.52;actif_net_moyen;exact/360;1;0.0;A3C:0.37;11;9
+cas_0357;0;;;;;0;Tramontane Expansion V;FPCI;2021-09-01;100;A1C|A3C;trimestrielle;0.89;actif_net_moyen;30/360;1;0.0;A3C:0.16;10;8
+cas_0358;0;;;;;0;Quartz Rendement;FPCI;2014-05-01;1000;A2C;trimestrielle;1.33;an_prec_plus_souscriptions;exact/365;1;0.0;;6;1
+cas_0359;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2024-03-29;;40;Lumen Développement;FPCI;2023-07-01;1000;A1C|A2C|A3C|A3D;trimestrielle;2.08;vl_prec_x_parts;exact/365;1;0.0;;8;8
+cas_0360;0;;;;;0;Méridien Capital III;FIVG;2014-09-01;100;A1D|A3C;mensuelle;2.42;actif_net_moyen;exact/365;0;0.0;A3C:0.12;11;4
+cas_0361;0;;;;;0;Opale Expansion;FIVG;2017-09-01;1000;A1D|A2C;trimestrielle;1.3;nominal_x_parts;exact/360;1;0.0;;5;3
+cas_0362;0;;;;;0;Quartz Rendement;FIVG;2019-09-01;1000;A4C;mensuelle;1.86;actif_net_moyen;exact/360;1;0.27;;6;3
+cas_0363;1;inversion_chiffres|nombre_parts_errone;Inversion de deux chiffres dans la VL publiée | Nombre de parts publié différent du registre;2023-09-29|2024-06-28;A4D|A4D;3;Equinoxe Transmission IV;FIVG;2023-06-01;1000;A4D;trimestrielle;1.87;actif_net_moyen;exact/365;1;0.14;;7;2
+cas_0364;0;;;;;0;Obsidienne Capital;FPCI;2017-08-01;1000;A2C|A3C|A4C;mensuelle;1.68;nominal_x_parts;exact/365;1;0.05;;11;8
+cas_0365;1;convention_jours_erronee|nombre_parts_errone;Convention de décompte des jours différente du prospectus | Nombre de parts publié différent du registre;2021-07-09|2021-07-09;|A3C;7;Sénéchal Avenir II;FPCI;2021-06-01;10;A3C;hebdomadaire;0.68;nominal_x_parts;exact/365;1;0.22;;11;2
+cas_0366;1;souscription_omise|nombre_parts_errone;Souscription du registre non prise en compte dans les parts et l'actif net | Nombre de parts publié différent du registre;2018-04-30|2017-12-29;A2D|A2D;58;Garance Avenir;FIVG;2017-12-01;1000;A1C|A2D|A4C;mensuelle;2.36;an_prec_plus_souscriptions;exact/360;0;0.28;;13;11
+cas_0367;0;;;;;0;Zénith Croissance III;FIVG;2022-07-01;10;A1C|A2C|A2D|A4D;semestrielle;0.81;nominal_x_parts;30/360;0;0.0;A4D:0.63;7;6
+cas_0368;0;;;;;0;Rubicon Expansion III;FIVG;2021-04-01;1000;A3C;mensuelle;2.03;actif_net_moyen;30/360;1;0.12;;10;2
+cas_0369;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-06-30;A1C;1;Héliade Développement;FIVG;2022-05-01;10;A1C|A3C|A4D;semestrielle;0.57;nominal_x_parts;30/360;0;0.0;;8;9
+cas_0370;1;frais_doubles;Frais de la période prélevés deux fois;2021-03-31;;6;Sirocco Patrimoine;FIVG;2019-09-01;100;A1D|A2C|A3C;trimestrielle;1.75;an_prec_plus_souscriptions;30/360;0;0.26;;9;5
+cas_0371;0;;;;;0;Cobalt Rendement;FIVG;2022-11-01;100;A4C;mensuelle;2.23;an_prec_plus_souscriptions;30/360;1;0.14;;6;2
+cas_0372;0;;;;;0;Méridien Avenir III;FPCI;2016-05-01;1000;A1D|A2C|A2D|A3D;trimestrielle;1.39;nominal_x_parts;exact/360;0;0.17;A1D:0.49;8;10
+cas_0373;0;;;;;0;Sénéchal Entreprises;FPCI;2019-09-01;1000;A1C|A4C;mensuelle;1.29;actif_net_moyen;30/360;1;0.13;A4C:0.74;7;6
+cas_0374;0;;;;;0;Sénéchal Développement;FIVG;2015-12-01;10;A1D|A2D|A3C;mensuelle;0.91;actif_net_moyen;exact/365;1;0.23;;7;6
+cas_0375;0;;;;;0;Orféo Entreprises;FPCI;2017-05-01;100;A4C;trimestrielle;1.16;vl_prec_x_parts;30/360;0;0.0;;10;3
+cas_0376;1;frais_doubles;Frais de la période prélevés deux fois;2020-12-31;;2;Azuré Patrimoine II;FIVG;2020-02-01;10;A4D;trimestrielle;0.57;nominal_x_parts;30/360;1;0.3;;9;3
+cas_0377;0;;;;;0;Sénéchal Entreprises IV;FPCI;2015-06-01;100;A1C|A1D|A2C|A4D;hebdomadaire;1.54;nominal_x_parts;exact/365;1;0.06;;10;9
+cas_0378;0;;;;;0;Obsidienne Innovation;FIVG;2014-03-01;1000;A2D|A3D;mensuelle;1.36;nominal_x_parts;30/360;1;0.0;A3D:0.32;8;5
+cas_0379;0;;;;;0;Ménestrel Entreprises;FPCI;2014-05-01;10;A1C|A1D|A2D|A4D;semestrielle;1.22;actif_net_avant_frais;30/360;1;0.15;;5;8
+cas_0380;0;;;;;0;Ravel Patrimoine III;FPCI;2016-06-01;1000;A4D;semestrielle;2.19;nominal_x_parts;exact/365;1;0.2;;5;1
+cas_0381;0;;;;;0;Rubicon Croissance V;FIVG;2015-04-01;1000;A1C|A2D|A4C;mensuelle;2.21;actif_net_avant_frais;30/360;0;0.0;A4C:0.62;10;7
+cas_0382;0;;;;;0;Solstice Avenir IV;FPCI;2014-10-01;1000;A2C|A2D|A3D|A4C;trimestrielle;2.09;actif_net_avant_frais;exact/360;1;0.0;A2C:0.18;8;8
+cas_0383;0;;;;;0;Orféo Croissance II;FIVG;2019-08-01;100;A1C|A2C|A2D|A3D;mensuelle;0.79;nominal_x_parts;exact/360;1;0.05;A3D:0.29;13;12
+cas_0384;0;;;;;0;Bastide Expansion III;FPCI;2015-01-01;100;A2C|A2D|A4D;trimestrielle;0.63;vl_prec_x_parts;exact/360;0;0.19;;11;8
+cas_0385;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2015-06-30;A4D;36;Héliade Développement;FPCI;2015-04-01;1000;A1D|A3C|A4C|A4D;mensuelle;1.46;actif_net_avant_frais;30/360;1;0.0;;7;8
+cas_0386;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-07-03;A1C;1;Obsidienne Innovation IV;FPCI;2020-06-01;100;A1C|A4C;hebdomadaire;1.39;nominal_x_parts;exact/360;1;0.27;A1C:0.2;8;5
+cas_0387;0;;;;;0;Héliade Innovation;FPCI;2014-08-01;1000;A1C|A4D;mensuelle;1.57;actif_net_avant_frais;30/360;0;0.0;A1C:0.76;13;7
+cas_0388;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-04-30;A4D;1;Pléiade Transmission IV;FIVG;2020-12-01;10;A1D|A4D;mensuelle;2.45;an_prec_plus_souscriptions;30/360;1;0.0;A1D:0.42;8;5
+cas_0389;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2022-09-30;A1D;15;Méridien Patrimoine;FPCI;2021-07-01;10;A1D|A3D;trimestrielle;1.41;an_prec_plus_souscriptions;30/360;0;0.0;A3D:0.28;8;5
+cas_0390;0;;;;;0;Opale Croissance;FPCI;2018-09-01;10;A4C;trimestrielle;1.6;nominal_x_parts;exact/360;1;0.0;;6;2
+cas_0391;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-12-29;;6;Alizé Développement III;FIVG;2023-04-01;10;A1C|A2D;mensuelle;0.76;an_prec_plus_souscriptions;exact/360;0;0.0;;12;5
+cas_0392;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2014-09-30;A2C;1;Zénith Innovation III;FIVG;2014-03-01;1000;A2C|A2D;trimestrielle;2.5;actif_net_moyen;30/360;0;0.0;;5;6
+cas_0393;0;;;;;0;Quartz Horizon;FIVG;2017-06-01;100;A3C|A4C;trimestrielle;2.22;vl_prec_x_parts;exact/365;0;0.0;;6;4
+cas_0394;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-01-29;A2D;63;Equinoxe Innovation;FPCI;2015-12-01;1000;A1D|A2D|A3C|A4C;mensuelle;1.59;actif_net_avant_frais;exact/360;1;0.0;;11;12
+cas_0395;0;;;;;0;Ménestrel Horizon III;FIVG;2014-08-01;1000;A4D;mensuelle;0.52;vl_prec_x_parts;30/360;0;0.17;;12;6
+cas_0396;1;souscription_omise|nombre_parts_errone;Souscription du registre non prise en compte dans les parts et l'actif net | Nombre de parts publié différent du registre;2016-07-15|2016-08-12;A4C|A1C;62;Bastide Croissance;FIVG;2016-07-01;100;A1C|A1D|A4C;hebdomadaire;1.91;actif_net_moyen;30/360;1;0.0;A4C:0.19;11;5
+cas_0397;1;frais_doubles;Frais de la période prélevés deux fois;2019-03-29;;3;Sirocco Transmission;FPCI;2018-12-01;1000;A4C;mensuelle;2.32;an_prec_plus_souscriptions;exact/365;1;0.09;;6;2
+cas_0398;0;;;;;0;Opale Horizon II;FPCI;2019-07-01;100;A3C;trimestrielle;1.08;vl_prec_x_parts;30/360;1;0.0;;8;3
+cas_0399;0;;;;;0;Rubicon Croissance;FPCI;2015-01-01;100;A1C|A2C|A3D;mensuelle;1.4;an_prec_plus_souscriptions;30/360;0;0.0;A3D:0.48;11;8
+cas_0400;0;;;;;0;Pléiade Avenir III;FPCI;2023-02-01;100;A1C|A2C|A3C;trimestrielle;0.58;vl_prec_x_parts;30/360;1;0.16;A2C:0.3;7;4
+cas_0401;1;frais_doubles|nombre_parts_errone;Frais de la période prélevés deux fois | Nombre de parts publié différent du registre;2015-12-31|2015-12-31;|A2C;25;Solstice Transmission IV;FIVG;2014-12-01;1000;A1D|A2C|A2D|A4D;trimestrielle;1.27;nominal_x_parts;exact/360;1;0.0;A4D:0.27;8;8
+cas_0402;1;nombre_parts_errone;Nombre de parts publié différent du registre;2015-12-31;A2D;2;Ménestrel Entreprises III;FPCI;2015-01-01;1000;A2D|A4C;trimestrielle;0.8;actif_net_avant_frais;30/360;1;0.2;;5;3
+cas_0403;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2015-12-31;;36;Vermeil Croissance V;FPCI;2015-06-01;1000;A1C|A3D|A4D;trimestrielle;1.59;nominal_x_parts;exact/365;0;0.16;;9;6
+cas_0404;0;;;;;0;Ménestrel Expansion IV;FIVG;2021-08-01;10;A1C|A2C|A2D|A4D;mensuelle;2.16;vl_prec_x_parts;exact/365;1;0.08;A1C:0.4;10;9
+cas_0405;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-12-29;;14;Azuré Expansion III;FIVG;2023-07-01;100;A4D;trimestrielle;1.06;nominal_x_parts;exact/360;1;0.22;;9;4
+cas_0406;1;nombre_parts_errone;Nombre de parts publié différent du registre;2018-12-31;A3C;2;Bastide Expansion V;FIVG;2018-03-01;10;A1C|A2C|A2D|A3C;semestrielle;1.92;nominal_x_parts;exact/365;1;0.11;;7;5
+cas_0407;0;;;;;0;Obsidienne Avenir;FIVG;2018-04-01;10;A4D;semestrielle;2.11;actif_net_moyen;exact/365;1;0.0;;6;1
+cas_0408;1;frais_doubles;Frais de la période prélevés deux fois;2023-12-29;;14;Calliope Développement II;FPCI;2023-03-01;1000;A1D|A2C|A3C|A3D;mensuelle;1.94;vl_prec_x_parts;30/360;0;0.16;;12;18
+cas_0409;0;;;;;0;Sirocco Horizon III;FPCI;2016-07-01;1000;A1D|A2D;mensuelle;1.71;actif_net_moyen;exact/360;1;0.19;A1D:0.17;10;4
+cas_0410;0;;;;;0;Alizé Transmission II;FIVG;2023-07-01;10;A1D|A3C;semestrielle;1.88;actif_net_moyen;exact/360;1;0.0;A1D:0.28;9;5
+cas_0411;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-07-15;A2C;55;Sirocco Entreprises IV;FIVG;2016-07-01;1000;A1C|A1D|A2C;hebdomadaire;1.41;an_prec_plus_souscriptions;exact/360;1;0.1;;13;9
+cas_0412;0;;;;;0;Bastide Développement II;FPCI;2018-11-01;1000;A3C;mensuelle;0.64;actif_net_avant_frais;exact/365;0;0.25;;13;3
+cas_0413;0;;;;;0;Héliade Expansion V;FIVG;2022-08-01;1000;A1D|A2D;trimestrielle;1.62;vl_prec_x_parts;30/360;1;0.06;;8;6
+cas_0414;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2025-06-30;A1D;4;Ménestrel Horizon;FIVG;2022-12-01;1000;A1D|A3C;semestrielle;1.55;vl_prec_x_parts;exact/360;1;0.0;A3C:0.32;7;2
+cas_0415;0;;;;;0;Tramontane Croissance;FIVG;2014-10-01;1000;A1C|A2C|A3D;semestrielle;0.88;nominal_x_parts;30/360;0;0.0;A2C:0.54;8;7
+cas_0416;0;;;;;0;Equinoxe Rendement;FIVG;2018-07-01;1000;A3C;trimestrielle;1.15;actif_net_avant_frais;exact/365;0;0.07;;8;3
+cas_0417;0;;;;;0;Ravel Avenir V;FPCI;2022-08-01;10;A1D|A4C;trimestrielle;1.76;nominal_x_parts;exact/360;1;0.13;;11;7
+cas_0418;0;;;;;0;Héliade Expansion III;FPCI;2015-12-01;10;A1D|A4D;trimestrielle;2.01;actif_net_avant_frais;exact/365;1;0.26;;9;8
+cas_0419;1;frais_doubles;Frais de la période prélevés deux fois;2017-12-29;;17;Calliope Expansion;FIVG;2017-05-01;1000;A3C|A3D;trimestrielle;1.08;an_prec_plus_souscriptions;exact/360;0;0.28;;9;5
+cas_0420;1;nombre_parts_errone;Nombre de parts publié différent du registre;2020-06-30;A1C;2;Sirocco Horizon V;FIVG;2018-06-01;10;A1C;trimestrielle;1.51;actif_net_avant_frais;exact/360;1;0.0;;11;1
+cas_0421;1;frais_doubles;Frais de la période prélevés deux fois;2025-12-31;;6;Ravel Transmission;FIVG;2022-10-01;1000;A1C|A2D|A3C;semestrielle;1.62;nominal_x_parts;30/360;0;0.0;A3C:0.48;8;8
+cas_0422;0;;;;;0;Pléiade Innovation II;FPCI;2022-05-01;1000;A2C|A3C|A4C|A4D;mensuelle;1.35;actif_net_moyen;exact/365;0;0.0;;13;9
+cas_0423;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-12-30;;18;Méridien Rendement IV;FPCI;2016-12-01;1000;A1D;mensuelle;2.27;an_prec_plus_souscriptions;30/360;1;0.3;;10;2
+cas_0424;0;;;;;0;Bastide Innovation V;FIVG;2014-06-01;1000;A1C|A2D|A4C;trimestrielle;1.36;an_prec_plus_souscriptions;exact/365;1;0.12;;6;5
+cas_0425;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2017-07-31;A1D;1;Bastide Horizon IV;FIVG;2017-03-01;1000;A1D|A3C|A3D;mensuelle;2.23;an_prec_plus_souscriptions;exact/365;0;0.25;A3C:0.62;6;7
+cas_0426;0;;;;;0;Cobalt Entreprises V;FIVG;2016-02-01;100;A1D|A2D|A3C;trimestrielle;2.29;actif_net_avant_frais;exact/360;1;0.17;;11;5
+cas_0427;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-06-30;;12;Zénith Avenir;FPCI;2019-11-01;1000;A2C|A3D;trimestrielle;1.69;vl_prec_x_parts;30/360;1;0.07;;6;4
+cas_0428;0;;;;;0;Lumen Avenir IV;FIVG;2018-04-01;100;A2C|A4C;mensuelle;1.11;nominal_x_parts;30/360;1;0.13;A4C:0.56;11;5
+cas_0429;0;;;;;0;Garance Croissance;FPCI;2016-08-01;1000;A2C|A3C|A3D;mensuelle;1.41;actif_net_avant_frais;exact/365;1;0.12;A2C:0.32;12;10
+cas_0430;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-07-29;A3D;3;Obsidienne Développement III;FPCI;2015-10-01;100;A3D;mensuelle;1.66;an_prec_plus_souscriptions;30/360;1;0.11;;11;3
+cas_0431;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2017-01-31;A3D;1;Orféo Patrimoine II;FIVG;2016-08-01;100;A3D;mensuelle;1.41;actif_net_avant_frais;exact/360;0;0.0;;8;4
+cas_0432;0;;;;;0;Pléiade Patrimoine;FPCI;2022-09-01;1000;A1C|A4D;semestrielle;1.98;actif_net_moyen;30/360;1;0.0;;8;6
+cas_0433;0;;;;;0;Calliope Expansion;FIVG;2023-10-01;10;A1D|A3C;trimestrielle;0.63;nominal_x_parts;exact/365;1;0.0;A3C:0.22;5;1
+cas_0434;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-05-31;A4C;1;Orféo Expansion IV;FPCI;2015-07-01;1000;A4C;mensuelle;0.95;actif_net_moyen;exact/360;1;0.23;;12;2
+cas_0435;0;;;;;0;Cobalt Avenir III;FIVG;2021-04-01;1000;A1C|A2C|A2D;semestrielle;0.89;actif_net_moyen;exact/360;0;0.0;;7;7
+cas_0436;0;;;;;0;Opale Entreprises;FPCI;2016-03-01;100;A3C|A4C;mensuelle;0.51;actif_net_avant_frais;exact/365;1;0.06;A4C:0.12;9;5
+cas_0437;0;;;;;0;Bastide Capital;FPCI;2018-04-01;100;A1D|A2D|A3C;trimestrielle;0.95;an_prec_plus_souscriptions;exact/360;1;0.0;;7;9
+cas_0438;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2015-06-30;A3D;28;Tramontane Transmission;FPCI;2015-01-01;1000;A1C|A1D|A3D;trimestrielle;1.28;an_prec_plus_souscriptions;exact/360;1;0.28;;6;8
+cas_0439;0;;;;;0;Lumen Rendement III;FIVG;2022-09-01;100;A1D|A3D|A4C|A4D;mensuelle;0.68;actif_net_moyen;30/360;0;0.0;A4C:0.18;7;6
+cas_0440;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2020-04-30;;26;Sirocco Rendement;FPCI;2020-04-01;1000;A2C|A3D;mensuelle;1.71;nominal_x_parts;30/360;1;0.0;;8;3
+cas_0441;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2019-04-05|2019-05-17;|A4C;12;Calliope Expansion;FPCI;2019-03-01;1000;A4C;hebdomadaire;2.49;vl_prec_x_parts;exact/365;0;0.0;;12;3
+cas_0442;1;frais_doubles;Frais de la période prélevés deux fois;2014-11-28;;28;Ravel Avenir;FPCI;2014-11-01;1000;A2C|A2D|A3D|A4C;hebdomadaire;0.99;an_prec_plus_souscriptions;exact/360;0;0.0;;10;11
+cas_0443;0;;;;;0;Opale Croissance II;FIVG;2022-05-01;100;A2C|A2D|A4D;mensuelle;2.41;actif_net_avant_frais;exact/365;1;0.0;;7;8
+cas_0444;0;;;;;0;Bastide Horizon;FPCI;2015-10-01;10;A1C|A3D;mensuelle;2.38;actif_net_moyen;exact/365;1;0.0;A1C:0.43;9;7
+cas_0445;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2021-10-29;;24;Vermeil Patrimoine V;FPCI;2021-08-01;1000;A2C|A2D;mensuelle;1.8;nominal_x_parts;30/360;1;0.0;A2D:0.4;10;5
+cas_0446;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-07-15;A2D;2;Azuré Développement;FPCI;2016-07-01;1000;A2D|A3D;hebdomadaire;0.96;an_prec_plus_souscriptions;exact/360;0;0.0;A2D:0.41;7;4
+cas_0447;0;;;;;0;Solstice Transmission;FPCI;2018-10-01;10;A1C|A2D;trimestrielle;2.03;nominal_x_parts;30/360;1;0.0;;6;4
+cas_0448;0;;;;;0;Bastide Développement IV;FPCI;2016-12-01;100;A2D;mensuelle;2.3;an_prec_plus_souscriptions;30/360;1;0.25;;8;3
+cas_0449;0;;;;;0;Alizé Horizon;FIVG;2016-01-01;100;A1C|A1D|A2D|A3D;mensuelle;1.69;vl_prec_x_parts;30/360;1;0.0;;10;9
+cas_0450;0;;;;;0;Ménestrel Horizon;FPCI;2019-07-01;10;A2C;mensuelle;1.62;vl_prec_x_parts;exact/360;1;0.0;;7;2
+cas_0451;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2023-12-15;;72;Sirocco Avenir III;FPCI;2023-12-01;1000;A2C|A3C|A4D;hebdomadaire;1.4;actif_net_avant_frais;exact/365;1;0.14;;14;12
+cas_0452;0;;;;;0;Opale Innovation III;FPCI;2014-03-01;100;A2D|A4C|A4D;hebdomadaire;2.21;actif_net_moyen;30/360;0;0.28;A2D:0.52;15;11
+cas_0453;1;nombre_parts_errone;Nombre de parts publié différent du registre;2017-09-29;A3C;2;Cobalt Patrimoine V;FIVG;2017-03-01;1000;A3C|A3D|A4C|A4D;mensuelle;1.6;vl_prec_x_parts;exact/360;0;0.0;;11;10
+cas_0454;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-12-31;;12;Garance Capital;FIVG;2019-02-01;10;A1C|A1D|A2D|A3D;semestrielle;1.6;an_prec_plus_souscriptions;exact/360;0;0.0;;9;11
+cas_0455;0;;;;;0;Vermeil Rendement II;FIVG;2022-03-01;1000;A1C|A2D|A3D;semestrielle;1.19;vl_prec_x_parts;exact/365;1;0.0;;9;4
+cas_0456;1;nombre_parts_errone;Nombre de parts publié différent du registre;2024-09-30;A4C;2;Sirocco Croissance III;FPCI;2023-05-01;100;A1C|A4C;trimestrielle;0.69;an_prec_plus_souscriptions;30/360;0;0.0;A1C:0.66;11;7
+cas_0457;0;;;;;0;Garance Avenir II;FPCI;2022-11-01;1000;A1D|A2C;mensuelle;0.5;vl_prec_x_parts;30/360;1;0.0;;6;5
+cas_0458;0;;;;;0;Héliade Horizon IV;FIVG;2018-09-01;100;A1C|A1D|A2C;mensuelle;0.65;an_prec_plus_souscriptions;30/360;0;0.0;A1C:0.77;12;10
+cas_0459;1;frais_doubles;Frais de la période prélevés deux fois;2014-06-30;;7;Lumen Horizon III;FIVG;2014-02-01;10;A1C|A3C|A4C;mensuelle;0.66;an_prec_plus_souscriptions;exact/360;1;0.0;;12;7
+cas_0460;0;;;;;0;Lumen Développement;FIVG;2020-03-01;100;A1D|A4D;mensuelle;2.5;actif_net_avant_frais;30/360;1;0.0;;9;6
+cas_0461;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-09-30;A1C;1;Orféo Innovation II;FPCI;2019-11-01;1000;A1C|A4C;trimestrielle;1.49;an_prec_plus_souscriptions;30/360;0;0.21;;5;5
+cas_0462;1;frais_doubles;Frais de la période prélevés deux fois;2019-03-29;;2;Quartz Développement V;FIVG;2018-12-01;1000;A1D|A2C;trimestrielle;0.93;actif_net_avant_frais;exact/365;1;0.0;A1D:0.29;7;3
+cas_0463;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-10-14;;64;Equinoxe Croissance II;FIVG;2016-10-01;1000;A2C|A3C|A3D|A4C;hebdomadaire;2.33;actif_net_moyen;exact/360;0;0.0;A3D:0.27;10;11
+cas_0464;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-02-29;A4C;2;Zénith Entreprises V;FIVG;2015-09-01;100;A4C;mensuelle;1.84;vl_prec_x_parts;exact/360;1;0.0;;13;2
+cas_0465;0;;;;;0;Pléiade Croissance;FPCI;2019-08-01;1000;A1D|A3D|A4C;trimestrielle;2.1;nominal_x_parts;exact/360;1;0.06;A1D:0.13;8;9
+cas_0466;0;;;;;0;Equinoxe Rendement II;FPCI;2019-02-01;1000;A2C|A3C|A3D;mensuelle;2.3;nominal_x_parts;30/360;1;0.22;;7;4
+cas_0467;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2022-06-30;A4C;2;Tramontane Capital IV;FPCI;2020-08-01;100;A4C;semestrielle;0.64;actif_net_avant_frais;exact/360;1;0.0;;5;2
+cas_0468;1;frais_doubles;Frais de la période prélevés deux fois;2019-06-28;;16;Ménestrel Capital;FIVG;2017-04-01;1000;A1D|A2C|A3D|A4C;semestrielle;1.85;an_prec_plus_souscriptions;exact/365;1;0.0;A2C:0.49;7;7
+cas_0469;0;;;;;0;Pléiade Entreprises;FIVG;2014-07-01;1000;A1C|A2D|A4D;hebdomadaire;0.89;actif_net_avant_frais;exact/360;1;0.28;;13;12
+cas_0470;1;frais_doubles;Frais de la période prélevés deux fois;2016-05-31;;8;Rubicon Avenir IV;FPCI;2015-08-01;1000;A3D|A4C;mensuelle;0.6;actif_net_avant_frais;30/360;1;0.0;A4C:0.57;12;3
+cas_0471;0;;;;;0;Quartz Avenir V;FIVG;2016-04-01;1000;A4D;mensuelle;1.67;actif_net_avant_frais;30/360;1;0.0;;9;2
+cas_0472;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2015-07-03;;10;Alizé Développement V;FPCI;2015-05-01;1000;A1C|A1D|A2C;hebdomadaire;2.41;actif_net_moyen;30/360;0;0.0;A1C:0.75;11;6
+cas_0473;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-06-30;;18;Zénith Expansion III;FPCI;2021-01-01;1000;A1D|A2C|A2D|A3C;semestrielle;2.4;actif_net_avant_frais;exact/360;0;0.07;A3C:0.34;5;4
+cas_0474;1;frais_doubles;Frais de la période prélevés deux fois;2015-09-30;;4;Orféo Développement III;FIVG;2015-05-01;100;A2C;trimestrielle;0.93;actif_net_moyen;30/360;1;0.0;;6;1
+cas_0475;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-12-31;A1D;1;Tramontane Capital IV;FIVG;2016-01-01;1000;A1D|A3D;semestrielle;1.06;actif_net_moyen;exact/365;1;0.0;A3D:0.43;9;2
+cas_0476;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2017-06-30;A4D;6;Orféo Horizon;FPCI;2017-01-01;10;A2C|A4D;trimestrielle;1.08;actif_net_avant_frais;exact/365;1;0.12;;5;3
+cas_0477;1;souscription_omise|nombre_parts_errone;Souscription du registre non prise en compte dans les parts et l'actif net | Nombre de parts publié différent du registre;2021-07-23|2021-07-09;A3C|A3C;4;Azuré Horizon III;FPCI;2021-06-01;1000;A3C;hebdomadaire;1.2;actif_net_avant_frais;exact/360;1;0.0;;9;4
+cas_0478;0;;;;;0;Obsidienne Entreprises V;FPCI;2017-06-01;1000;A3C;semestrielle;1.05;nominal_x_parts;exact/365;1;0.18;;8;4
+cas_0479;1;frais_doubles;Frais de la période prélevés deux fois;2021-06-30;;3;Méridien Transmission II;FIVG;2020-08-01;10;A4D;semestrielle;2.25;vl_prec_x_parts;exact/365;0;0.0;;5;2
+cas_0480;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-11-30;A1C;1;Opale Expansion V;FPCI;2021-11-01;1000;A1C;mensuelle;1.64;actif_net_avant_frais;30/360;1;0.26;;10;7
+cas_0481;1;convention_jours_erronee|inversion_chiffres;Convention de décompte des jours différente du prospectus | Inversion de deux chiffres dans la VL publiée;2018-05-31|2018-09-28;|A2C;25;Méridien Transmission;FPCI;2018-04-01;1000;A1D|A2C;mensuelle;1.06;vl_prec_x_parts;exact/365;1;0.0;A2C:0.6;9;2
+cas_0482;0;;;;;0;Opale Entreprises;FPCI;2018-04-01;1000;A1D|A2D|A3C;mensuelle;1.37;actif_net_moyen;exact/360;0;0.0;A3C:0.31;8;4
+cas_0483;0;;;;;0;Rubicon Horizon;FPCI;2023-07-01;100;A2C|A4C;mensuelle;1.77;an_prec_plus_souscriptions;exact/360;0;0.0;A2C:0.43;11;4
+cas_0484;0;;;;;0;Tramontane Croissance II;FIVG;2021-05-01;10;A2C|A4D;trimestrielle;0.73;nominal_x_parts;exact/365;0;0.0;;10;5
+cas_0485;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-12-30;A3D;10;Alizé Avenir;FPCI;2015-03-01;10;A3D|A4C;semestrielle;2.35;vl_prec_x_parts;exact/365;1;0.23;A3D:0.73;6;3
+cas_0486;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2016-06-24;;17;Obsidienne Rendement III;FIVG;2016-06-01;1000;A1C|A2C;hebdomadaire;2.31;an_prec_plus_souscriptions;exact/365;0;0.0;A2C:0.11;9;3
+cas_0487;0;;;;;0;Zénith Rendement;FPCI;2018-12-01;100;A2C|A3C;semestrielle;2.47;actif_net_moyen;30/360;1;0.27;;7;2
+cas_0488;0;;;;;0;Opale Avenir;FIVG;2017-05-01;1000;A1D;trimestrielle;0.99;nominal_x_parts;30/360;0;0.0;;6;2
+cas_0489;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-04-29;A4C;2;Ménestrel Rendement IV;FIVG;2016-02-01;1000;A4C;mensuelle;2.31;actif_net_moyen;exact/360;1;0.0;;12;5
+cas_0490;0;;;;;0;Méridien Expansion II;FIVG;2022-12-01;1000;A1C|A1D|A3C|A4D;mensuelle;1.98;actif_net_avant_frais;exact/365;1;0.19;A1D:0.76;13;12
+cas_0491;1;nombre_parts_errone;Nombre de parts publié différent du registre;2021-12-31;A1C;2;Opale Horizon III;FPCI;2020-01-01;1000;A1C;semestrielle;1.43;an_prec_plus_souscriptions;exact/365;0;0.0;;8;3
+cas_0492;0;;;;;0;Azuré Capital;FIVG;2017-10-01;1000;A2D;mensuelle;0.7;actif_net_avant_frais;30/360;1;0.0;;6;1
+cas_0493;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-03-31;;12;Alizé Croissance;FIVG;2019-03-01;1000;A2C|A2D|A3C;trimestrielle;2.43;actif_net_moyen;exact/360;0;0.08;A2C:0.28;11;6
+cas_0494;0;;;;;0;Zénith Horizon III;FIVG;2022-01-01;10;A1C|A1D|A4D;mensuelle;0.78;an_prec_plus_souscriptions;exact/360;1;0.0;A1C:0.41;11;12
+cas_0495;0;;;;;0;Méridien Horizon;FIVG;2017-10-01;100;A1D|A3C;hebdomadaire;1.2;nominal_x_parts;exact/360;0;0.25;;10;6
+cas_0496;0;;;;;0;Zénith Patrimoine III;FIVG;2019-12-01;10;A1D|A2D|A3C|A4D;mensuelle;1.46;nominal_x_parts;30/360;1;0.0;A3C:0.41;10;13
+cas_0497;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2022-10-21;A1C;28;Bastide Entreprises;FIVG;2022-09-01;1000;A1C|A4C|A4D;hebdomadaire;1.38;actif_net_avant_frais;exact/360;1;0.28;;12;6
+cas_0498;1;convention_jours_erronee|inversion_chiffres;Convention de décompte des jours différente du prospectus | Inversion de deux chiffres dans la VL publiée;2024-01-19|2024-02-09;|A1D;15;Quartz Patrimoine V;FPCI;2023-12-01;1000;A1D|A3C;hebdomadaire;1.1;nominal_x_parts;exact/365;1;0.0;;13;4
+cas_0499;0;;;;;0;Azuré Capital;FPCI;2015-01-01;100;A2C|A3D|A4C;hebdomadaire;1.3;actif_net_moyen;30/360;0;0.0;;15;11
+cas_0500;0;;;;;0;Sirocco Innovation;FPCI;2014-06-01;1000;A1C|A2D|A3C|A4C;mensuelle;1.48;an_prec_plus_souscriptions;30/360;1;0.0;A4C:0.1;9;13
+cas_0501;1;nombre_parts_errone;Nombre de parts publié différent du registre;2022-10-31;A2D;2;Quartz Innovation IV;FIVG;2022-08-01;1000;A2D|A4D;mensuelle;0.54;an_prec_plus_souscriptions;exact/365;1;0.0;;11;5
+cas_0502;0;;;;;0;Orféo Patrimoine V;FPCI;2019-05-01;10;A2D;mensuelle;1.3;vl_prec_x_parts;exact/360;1;0.1;;7;2
+cas_0503;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2019-03-29;;31;Equinoxe Patrimoine V;FPCI;2018-10-01;1000;A1C|A1D|A4C|A4D;trimestrielle;2.01;vl_prec_x_parts;exact/365;0;0.23;A4D:0.31;7;8
+cas_0504;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-12-30;A2C;2;Garance Capital;FPCI;2014-05-01;100;A2C|A4D;semestrielle;1.36;nominal_x_parts;exact/360;1;0.17;A2C:0.61;9;5
+cas_0505;0;;;;;0;Héliade Capital II;FIVG;2022-05-01;1000;A1D|A2D|A3D|A4C;mensuelle;1.2;vl_prec_x_parts;exact/360;0;0.0;A2D:0.36;10;13
+cas_0506;1;frais_doubles;Frais de la période prélevés deux fois;2015-11-30;;15;Sénéchal Capital;FPCI;2015-09-01;100;A2C|A3C|A4D;mensuelle;1.59;vl_prec_x_parts;exact/365;1;0.12;;7;9
+cas_0507;0;;;;;0;Tramontane Transmission II;FIVG;2017-12-01;10;A1C|A4D;trimestrielle;0.69;actif_net_avant_frais;exact/360;1;0.29;;8;7
+cas_0508;0;;;;;0;Sénéchal Horizon;FPCI;2019-10-01;1000;A2C|A3C|A3D;trimestrielle;0.64;an_prec_plus_souscriptions;30/360;0;0.07;;6;8
+cas_0509;0;;;;;0;Zénith Entreprises V;FPCI;2020-12-01;100;A1D|A2D|A4D;semestrielle;0.88;an_prec_plus_souscriptions;exact/360;1;0.28;A1D:0.29;5;6
+cas_0510;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-12-29;;24;Rubicon Rendement IV;FPCI;2021-08-01;100;A1D|A3C|A4C|A4D;semestrielle;1.36;nominal_x_parts;30/360;1;0.13;A4C:0.5;8;11
+cas_0511;0;;;;;0;Quartz Capital III;FPCI;2019-04-01;1000;A1C;semestrielle;2.44;actif_net_avant_frais;30/360;0;0.08;;9;3
+cas_0512;1;nombre_parts_errone;Nombre de parts publié différent du registre;2023-10-31;A3C;2;Quartz Capital;FIVG;2023-09-01;1000;A3C;mensuelle;1.35;actif_net_moyen;30/360;1;0.0;;12;3
+cas_0513;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-10-31;A1D;2;Bastide Expansion;FIVG;2016-02-01;1000;A1D|A2C|A4D;mensuelle;1.1;nominal_x_parts;exact/365;0;0.12;;10;8
+cas_0514;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2015-09-30;A2D;1;Equinoxe Patrimoine III;FPCI;2014-11-01;100;A2D|A3D;trimestrielle;0.93;actif_net_moyen;30/360;1;0.0;;5;2
+cas_0515;0;;;;;0;Obsidienne Développement;FIVG;2020-05-01;10;A2C|A4D;semestrielle;1.24;actif_net_moyen;exact/365;0;0.28;A4D:0.43;9;8
+cas_0516;0;;;;;0;Sirocco Expansion IV;FPCI;2021-06-01;1000;A3C;trimestrielle;1.23;an_prec_plus_souscriptions;30/360;1;0.0;;11;2
+cas_0517;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-02-28;A1C;1;Azuré Transmission IV;FPCI;2019-10-01;1000;A1C|A4D;mensuelle;1.85;an_prec_plus_souscriptions;exact/360;0;0.11;A1C:0.37;8;7
+cas_0518;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2023-03-31;A4C;10;Ravel Horizon;FIVG;2022-12-01;100;A1C|A4C;mensuelle;2.4;vl_prec_x_parts;30/360;0;0.0;A4C:0.59;6;6
+cas_0519;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2024-06-28;A1C;1;Héliade Horizon V;FPCI;2022-12-01;1000;A1C|A4C;semestrielle;0.66;actif_net_avant_frais;exact/360;1;0.0;;5;3
+cas_0520;1;nombre_parts_errone;Nombre de parts publié différent du registre;2015-03-31;A1D;2;Quartz Avenir;FIVG;2014-11-01;1000;A1D|A2D|A4D;mensuelle;2.49;an_prec_plus_souscriptions;30/360;1;0.22;;12;6
+cas_0521;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2015-12-31;;22;Sirocco Innovation V;FIVG;2014-09-01;1000;A2C|A2D|A4D;semestrielle;0.89;vl_prec_x_parts;exact/365;0;0.25;;7;4
+cas_0522;0;;;;;0;Garance Capital V;FIVG;2014-05-01;100;A2C|A3D;trimestrielle;1.85;nominal_x_parts;exact/360;0;0.07;;8;4
+cas_0523;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2023-06-30;;19;Alizé Rendement II;FPCI;2022-02-01;10;A3C|A3D|A4C|A4D;trimestrielle;0.95;an_prec_plus_souscriptions;30/360;1;0.0;;9;10
+cas_0524;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-06-30;;2;Rubicon Entreprises IV;FIVG;2016-03-01;1000;A1D|A2D|A3C;trimestrielle;0.66;an_prec_plus_souscriptions;30/360;1;0.0;A3C:0.76;7;4
+cas_0525;0;;;;;0;Ménestrel Expansion III;FIVG;2016-02-01;1000;A2C|A2D|A3C|A4C;trimestrielle;1.26;actif_net_avant_frais;exact/360;0;0.15;;8;5
+cas_0526;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-06-28;A4D;1;Lumen Expansion IV;FIVG;2017-08-01;10;A3C|A3D|A4D;semestrielle;1.55;vl_prec_x_parts;exact/365;1;0.27;A3D:0.59;6;6
+cas_0527;1;nombre_parts_errone;Nombre de parts publié différent du registre;2018-12-31;A3D;2;Azuré Croissance V;FIVG;2018-08-01;1000;A1C|A1D|A3D;trimestrielle;2.46;actif_net_moyen;30/360;1;0.0;;8;6
+cas_0528;0;;;;;0;Méridien Capital III;FIVG;2019-05-01;1000;A1C|A2C|A2D|A3D;mensuelle;1.28;nominal_x_parts;exact/365;1;0.16;A1C:0.58;10;7
+cas_0529;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-08-31;;4;Garance Transmission II;FPCI;2016-03-01;10;A1C;mensuelle;1.97;actif_net_moyen;30/360;0;0.0;;8;2
+cas_0530;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-02-29;A2D;18;Garance Croissance III;FIVG;2015-05-01;1000;A1C|A1D|A2D|A4D;mensuelle;1.12;vl_prec_x_parts;exact/360;1;0.0;;12;13
+cas_0531;1;frais_doubles;Frais de la période prélevés deux fois;2017-12-29;;10;Vermeil Développement III;FPCI;2016-06-01;1000;A1C|A2D;trimestrielle;2.4;vl_prec_x_parts;30/360;0;0.11;;10;7
+cas_0532;1;nombre_parts_errone;Nombre de parts publié différent du registre;2014-10-31;A3C;2;Zénith Transmission V;FPCI;2014-03-01;1000;A1D|A3C|A3D|A4D;mensuelle;1.27;vl_prec_x_parts;30/360;1;0.23;;10;6
+cas_0533;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2018-01-19;;72;Ménestrel Innovation;FIVG;2018-01-01;1000;A3C|A3D|A4C|A4D;hebdomadaire;0.73;actif_net_moyen;30/360;0;0.08;;12;13
+cas_0534;0;;;;;0;Lumen Développement II;FPCI;2014-10-01;10;A1C|A2C|A2D;semestrielle;1.26;nominal_x_parts;exact/365;1;0.18;;7;5
+cas_0535;0;;;;;0;Obsidienne Transmission;FIVG;2022-07-01;100;A2C;trimestrielle;1.95;actif_net_avant_frais;30/360;1;0.0;;6;2
+cas_0536;0;;;;;0;Tramontane Expansion;FPCI;2019-10-01;10;A4D;trimestrielle;1.82;vl_prec_x_parts;30/360;0;0.0;;8;1
+cas_0537;0;;;;;0;Pléiade Développement V;FIVG;2020-02-01;100;A1C|A2C;mensuelle;0.61;an_prec_plus_souscriptions;exact/365;1;0.0;A2C:0.13;12;9
+cas_0538;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2015-02-27;A1D;22;Quartz Avenir;FPCI;2015-02-01;1000;A1D|A4C|A4D;mensuelle;2.09;actif_net_moyen;exact/360;1;0.21;A4D:0.74;7;4
+cas_0539;0;;;;;0;Garance Rendement III;FIVG;2020-02-01;10;A1C|A1D|A2C|A4D;mensuelle;0.84;vl_prec_x_parts;exact/360;1;0.15;A1D:0.78;9;12
+cas_0540;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-08-31;;14;Sénéchal Entreprises II;FPCI;2021-07-01;1000;A1D|A2D;mensuelle;0.98;actif_net_avant_frais;exact/365;1;0.0;;6;4
+cas_0541;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2017-06-30;A3D;10;Sirocco Rendement II;FPCI;2015-10-01;1000;A2C|A3D|A4C;trimestrielle;2.33;vl_prec_x_parts;exact/365;0;0.16;A2C:0.56;9;5
+cas_0542;0;;;;;0;Opale Transmission V;FPCI;2021-03-01;1000;A1D|A3C|A4C|A4D;mensuelle;2.01;vl_prec_x_parts;30/360;0;0.0;;13;12
+cas_0543;0;;;;;0;Orféo Capital III;FPCI;2017-12-01;1000;A2C;trimestrielle;2.24;an_prec_plus_souscriptions;exact/365;0;0.0;;6;2
+cas_0544;0;;;;;0;Orféo Patrimoine III;FIVG;2021-05-01;100;A1C;mensuelle;1.91;an_prec_plus_souscriptions;exact/365;1;0.0;;10;4
+cas_0545;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2017-03-31;A1D;1;Opale Capital IV;FPCI;2015-07-01;1000;A1D|A3D|A4D;trimestrielle;1.65;actif_net_moyen;30/360;1;0.29;A1D:0.8;11;7
+cas_0546;0;;;;;0;Héliade Horizon V;FPCI;2022-09-01;10;A1D|A2C|A3C;hebdomadaire;0.81;actif_net_avant_frais;exact/365;0;0.0;A1D:0.11;8;6
+cas_0547;0;;;;;0;Rubicon Patrimoine IV;FIVG;2020-07-01;1000;A4C;mensuelle;0.85;actif_net_avant_frais;exact/365;1;0.0;;6;2
+cas_0548;0;;;;;0;Quartz Développement II;FPCI;2014-02-01;1000;A1C|A1D|A2C|A2D;trimestrielle;2.13;nominal_x_parts;exact/365;1;0.07;A2D:0.7;5;6
+cas_0549;0;;;;;0;Azuré Croissance II;FPCI;2020-11-01;1000;A1C;semestrielle;0.63;nominal_x_parts;30/360;0;0.06;;5;2
+cas_0550;0;;;;;0;Ménestrel Rendement;FPCI;2019-07-01;100;A1C|A2C|A3C|A4C;trimestrielle;2.02;an_prec_plus_souscriptions;exact/365;0;0.0;A2C:0.78;6;5
+cas_0551;0;;;;;0;Orféo Horizon;FPCI;2016-05-01;10;A1C|A1D|A3C|A3D;mensuelle;2.41;vl_prec_x_parts;30/360;0;0.0;A1C:0.66;11;13
+cas_0552;1;inversion_chiffres|nombre_parts_errone;Inversion de deux chiffres dans la VL publiée | Nombre de parts publié différent du registre;2014-12-31|2014-06-30;A2C|A3D;3;Orféo Innovation II;FIVG;2014-02-01;1000;A2C|A2D|A3D|A4C;trimestrielle;1.28;nominal_x_parts;30/360;1;0.0;A2C:0.57;6;9
+cas_0553;0;;;;;0;Sirocco Horizon IV;FPCI;2023-11-01;1000;A3C|A3D;mensuelle;1.94;actif_net_moyen;exact/360;0;0.0;;6;3
+cas_0554;0;;;;;0;Obsidienne Rendement V;FPCI;2023-06-01;100;A1D|A2D|A3D|A4D;semestrielle;1.91;vl_prec_x_parts;30/360;1;0.0;;6;8
+cas_0555;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2021-12-31;;12;Azuré Innovation III;FIVG;2020-01-01;1000;A1C|A3C|A4C;semestrielle;1.11;an_prec_plus_souscriptions;exact/365;1;0.0;;6;5
+cas_0556;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-12-30;A2C;2;Opale Entreprises III;FPCI;2016-12-01;100;A2C;trimestrielle;0.95;actif_net_moyen;exact/360;1;0.0;;7;2
+cas_0557;0;;;;;0;Solstice Patrimoine V;FPCI;2014-02-01;100;A2D|A4D;mensuelle;0.75;an_prec_plus_souscriptions;30/360;0;0.0;A2D:0.18;10;4
+cas_0558;0;;;;;0;Solstice Innovation;FPCI;2023-03-01;100;A4C;trimestrielle;1.2;vl_prec_x_parts;exact/360;1;0.0;;9;2
+cas_0559;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2022-06-30;;10;Cobalt Avenir V;FPCI;2021-07-01;1000;A2D;trimestrielle;2.07;actif_net_moyen;exact/360;1;0.08;;9;4
+cas_0560;1;nombre_parts_errone;Nombre de parts publié différent du registre;2022-11-30;A2D;2;Quartz Entreprises V;FPCI;2022-10-01;100;A1D|A2D;mensuelle;2.47;an_prec_plus_souscriptions;30/360;0;0.0;A1D:0.57;8;7
+cas_0561;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2021-12-31;A4C;14;Ravel Croissance IV;FIVG;2021-08-01;1000;A1C|A2D|A4C;trimestrielle;0.63;an_prec_plus_souscriptions;30/360;1;0.05;A2D:0.73;5;4
+cas_0562;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2015-09-30;A3C;1;Calliope Innovation II;FIVG;2015-05-01;1000;A2D|A3C|A4C;trimestrielle;1.36;actif_net_moyen;exact/360;1;0.17;;10;4
+cas_0563;0;;;;;0;Opale Transmission IV;FIVG;2022-07-01;1000;A1D|A3C|A4D;mensuelle;2.46;nominal_x_parts;30/360;0;0.09;;10;9
+cas_0564;1;nombre_parts_errone;Nombre de parts publié différent du registre;2025-12-31;A3D;2;Zénith Développement V;FPCI;2023-02-01;10;A1D|A3D|A4C;semestrielle;1.04;an_prec_plus_souscriptions;exact/360;1;0.22;A4C:0.65;8;6
+cas_0565;0;;;;;0;Pléiade Avenir IV;FPCI;2018-08-01;10;A3C;mensuelle;0.84;vl_prec_x_parts;exact/360;1;0.0;;12;3
+cas_0566;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2014-11-28;A1C;81;Obsidienne Horizon III;FPCI;2014-11-01;100;A1C|A2C|A3D|A4D;mensuelle;1.5;an_prec_plus_souscriptions;exact/360;1;0.06;A4D:0.41;12;10
+cas_0567;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-03-31;;35;Calliope Avenir IV;FIVG;2016-03-01;1000;A1C|A1D|A3C;trimestrielle;1.17;actif_net_moyen;30/360;1;0.18;;11;6
+cas_0568;0;;;;;0;Tramontane Entreprises IV;FPCI;2021-06-01;10;A2D|A3C|A3D|A4D;mensuelle;1.76;nominal_x_parts;30/360;1;0.12;;9;10
+cas_0569;0;;;;;0;Ravel Horizon;FIVG;2021-03-01;1000;A1D|A2D|A4D;mensuelle;0.93;nominal_x_parts;30/360;1;0.25;;8;7
+cas_0570;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2021-05-31;;10;Ménestrel Transmission;FIVG;2021-01-01;100;A4C;mensuelle;1.23;an_prec_plus_souscriptions;30/360;1;0.0;;11;2
+cas_0571;1;frais_doubles;Frais de la période prélevés deux fois;2022-10-07;;6;Lumen Rendement;FPCI;2022-08-01;100;A2C|A3C;hebdomadaire;1.49;actif_net_avant_frais;exact/365;1;0.18;A2C:0.21;12;6
+cas_0572;1;nombre_parts_errone;Nombre de parts publié différent du registre;2020-03-31;A1C;2;Obsidienne Croissance;FPCI;2020-03-01;10;A1C;trimestrielle;1.86;vl_prec_x_parts;30/360;0;0.0;;7;2
+cas_0573;0;;;;;0;Garance Expansion;FPCI;2023-11-01;1000;A1D|A3D;trimestrielle;2.19;vl_prec_x_parts;exact/360;0;0.11;A3D:0.74;8;6
+cas_0574;0;;;;;0;Azuré Croissance II;FPCI;2018-03-01;10;A2D|A3C|A3D|A4C;hebdomadaire;1.9;an_prec_plus_souscriptions;30/360;1;0.26;;13;17
+cas_0575;0;;;;;0;Solstice Expansion;FIVG;2016-08-01;1000;A2C;trimestrielle;1.45;vl_prec_x_parts;exact/365;0;0.0;;7;3
+cas_0576;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2014-04-11;A2D;1;Obsidienne Patrimoine IV;FPCI;2014-04-01;10;A2D|A4C;hebdomadaire;1.44;an_prec_plus_souscriptions;exact/365;1;0.26;A4C:0.69;7;5
+cas_0577;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2024-09-30;A1C;1;Vermeil Innovation IV;FIVG;2023-11-01;1000;A1C;trimestrielle;1.68;actif_net_avant_frais;exact/365;1;0.0;;9;2
+cas_0578;0;;;;;0;Calliope Capital IV;FIVG;2023-12-01;100;A1C|A1D|A2D|A3D;mensuelle;1.73;vl_prec_x_parts;exact/365;1;0.0;A1D:0.77;10;12
+cas_0579;0;;;;;0;Orféo Horizon III;FIVG;2020-10-01;1000;A3C;mensuelle;1.5;actif_net_avant_frais;exact/360;1;0.0;;8;3
+cas_0580;0;;;;;0;Solstice Transmission II;FIVG;2014-04-01;1000;A1C|A3D|A4D;mensuelle;1.03;vl_prec_x_parts;exact/360;0;0.0;A1C:0.35;12;6
+cas_0581;0;;;;;0;Equinoxe Développement;FPCI;2023-01-01;1000;A1C|A2D;trimestrielle;1.94;actif_net_avant_frais;exact/360;1;0.12;;11;5
+cas_0582;0;;;;;0;Azuré Horizon II;FIVG;2014-08-01;100;A1D|A3C;hebdomadaire;1.27;vl_prec_x_parts;exact/365;0;0.15;A1D:0.4;7;2
+cas_0583;0;;;;;0;Méridien Horizon II;FIVG;2014-05-01;1000;A1C|A2C;semestrielle;0.93;actif_net_moyen;exact/365;1;0.23;A1C:0.35;7;3
+cas_0584;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-06-30;A3C;1;Azuré Transmission V;FPCI;2014-07-01;100;A2D|A3C|A3D|A4C;trimestrielle;2.32;an_prec_plus_souscriptions;exact/365;1;0.0;;11;12
+cas_0585;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2023-06-30|2023-03-31;|A1C;7;Opale Croissance III;FIVG;2022-06-01;10;A1C|A2C|A3C;trimestrielle;0.91;an_prec_plus_souscriptions;exact/365;1;0.12;;7;3
+cas_0586;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-03-31;;7;Bastide Expansion;FPCI;2022-10-01;1000;A1D|A3C|A3D|A4C;mensuelle;1.72;actif_net_avant_frais;exact/360;1;0.0;A3D:0.21;7;6
+cas_0587;1;frais_doubles;Frais de la période prélevés deux fois;2024-01-31;;20;Vermeil Transmission IV;FIVG;2023-06-01;100;A1C|A4D;mensuelle;1.24;an_prec_plus_souscriptions;exact/360;1;0.0;A4D:0.67;13;3
+cas_0588;0;;;;;0;Solstice Expansion V;FIVG;2015-03-01;1000;A1C|A2D;semestrielle;1.01;vl_prec_x_parts;exact/360;1;0.0;;8;6
+cas_0589;0;;;;;0;Garance Expansion III;FPCI;2014-08-01;1000;A1C|A3D;mensuelle;0.72;nominal_x_parts;30/360;0;0.11;A1C:0.78;13;8
+cas_0590;0;;;;;0;Héliade Transmission III;FIVG;2017-01-01;1000;A1C|A1D|A2C|A4D;hebdomadaire;1.95;an_prec_plus_souscriptions;exact/360;1;0.0;A1D:0.53;8;9
+cas_0591;0;;;;;0;Vermeil Croissance IV;FIVG;2022-09-01;10;A1D|A3C|A3D|A4C;trimestrielle;1.84;actif_net_avant_frais;exact/365;1;0.0;;6;6
+cas_0592;0;;;;;0;Méridien Transmission V;FIVG;2019-10-01;1000;A1C|A1D|A2D;mensuelle;1.82;actif_net_moyen;exact/365;0;0.19;A1D:0.58;13;11
+cas_0593;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-06-30;A2C;1;Solstice Entreprises II;FIVG;2022-09-01;1000;A2C|A3C|A4C;trimestrielle;1.02;actif_net_avant_frais;exact/365;0;0.25;;7;9
+cas_0594;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-12-30;;8;Solstice Capital;FIVG;2014-09-01;1000;A2D;semestrielle;1.46;vl_prec_x_parts;30/360;0;0.28;;9;1
+cas_0595;0;;;;;0;Sirocco Développement IV;FPCI;2022-03-01;10;A1D|A3D|A4D;trimestrielle;2.2;nominal_x_parts;exact/365;1;0.17;;9;8
+cas_0596;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-09-30;A4C;1;Garance Horizon;FPCI;2017-11-01;1000;A3D|A4C;trimestrielle;2.37;actif_net_moyen;exact/365;1;0.16;A4C:0.23;10;5
+cas_0597;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2023-06-30;;12;Cobalt Rendement II;FIVG;2022-06-01;1000;A1D|A2D|A3C;semestrielle;1.99;nominal_x_parts;exact/360;1;0.28;A2D:0.15;5;5
+cas_0598;1;souscription_omise|nombre_parts_errone;Souscription du registre non prise en compte dans les parts et l'actif net | Nombre de parts publié différent du registre;2014-07-31|2014-07-31;A1D|A1D;15;Calliope Avenir;FIVG;2014-04-01;100;A1C|A1D;mensuelle;1.4;actif_net_avant_frais;exact/360;1;0.12;;7;7
+cas_0599;0;;;;;0;Tramontane Capital;FPCI;2020-10-01;1000;A1C|A1D|A2D;mensuelle;0.76;an_prec_plus_souscriptions;exact/365;1;0.18;A2D:0.76;6;4
+cas_0600;0;;;;;0;Sirocco Transmission;FIVG;2015-05-01;100;A2C;semestrielle;1.05;nominal_x_parts;30/360;0;0.0;;5;1
+cas_0601;0;;;;;0;Tramontane Expansion V;FPCI;2015-07-01;10;A1C|A1D;trimestrielle;0.62;an_prec_plus_souscriptions;30/360;1;0.26;A1C:0.53;9;8
+cas_0602;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2017-12-29|2015-12-31;|A4D;4;Zénith Entreprises;FPCI;2015-02-01;1000;A4D;semestrielle;1.54;an_prec_plus_souscriptions;30/360;1;0.22;;9;2
+cas_0603;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-09-30;A4D;2;Cobalt Avenir II;FPCI;2018-01-01;100;A2D|A3C|A4D;trimestrielle;1.13;nominal_x_parts;30/360;0;0.15;;8;5
+cas_0604;0;;;;;0;Sénéchal Expansion III;FPCI;2017-06-01;10;A2C|A3C|A4C|A4D;mensuelle;1.63;nominal_x_parts;exact/365;1;0.13;A2C:0.43;8;8
+cas_0605;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2017-12-29;A3C;62;Sirocco Innovation II;FIVG;2017-10-01;100;A2D|A3C|A3D|A4D;trimestrielle;1.68;nominal_x_parts;exact/360;1;0.0;;9;8
+cas_0606;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2019-12-31;;28;Alizé Horizon V;FIVG;2019-05-01;1000;A1D|A4C;trimestrielle;1.64;vl_prec_x_parts;30/360;1;0.0;;10;7
+cas_0607;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-06-28;;13;Rubicon Patrimoine III;FPCI;2018-06-01;10;A3C|A4D;trimestrielle;0.55;actif_net_avant_frais;30/360;1;0.0;A4D:0.26;11;4
+cas_0608;0;;;;;0;Zénith Développement II;FIVG;2016-12-01;1000;A1D|A2C|A2D|A3D;mensuelle;2.24;nominal_x_parts;30/360;0;0.0;;12;14
+cas_0609;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2022-04-29;A4C;1;Cobalt Expansion IV;FPCI;2022-04-01;1000;A3C|A4C;mensuelle;1.58;nominal_x_parts;exact/365;0;0.0;A3C:0.35;12;5
+cas_0610;0;;;;;0;Ravel Expansion III;FPCI;2023-06-01;1000;A4D;mensuelle;2.03;nominal_x_parts;30/360;1;0.0;;7;2
+cas_0611;0;;;;;0;Tramontane Rendement IV;FPCI;2023-11-01;100;A1D|A2C|A4C|A4D;mensuelle;1.04;actif_net_moyen;exact/365;0;0.0;;11;10
+cas_0612;0;;;;;0;Méridien Horizon II;FIVG;2022-12-01;100;A3C|A3D;mensuelle;2.01;actif_net_avant_frais;30/360;1;0.21;A3D:0.76;9;7
+cas_0613;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2016-12-30;;56;Azuré Capital II;FIVG;2016-08-01;100;A1C|A2C|A3C|A4C;mensuelle;1.89;actif_net_moyen;30/360;0;0.23;A2C:0.37;12;12
+cas_0614;0;;;;;0;Tramontane Transmission III;FPCI;2022-12-01;1000;A3D|A4C;semestrielle;1.78;actif_net_avant_frais;exact/360;1;0.0;A3D:0.62;6;6
+cas_0615;0;;;;;0;Cobalt Patrimoine II;FIVG;2014-08-01;100;A4C;trimestrielle;1.06;vl_prec_x_parts;exact/365;0;0.0;;8;3
+cas_0616;0;;;;;0;Azuré Innovation IV;FIVG;2016-03-01;1000;A1D|A3C|A3D|A4D;semestrielle;2.04;actif_net_moyen;exact/365;0;0.13;;7;7
+cas_0617;0;;;;;0;Garance Expansion V;FIVG;2015-05-01;1000;A3C|A4C|A4D;semestrielle;1.29;vl_prec_x_parts;exact/365;1;0.0;A3C:0.17;9;5
+cas_0618;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-11-30;A4C;1;Quartz Horizon;FPCI;2021-07-01;1000;A4C;mensuelle;0.84;actif_net_moyen;exact/360;0;0.14;;13;6
+cas_0619;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-08-31;;5;Alizé Croissance;FPCI;2023-02-01;100;A1C;mensuelle;0.88;an_prec_plus_souscriptions;exact/360;0;0.12;;11;2
+cas_0620;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-03-31;A4D;1;Méridien Patrimoine IV;FIVG;2021-01-01;10;A1C|A2D|A3D|A4D;mensuelle;2.04;an_prec_plus_souscriptions;30/360;0;0.09;;11;12
+cas_0621;0;;;;;0;Pléiade Capital III;FIVG;2021-07-01;1000;A1D|A2C|A4C|A4D;hebdomadaire;2.41;vl_prec_x_parts;exact/365;1;0.0;;8;9
+cas_0622;0;;;;;0;Obsidienne Développement;FPCI;2017-08-01;100;A3C|A3D|A4D;trimestrielle;1.95;vl_prec_x_parts;exact/360;1;0.0;;11;7
+cas_0623;0;;;;;0;Azuré Avenir V;FIVG;2021-03-01;100;A2C|A4D;mensuelle;0.55;actif_net_avant_frais;exact/360;1;0.27;;8;4
+cas_0624;0;;;;;0;Calliope Développement;FPCI;2018-12-01;1000;A4C|A4D;trimestrielle;1.16;nominal_x_parts;exact/360;1;0.08;;9;4
+cas_0625;0;;;;;0;Sirocco Patrimoine;FPCI;2021-11-01;1000;A1C|A3C|A4D;trimestrielle;1.7;actif_net_avant_frais;exact/365;1;0.0;;7;9
+cas_0626;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2021-12-31;A4C;9;Rubicon Transmission IV;FPCI;2021-09-01;1000;A4C;mensuelle;1.46;an_prec_plus_souscriptions;exact/360;0;0.27;;7;2
+cas_0627;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-01-29;A1D;16;Ménestrel Rendement;FPCI;2015-12-01;1000;A1D;mensuelle;1.53;actif_net_moyen;exact/365;0;0.0;;9;4
+cas_0628;0;;;;;0;Vermeil Développement;FIVG;2015-09-01;100;A3C;mensuelle;1.09;actif_net_moyen;exact/360;0;0.0;;10;2
+cas_0629;0;;;;;0;Garance Patrimoine IV;FIVG;2020-07-01;1000;A2D|A4C|A4D;trimestrielle;0.8;nominal_x_parts;exact/360;1;0.15;A4D:0.57;6;3
+cas_0630;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2018-07-31;;17;Ravel Capital III;FIVG;2018-07-01;100;A2C;mensuelle;2.02;nominal_x_parts;30/360;1;0.0;;13;4
+cas_0631;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-06-30;A3D;1;Obsidienne Croissance II;FPCI;2018-07-01;100;A2C|A2D|A3C|A3D;semestrielle;2.04;nominal_x_parts;exact/365;1;0.07;;9;12
+cas_0632;0;;;;;0;Méridien Entreprises V;FPCI;2021-04-01;100;A1D|A2D;mensuelle;2.04;an_prec_plus_souscriptions;exact/365;1;0.06;;13;5
+cas_0633;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2016-11-30;;36;Cobalt Rendement;FPCI;2016-08-01;1000;A1D|A3D;mensuelle;1.37;nominal_x_parts;exact/360;0;0.0;;13;6
+cas_0634;0;;;;;0;Ravel Capital IV;FIVG;2017-05-01;1000;A1D|A4C;mensuelle;0.87;vl_prec_x_parts;exact/360;1;0.08;A1D:0.13;11;5
+cas_0635;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2014-05-30;A2C;26;Lumen Rendement;FPCI;2014-05-01;1000;A2C|A2D|A4C;mensuelle;2.35;actif_net_moyen;30/360;1;0.0;;8;5
+cas_0636;0;;;;;0;Méridien Innovation V;FIVG;2015-06-01;1000;A2C|A4D;trimestrielle;2.21;an_prec_plus_souscriptions;exact/365;1;0.0;A2C:0.61;7;7
+cas_0637;0;;;;;0;Calliope Patrimoine;FIVG;2020-11-01;10;A2D;trimestrielle;2.3;nominal_x_parts;exact/365;1;0.28;;5;2
+cas_0638;0;;;;;0;Sirocco Capital;FPCI;2020-02-01;100;A1C|A1D;mensuelle;2.17;vl_prec_x_parts;30/360;1;0.0;;11;7
+cas_0639;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-10-07;A4D;17;Quartz Transmission;FPCI;2016-10-01;100;A4D;hebdomadaire;1.03;vl_prec_x_parts;30/360;1;0.0;;7;3
+cas_0640;0;;;;;0;Azuré Innovation III;FIVG;2014-09-01;100;A1C|A2C|A2D|A3D;hebdomadaire;2.3;actif_net_avant_frais;exact/360;0;0.0;A1C:0.66;8;11
+cas_0641;0;;;;;0;Quartz Rendement;FIVG;2018-09-01;1000;A3D;semestrielle;0.67;an_prec_plus_souscriptions;30/360;1;0.0;;5;3
+cas_0642;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-06-30;;8;Azuré Avenir;FIVG;2023-06-01;1000;A4C;semestrielle;1.37;an_prec_plus_souscriptions;exact/365;1;0.0;;5;1
+cas_0643;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2019-07-26|2019-08-23;|A4C;16;Zénith Développement V;FIVG;2019-07-01;1000;A2C|A4C;hebdomadaire;2.19;actif_net_moyen;30/360;1;0.0;;10;3
+cas_0644;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-12-31;;15;Azuré Expansion V;FPCI;2019-05-01;100;A2C|A2D;mensuelle;1.33;an_prec_plus_souscriptions;30/360;0;0.0;A2D:0.6;12;7
+cas_0645;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2016-03-31;A4D;20;Rubicon Rendement III;FIVG;2015-08-01;1000;A1C|A2D|A3C|A4D;trimestrielle;1.46;an_prec_plus_souscriptions;30/360;1;0.0;A3C:0.13;6;8
+cas_0646;0;;;;;0;Calliope Croissance;FIVG;2023-01-01;10;A4C;hebdomadaire;1.68;vl_prec_x_parts;exact/365;1;0.0;;15;3
+cas_0647;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-06-30;;10;Equinoxe Développement;FPCI;2019-03-01;100;A2D|A4C;semestrielle;1.36;nominal_x_parts;exact/360;1;0.23;;8;2
+cas_0648;1;nombre_parts_errone;Nombre de parts publié différent du registre;2023-06-30;A4D;2;Pléiade Transmission II;FIVG;2023-05-01;100;A3C|A4D;mensuelle;1.36;actif_net_avant_frais;exact/365;1;0.0;A3C:0.55;7;2
+cas_0649;0;;;;;0;Calliope Entreprises IV;FPCI;2023-07-01;10;A1C|A1D|A2D;mensuelle;0.53;an_prec_plus_souscriptions;30/360;0;0.05;;9;6
+cas_0650;1;taux_frais_errone|inversion_chiffres;Taux de frais de gestion appliqué différent du prospectus | Inversion de deux chiffres dans la VL publiée;2018-04-30|2018-05-31;|A2D;40;Ménestrel Avenir IV;FIVG;2017-12-01;100;A1C|A2C|A2D|A4C;mensuelle;1.88;actif_net_avant_frais;exact/365;1;0.08;A4C:0.73;11;13
+cas_0651;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2016-06-30;;7;Cobalt Rendement;FIVG;2015-12-01;1000;A2C|A4D;mensuelle;0.85;actif_net_avant_frais;30/360;1;0.19;A4D:0.22;11;4
+cas_0652;0;;;;;0;Calliope Capital IV;FPCI;2016-04-01;1000;A4C;mensuelle;1.61;nominal_x_parts;exact/360;0;0.0;;13;4
+cas_0653;0;;;;;0;Opale Rendement;FIVG;2016-02-01;10;A2D;mensuelle;0.99;vl_prec_x_parts;exact/365;0;0.13;;8;2
+cas_0654;0;;;;;0;Equinoxe Développement IV;FPCI;2017-11-01;10;A2C|A2D;trimestrielle;0.73;actif_net_moyen;exact/360;1;0.07;;5;2
+cas_0655;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2019-03-29;A2D;14;Sirocco Horizon;FIVG;2018-11-01;100;A2D|A3D|A4D;mensuelle;1.56;vl_prec_x_parts;exact/365;1;0.0;;7;9
+cas_0656;1;frais_doubles;Frais de la période prélevés deux fois;2016-06-30;;24;Ravel Innovation;FIVG;2016-01-01;1000;A1C|A2C|A4C;semestrielle;0.65;actif_net_moyen;30/360;1;0.0;A1C:0.4;5;6
+cas_0657;1;nombre_parts_errone;Nombre de parts publié différent du registre;2020-08-28;A3D;2;Zénith Horizon V;FIVG;2020-08-01;1000;A3D;hebdomadaire;1.82;nominal_x_parts;exact/365;0;0.0;;12;5
+cas_0658;0;;;;;0;Héliade Capital;FIVG;2016-11-01;1000;A1D|A2C|A2D|A4C;mensuelle;1.38;actif_net_avant_frais;exact/365;1;0.27;A2C:0.11;8;7
+cas_0659;0;;;;;0;Alizé Croissance;FPCI;2019-10-01;100;A3D;mensuelle;2.19;actif_net_moyen;exact/365;1;0.16;;10;2
+cas_0660;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2014-11-28;A3C;1;Tramontane Développement;FIVG;2014-07-01;100;A1C|A2D|A3C;mensuelle;1.75;an_prec_plus_souscriptions;exact/360;1;0.27;A3C:0.67;8;7
+cas_0661;1;assiette_frais_erronee|nombre_parts_errone;Assiette des frais de gestion différente du prospectus | Nombre de parts publié différent du registre;2015-07-31|2015-06-30;|A2D;22;Solstice Patrimoine II;FPCI;2015-02-01;100;A2D|A3D|A4C;mensuelle;1.88;an_prec_plus_souscriptions;30/360;1;0.18;;11;10
+cas_0662;0;;;;;0;Garance Avenir IV;FIVG;2019-08-01;100;A2C;trimestrielle;1.91;nominal_x_parts;30/360;1;0.0;;6;4
+cas_0663;1;frais_doubles;Frais de la période prélevés deux fois;2017-09-29;;13;Tramontane Avenir IV;FPCI;2016-12-01;100;A1D|A2D|A3D;trimestrielle;1.3;vl_prec_x_parts;exact/365;0;0.0;;7;7
+cas_0664;1;taux_frais_errone|nombre_parts_errone;Taux de frais de gestion appliqué différent du prospectus | Nombre de parts publié différent du registre;2020-06-30|2020-03-31;|A3C;18;Héliade Rendement;FIVG;2018-12-01;100;A1C|A2D|A3C|A4D;trimestrielle;1.85;actif_net_moyen;exact/365;1;0.17;;9;9
+cas_0665;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2019-12-31;;2;Pléiade Croissance IV;FIVG;2018-05-01;1000;A1C;semestrielle;1.0;actif_net_moyen;exact/365;1;0.0;;5;1
+cas_0666;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2024-05-31;;20;Obsidienne Rendement V;FIVG;2023-10-01;10;A1C|A2D|A3D|A4D;mensuelle;0.83;nominal_x_parts;exact/365;1;0.0;;13;11
+cas_0667;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2020-09-30;;4;Rubicon Horizon III;FPCI;2020-05-01;100;A1C|A4D;mensuelle;2.2;an_prec_plus_souscriptions;exact/365;0;0.28;A4D:0.47;6;3
+cas_0668;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-09-30;A2D;1;Obsidienne Expansion III;FIVG;2020-07-01;10;A2D;trimestrielle;1.39;an_prec_plus_souscriptions;30/360;0;0.0;;5;2
+cas_0669;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2023-08-31;A1D;42;Opale Entreprises;FIVG;2023-07-01;1000;A1C|A1D|A2C|A3D;mensuelle;1.84;nominal_x_parts;exact/365;1;0.28;;8;6
+cas_0670;1;nombre_parts_errone;Nombre de parts publié différent du registre;2021-07-30;A2C;2;Orféo Entreprises;FIVG;2021-05-01;1000;A1C|A2C|A3C;mensuelle;2.5;nominal_x_parts;30/360;1;0.0;A2C:0.25;12;7
+cas_0671;1;nombre_parts_errone;Nombre de parts publié différent du registre;2020-12-31;A1C;2;Tramontane Innovation;FIVG;2019-07-01;100;A1C|A2C;semestrielle;0.92;an_prec_plus_souscriptions;exact/365;1;0.0;A2C:0.78;6;2
+cas_0672;1;assiette_frais_erronee|nombre_parts_errone;Assiette des frais de gestion différente du prospectus | Nombre de parts publié différent du registre;2023-03-31|2023-03-31;|A1C;7;Obsidienne Transmission;FIVG;2020-12-01;100;A1C|A1D|A4C;trimestrielle;1.71;actif_net_moyen;exact/365;1;0.0;A1C:0.4;11;10
+cas_0673;1;nombre_parts_errone;Nombre de parts publié différent du registre;2020-03-31;A1D;2;Ménestrel Capital IV;FIVG;2019-11-01;1000;A1D;mensuelle;1.72;actif_net_moyen;exact/360;1;0.21;;8;3
+cas_0674;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-12-31;;16;Quartz Transmission;FIVG;2019-12-01;1000;A3C;trimestrielle;2.39;actif_net_avant_frais;30/360;1;0.19;;9;1
+cas_0675;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-08-31;;38;Sénéchal Avenir;FIVG;2021-06-01;1000;A1C|A1D|A3D|A4C;mensuelle;2.2;actif_net_avant_frais;exact/360;1;0.16;;8;6
+cas_0676;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2016-03-31;;14;Equinoxe Développement III;FIVG;2015-11-01;100;A3C|A3D;trimestrielle;1.96;actif_net_moyen;30/360;1;0.0;;9;5
+cas_0677;1;frais_doubles;Frais de la période prélevés deux fois;2021-12-31;;12;Garance Capital V;FIVG;2020-02-01;1000;A2C|A2D;trimestrielle;0.68;vl_prec_x_parts;exact/360;1;0.08;;11;3
+cas_0678;0;;;;;0;Quartz Expansion II;FPCI;2022-10-01;100;A2D;mensuelle;2.45;vl_prec_x_parts;30/360;1;0.28;;7;2
+cas_0679;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2015-05-29;;10;Zénith Transmission;FPCI;2015-04-01;1000;A3D;mensuelle;1.24;vl_prec_x_parts;exact/365;0;0.29;;7;1
+cas_0680;1;nombre_parts_errone|inversion_chiffres;Nombre de parts publié différent du registre | Inversion de deux chiffres dans la VL publiée;2016-08-31|2016-07-29;A2D|A2D;3;Ravel Entreprises IV;FPCI;2016-03-01;1000;A2D;mensuelle;2.41;nominal_x_parts;exact/365;1;0.0;;9;3
+cas_0681;1;frais_doubles;Frais de la période prélevés deux fois;2019-02-28;;3;Opale Entreprises;FPCI;2018-10-01;100;A3C;mensuelle;1.72;an_prec_plus_souscriptions;exact/365;1;0.0;;7;1
+cas_0682;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2014-09-30;;7;Sénéchal Entreprises;FPCI;2014-07-01;1000;A1C;mensuelle;0.6;actif_net_moyen;30/360;1;0.0;;7;2
+cas_0683;0;;;;;0;Quartz Transmission III;FIVG;2020-02-01;100;A1D|A4C;mensuelle;0.85;vl_prec_x_parts;30/360;1;0.15;A1D:0.49;7;3
+cas_0684;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2018-09-28;;40;Alizé Patrimoine;FIVG;2018-05-01;100;A1D|A2D|A3C|A4C;mensuelle;2.44;actif_net_avant_frais;exact/360;0;0.16;;10;14
+cas_0685;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-03-31;;8;Pléiade Rendement IV;FPCI;2022-06-01;10;A2C;trimestrielle;1.57;vl_prec_x_parts;exact/360;1;0.0;;11;4
+cas_0686;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2015-10-30;;32;Obsidienne Transmission IV;FPCI;2015-10-01;1000;A1D|A3C|A4D;mensuelle;1.06;nominal_x_parts;30/360;1;0.0;;8;5
+cas_0687;0;;;;;0;Calliope Développement;FPCI;2016-09-01;1000;A3D;trimestrielle;1.28;actif_net_avant_frais;exact/365;1;0.0;;9;2
+cas_0688;1;frais_doubles;Frais de la période prélevés deux fois;2022-05-31;;9;Solstice Capital;FPCI;2021-10-01;1000;A1D|A4D;mensuelle;1.84;an_prec_plus_souscriptions;exact/365;0;0.06;;11;7
+cas_0689;1;frais_doubles;Frais de la période prélevés deux fois;2023-11-03;;4;Rubicon Patrimoine;FIVG;2023-11-01;1000;A2D|A3D;hebdomadaire;1.66;actif_net_avant_frais;30/360;0;0.0;;7;3
+cas_0690;0;;;;;0;Cobalt Expansion IV;FIVG;2021-01-01;1000;A1D|A3D|A4D;mensuelle;1.75;vl_prec_x_parts;exact/360;1;0.22;A4D:0.5;8;3
+cas_0691;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2023-06-30;;2;Tramontane Innovation;FPCI;2021-01-01;1000;A3D;semestrielle;1.25;vl_prec_x_parts;30/360;1;0.0;;6;4
+cas_0692;0;;;;;0;Bastide Rendement IV;FPCI;2014-07-01;1000;A2D|A4C;mensuelle;0.88;vl_prec_x_parts;exact/365;1;0.0;;7;3
+cas_0693;0;;;;;0;Obsidienne Transmission IV;FIVG;2018-06-01;100;A2C|A4C;trimestrielle;1.35;actif_net_avant_frais;exact/360;1;0.0;;7;3
+cas_0694;0;;;;;0;Alizé Transmission III;FIVG;2019-06-01;1000;A1C|A3D|A4C;semestrielle;2.03;actif_net_moyen;exact/365;1;0.0;A1C:0.72;5;3
+cas_0695;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2018-06-29|2018-09-28;|A1D;12;Orféo Entreprises IV;FPCI;2017-12-01;1000;A1C|A1D;trimestrielle;1.33;an_prec_plus_souscriptions;30/360;0;0.0;;6;3
+cas_0696;1;nombre_parts_errone;Nombre de parts publié différent du registre;2018-07-31;A1C;2;Solstice Croissance IV;FPCI;2018-06-01;1000;A1C|A1D;mensuelle;1.05;actif_net_moyen;30/360;1;0.0;;9;4
+cas_0697;0;;;;;0;Calliope Innovation II;FPCI;2017-12-01;1000;A1C|A2D|A3D;mensuelle;2.03;vl_prec_x_parts;30/360;1;0.0;A1C:0.16;10;7
+cas_0698;0;;;;;0;Tramontane Croissance;FPCI;2017-07-01;10;A2D|A3C;mensuelle;2.49;an_prec_plus_souscriptions;exact/365;0;0.0;A2D:0.26;6;4
+cas_0699;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-03-31;;12;Quartz Avenir;FIVG;2018-01-01;1000;A1C|A3D|A4D;trimestrielle;0.98;vl_prec_x_parts;exact/360;1;0.07;;11;7
+cas_0700;0;;;;;0;Solstice Entreprises;FIVG;2021-09-01;1000;A1C|A1D|A3C|A4D;trimestrielle;2.07;nominal_x_parts;exact/365;1;0.26;;11;10
+cas_0701;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2018-03-30;;46;Vermeil Avenir II;FPCI;2017-12-01;1000;A2C|A3C|A3D;mensuelle;0.83;actif_net_moyen;30/360;1;0.0;;12;6
+cas_0702;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-12-31;;12;Equinoxe Innovation;FPCI;2019-10-01;100;A1C|A3C|A4C;semestrielle;2.34;vl_prec_x_parts;30/360;0;0.0;;6;6
+cas_0703;0;;;;;0;Rubicon Capital II;FIVG;2016-10-01;10;A2C|A3D|A4D;trimestrielle;0.8;actif_net_avant_frais;exact/365;1;0.1;A3D:0.55;11;4
+cas_0704;0;;;;;0;Calliope Développement II;FIVG;2018-02-01;100;A1C|A1D|A3C|A4D;hebdomadaire;1.13;an_prec_plus_souscriptions;exact/360;1;0.0;;8;12
+cas_0705;1;frais_doubles;Frais de la période prélevés deux fois;2018-12-31;;8;Méridien Rendement IV;FIVG;2018-10-01;100;A1C|A3D;mensuelle;2.4;vl_prec_x_parts;exact/365;1;0.29;;6;4
+cas_0706;1;nombre_parts_errone;Nombre de parts publié différent du registre;2017-12-29;A2C;2;Quartz Capital;FIVG;2017-11-01;10;A2C|A3C|A3D;trimestrielle;0.76;an_prec_plus_souscriptions;exact/360;1;0.0;A3D:0.74;6;4
+cas_0707;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2020-01-31;A4C;38;Equinoxe Transmission;FPCI;2019-10-01;100;A1C|A3C|A4C;mensuelle;1.99;nominal_x_parts;exact/360;0;0.0;A1C:0.45;11;8
+cas_0708;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2024-09-30;;4;Ménestrel Rendement III;FIVG;2022-10-01;1000;A2D;trimestrielle;1.72;an_prec_plus_souscriptions;30/360;1;0.0;;10;4
+cas_0709;0;;;;;0;Sénéchal Développement II;FIVG;2015-02-01;10;A1C|A3D|A4C|A4D;semestrielle;1.92;actif_net_avant_frais;exact/360;1;0.16;;9;9
+cas_0710;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2019-03-29;;16;Héliade Expansion;FIVG;2018-12-01;1000;A2D|A3D;mensuelle;2.05;nominal_x_parts;exact/360;1;0.18;;8;5
+cas_0711;0;;;;;0;Azuré Transmission;FIVG;2020-10-01;1000;A1D|A4C;trimestrielle;1.11;actif_net_avant_frais;exact/365;0;0.0;;8;8
+cas_0712;1;assiette_frais_erronee|nombre_parts_errone;Assiette des frais de gestion différente du prospectus | Nombre de parts publié différent du registre;2024-04-30|2024-02-29;|A3D;6;Solstice Capital;FIVG;2023-10-01;1000;A3D|A4D;mensuelle;1.03;actif_net_avant_frais;30/360;1;0.0;A4D:0.27;8;4
+cas_0713;0;;;;;0;Lumen Croissance II;FPCI;2018-01-01;1000;A1D|A3C|A3D;trimestrielle;2.12;nominal_x_parts;30/360;1;0.21;;6;8
+cas_0714;0;;;;;0;Orféo Innovation;FIVG;2021-03-01;100;A2C|A3C|A3D;trimestrielle;0.98;actif_net_avant_frais;exact/360;0;0.13;;7;8
+cas_0715;0;;;;;0;Sénéchal Croissance;FPCI;2018-11-01;1000;A1C|A1D|A2C|A2D;semestrielle;0.71;nominal_x_parts;exact/365;1;0.17;;9;9
+cas_0716;0;;;;;0;Cobalt Transmission;FIVG;2023-04-01;1000;A1C|A2D|A3C|A3D;semestrielle;0.58;vl_prec_x_parts;30/360;1;0.0;;6;7
+cas_0717;0;;;;;0;Equinoxe Transmission;FIVG;2021-05-01;1000;A2C|A3C;mensuelle;1.78;actif_net_avant_frais;30/360;0;0.05;;6;4
+cas_0718;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2020-09-30;;2;Rubicon Expansion;FIVG;2019-11-01;1000;A1D;trimestrielle;1.38;actif_net_avant_frais;30/360;0;0.0;;5;2
+cas_0719;0;;;;;0;Cobalt Avenir;FPCI;2017-04-01;100;A1C|A3D|A4D;mensuelle;2.01;vl_prec_x_parts;exact/365;1;0.0;;9;8
+cas_0720;0;;;;;0;Garance Patrimoine IV;FIVG;2016-09-01;1000;A1D|A2D|A3D;semestrielle;1.51;vl_prec_x_parts;exact/360;0;0.0;;8;5
+cas_0721;0;;;;;0;Ménestrel Rendement V;FPCI;2018-01-01;100;A1C|A2D|A4D;mensuelle;2.16;actif_net_moyen;exact/360;1;0.0;;12;8
+cas_0722;0;;;;;0;Rubicon Innovation V;FIVG;2023-01-01;100;A1C|A1D|A2D|A3D;mensuelle;0.61;nominal_x_parts;exact/365;1;0.0;;13;13
+cas_0723;0;;;;;0;Solstice Rendement;FPCI;2015-06-01;100;A1C|A2C|A3D;mensuelle;1.29;actif_net_moyen;30/360;1;0.0;A2C:0.66;12;11
+cas_0724;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2017-02-28;A2C;19;Ravel Rendement III;FIVG;2016-12-01;1000;A1D|A2C|A2D|A3D;mensuelle;0.64;an_prec_plus_souscriptions;exact/365;1;0.14;A1D:0.12;6;8
+cas_0725;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2014-08-29;;2;Equinoxe Horizon II;FPCI;2014-01-01;1000;A4D;mensuelle;2.32;an_prec_plus_souscriptions;exact/360;1;0.0;;9;3
+cas_0726;1;frais_doubles;Frais de la période prélevés deux fois;2022-09-23;;21;Sénéchal Horizon II;FPCI;2022-09-01;10;A3D|A4C;hebdomadaire;0.91;nominal_x_parts;exact/365;1;0.0;;14;5
+cas_0727;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-04-29;A1D;2;Opale Rendement III;FPCI;2016-03-01;100;A1D;mensuelle;2.37;actif_net_avant_frais;30/360;1;0.25;;11;3
+cas_0728;0;;;;;0;Lumen Croissance;FPCI;2017-06-01;1000;A1C|A1D|A2D|A4C;hebdomadaire;0.99;actif_net_moyen;exact/360;0;0.0;;15;11
+cas_0729;0;;;;;0;Calliope Rendement;FIVG;2015-07-01;1000;A1C|A2C|A2D|A4D;semestrielle;0.85;vl_prec_x_parts;30/360;0;0.07;;9;10
+cas_0730;0;;;;;0;Ravel Avenir V;FIVG;2019-11-01;100;A4C;semestrielle;1.0;vl_prec_x_parts;exact/365;1;0.22;;8;3
+cas_0731;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-08-31;;18;Opale Horizon II;FPCI;2020-07-01;1000;A3C;mensuelle;1.14;nominal_x_parts;30/360;1;0.3;;11;2
+cas_0732;1;taux_frais_errone|nombre_parts_errone;Taux de frais de gestion appliqué différent du prospectus | Nombre de parts publié différent du registre;2022-03-31|2021-03-31;|A1C;20;Solstice Avenir III;FPCI;2020-11-01;100;A1C|A2D|A4C;trimestrielle;1.45;actif_net_avant_frais;exact/365;0;0.0;A1C:0.18;9;9
+cas_0733;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2015-06-30;;8;Ménestrel Capital II;FIVG;2014-04-01;1000;A2C|A4C;semestrielle;1.38;vl_prec_x_parts;exact/360;0;0.26;;5;6
+cas_0734;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2017-08-11;;12;Lumen Expansion IV;FIVG;2017-08-01;1000;A1D;hebdomadaire;1.58;an_prec_plus_souscriptions;exact/365;0;0.0;;9;1
+cas_0735;0;;;;;0;Obsidienne Innovation;FIVG;2015-09-01;100;A1D|A3C|A3D;mensuelle;1.77;an_prec_plus_souscriptions;exact/360;1;0.0;;13;14
+cas_0736;1;frais_doubles;Frais de la période prélevés deux fois;2020-09-30;;16;Ménestrel Entreprises;FIVG;2019-07-01;1000;A1C|A1D|A2C|A4C;trimestrielle;1.63;actif_net_moyen;30/360;1;0.27;A1D:0.34;7;6
+cas_0737;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2014-05-02;;8;Obsidienne Rendement;FIVG;2014-04-01;1000;A3C;hebdomadaire;0.9;actif_net_avant_frais;exact/365;1;0.0;;9;2
+cas_0738;0;;;;;0;Garance Innovation;FIVG;2018-10-01;100;A2C|A4D;mensuelle;1.32;actif_net_moyen;exact/360;0;0.09;A4D:0.47;10;9
+cas_0739;1;assiette_frais_erronee|nombre_parts_errone;Assiette des frais de gestion différente du prospectus | Nombre de parts publié différent du registre;2023-09-29|2023-03-31;|A2D;9;Equinoxe Horizon;FPCI;2022-11-01;1000;A2D;trimestrielle;1.45;nominal_x_parts;exact/360;0;0.0;;8;2
+cas_0740;0;;;;;0;Tramontane Rendement IV;FPCI;2016-07-01;1000;A3D|A4C;trimestrielle;1.44;actif_net_moyen;exact/360;1;0.12;;10;4
+cas_0741;0;;;;;0;Garance Patrimoine;FIVG;2019-05-01;1000;A2D;trimestrielle;2.44;actif_net_avant_frais;exact/360;1;0.25;;10;1
+cas_0742;0;;;;;0;Pléiade Horizon V;FIVG;2016-09-01;1000;A4D;trimestrielle;1.9;nominal_x_parts;exact/365;0;0.0;;7;2
+cas_0743;0;;;;;0;Orféo Expansion III;FPCI;2019-01-01;10;A2D|A3D;trimestrielle;1.24;nominal_x_parts;30/360;1;0.06;;7;9
+cas_0744;0;;;;;0;Alizé Horizon;FIVG;2022-09-01;10;A4C;trimestrielle;1.13;vl_prec_x_parts;30/360;0;0.0;;6;2
+cas_0745;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2018-03-30;A3C;1;Solstice Patrimoine III;FPCI;2017-04-01;100;A3C;trimestrielle;1.33;vl_prec_x_parts;exact/365;0;0.11;;5;1
+cas_0746;0;;;;;0;Equinoxe Développement;FIVG;2018-03-01;1000;A3C;mensuelle;2.18;nominal_x_parts;exact/360;1;0.28;;8;4
+cas_0747;1;convention_jours_erronee|inversion_chiffres;Convention de décompte des jours différente du prospectus | Inversion de deux chiffres dans la VL publiée;2017-11-30|2017-10-31;|A1D;1;Sénéchal Capital;FIVG;2017-05-01;1000;A1D;mensuelle;2.04;an_prec_plus_souscriptions;30/360;1;0.12;;9;2
+cas_0748;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-10-29;A4D;1;Garance Patrimoine;FPCI;2021-07-01;1000;A4D;mensuelle;0.76;vl_prec_x_parts;30/360;1;0.26;;10;3
+cas_0749;0;;;;;0;Ménestrel Développement V;FPCI;2021-09-01;10;A3C;mensuelle;1.11;actif_net_avant_frais;exact/360;1;0.27;;6;2
+cas_0750;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2016-05-31;;9;Garance Croissance V;FPCI;2016-01-01;100;A4D;mensuelle;1.88;actif_net_moyen;30/360;1;0.11;;13;5
+cas_0751;0;;;;;0;Equinoxe Innovation V;FIVG;2016-03-01;1000;A3C|A3D|A4C|A4D;trimestrielle;1.81;an_prec_plus_souscriptions;exact/360;1;0.0;A4D:0.7;9;8
+cas_0752;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-10-30;;9;Cobalt Croissance;FPCI;2020-06-01;1000;A1D|A3D;mensuelle;0.51;an_prec_plus_souscriptions;exact/365;1;0.0;;8;10
+cas_0753;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-06-28;;12;Pléiade Patrimoine III;FIVG;2017-06-01;1000;A1C|A2D|A3D;semestrielle;2.21;actif_net_moyen;exact/365;1;0.0;A1C:0.76;7;7
+cas_0754;0;;;;;0;Sénéchal Croissance;FPCI;2020-02-01;1000;A1C|A3C;mensuelle;2.39;vl_prec_x_parts;exact/365;1;0.0;A1C:0.42;6;2
+cas_0755;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2019-08-30;;70;Méridien Patrimoine V;FPCI;2019-07-01;10;A1C|A1D|A4C|A4D;mensuelle;0.57;actif_net_avant_frais;30/360;0;0.0;;12;16
+cas_0756;0;;;;;0;Tramontane Transmission V;FPCI;2015-09-01;1000;A2C|A4D;mensuelle;2.11;actif_net_moyen;exact/365;0;0.0;;6;4
+cas_0757;0;;;;;0;Vermeil Innovation;FIVG;2015-12-01;100;A2C;semestrielle;0.74;vl_prec_x_parts;exact/365;0;0.24;;5;2
+cas_0758;0;;;;;0;Sirocco Transmission;FPCI;2020-04-01;1000;A1C|A2D|A3D;hebdomadaire;1.8;actif_net_moyen;exact/365;1;0.22;A3D:0.67;10;7
+cas_0759;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-12-29;A4C;1;Quartz Patrimoine;FIVG;2023-12-01;100;A4C;semestrielle;1.52;an_prec_plus_souscriptions;exact/365;1;0.0;;7;3
+cas_0760;0;;;;;0;Equinoxe Développement;FIVG;2018-06-01;1000;A1C|A2C|A2D|A3D;mensuelle;2.46;nominal_x_parts;30/360;1;0.0;;8;5
+cas_0761;0;;;;;0;Calliope Croissance II;FPCI;2019-01-01;100;A1D;hebdomadaire;1.83;vl_prec_x_parts;30/360;0;0.0;;11;1
+cas_0762;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-12-29;;6;Solstice Avenir III;FIVG;2017-05-01;1000;A1D|A2D|A3D;mensuelle;1.2;an_prec_plus_souscriptions;exact/360;1;0.09;A1D:0.29;9;8
+cas_0763;0;;;;;0;Tramontane Innovation II;FIVG;2022-09-01;100;A2D|A4D;hebdomadaire;1.89;actif_net_moyen;exact/360;1;0.0;;9;6
+cas_0764;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2016-09-30;;16;Azuré Capital III;FIVG;2016-01-01;1000;A2C|A2D|A4C|A4D;mensuelle;1.37;nominal_x_parts;exact/360;1;0.0;;13;12
+cas_0765;1;nombre_parts_errone;Nombre de parts publié différent du registre;2017-06-02;A3D;2;Quartz Patrimoine V;FIVG;2017-06-01;10;A1C|A1D|A3D|A4D;hebdomadaire;0.91;actif_net_avant_frais;exact/365;0;0.0;;11;11
+cas_0766;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2022-09-30;A1D;22;Garance Expansion;FPCI;2022-09-01;100;A1D|A2D;trimestrielle;1.91;vl_prec_x_parts;exact/360;1;0.24;;7;5
+cas_0767;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2017-10-31;;14;Quartz Horizon;FIVG;2017-08-01;1000;A2C|A3C;mensuelle;1.09;vl_prec_x_parts;30/360;1;0.0;;8;5
+cas_0768;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2018-11-02;;27;Tramontane Innovation V;FPCI;2018-11-01;10;A1C|A1D|A2C|A4C;hebdomadaire;2.02;nominal_x_parts;exact/360;1;0.0;;7;8
+cas_0769;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2019-06-28;A2D;4;Cobalt Croissance V;FPCI;2018-08-01;100;A1D|A2D|A4C;trimestrielle;2.0;vl_prec_x_parts;exact/360;0;0.06;A4C:0.55;5;4
+cas_0770;0;;;;;0;Sirocco Développement V;FPCI;2016-12-01;10;A3D|A4D;trimestrielle;2.22;an_prec_plus_souscriptions;exact/360;1;0.0;;5;3
+cas_0771;1;nombre_parts_errone;Nombre de parts publié différent du registre;2024-07-31;A2C;2;Cobalt Patrimoine;FIVG;2023-12-01;1000;A2C;mensuelle;1.59;vl_prec_x_parts;exact/365;1;0.0;;9;2
+cas_0772;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2015-03-31;A4C;31;Equinoxe Développement V;FPCI;2014-09-01;10;A1C|A4C;trimestrielle;0.69;actif_net_avant_frais;exact/360;1;0.0;A1C:0.15;11;6
+cas_0773;1;frais_doubles;Frais de la période prélevés deux fois;2023-12-29;;5;Garance Avenir V;FIVG;2022-02-01;1000;A4C;semestrielle;0.52;an_prec_plus_souscriptions;exact/360;1;0.22;;9;2
+cas_0774;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2016-12-30;A2D;32;Quartz Innovation III;FPCI;2016-10-01;1000;A2D|A3C|A4C;semestrielle;1.07;actif_net_avant_frais;exact/360;1;0.0;A4C:0.23;7;7
+cas_0775;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2019-09-30;A4C;1;Rubicon Patrimoine;FIVG;2019-02-01;1000;A4C;trimestrielle;1.98;actif_net_moyen;exact/365;1;0.0;;10;3
+cas_0776;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2022-09-30;;12;Pléiade Croissance;FIVG;2022-08-01;10;A2D|A4D;mensuelle;1.76;an_prec_plus_souscriptions;exact/365;1;0.0;A4D:0.71;9;5
+cas_0777;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2021-01-29;;30;Azuré Capital;FIVG;2020-09-01;1000;A1D|A2D|A3C;mensuelle;0.59;actif_net_avant_frais;exact/360;1;0.22;;10;5
+cas_0778;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2016-04-29;;1;Ravel Rendement III;FIVG;2015-12-01;1000;A2D|A3D|A4C;mensuelle;1.4;an_prec_plus_souscriptions;exact/360;1;0.0;A3D:0.32;6;5
+cas_0779;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2015-10-30;;1;Cobalt Innovation II;FPCI;2015-06-01;100;A3D;mensuelle;2.17;nominal_x_parts;30/360;0;0.08;;6;3
+cas_0780;0;;;;;0;Calliope Avenir II;FPCI;2020-10-01;1000;A2D|A4C;trimestrielle;0.91;vl_prec_x_parts;exact/360;1;0.0;A2D:0.17;7;4
+cas_0781;1;nombre_parts_errone;Nombre de parts publié différent du registre;2015-11-30;A2C;2;Cobalt Avenir;FPCI;2015-05-01;1000;A2C|A2D;mensuelle;1.8;an_prec_plus_souscriptions;30/360;1;0.0;;8;3
+cas_0782;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2021-04-30;A4C;9;Obsidienne Entreprises IV;FPCI;2021-02-01;100;A4C;mensuelle;2.28;nominal_x_parts;exact/365;1;0.0;;6;3
+cas_0783;0;;;;;0;Ménestrel Capital;FPCI;2022-04-01;1000;A1D|A2C|A3D;trimestrielle;2.18;actif_net_avant_frais;exact/365;1;0.0;;10;13
+cas_0784;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-04-30;;12;Equinoxe Transmission V;FPCI;2021-01-01;100;A3C;mensuelle;2.01;vl_prec_x_parts;exact/365;1;0.19;;10;4
+cas_0785;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-12-29;;36;Solstice Expansion II;FIVG;2023-05-01;1000;A1C|A2D|A3C|A3D;semestrielle;1.14;actif_net_moyen;30/360;0;0.0;;7;10
+cas_0786;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2018-05-31;A1D;20;Cobalt Croissance IV;FIVG;2018-03-01;10;A1D|A2C;mensuelle;2.03;actif_net_moyen;30/360;1;0.16;A2C:0.23;7;4
+cas_0787;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2022-06-30;A4D;16;Cobalt Capital;FIVG;2021-10-01;1000;A1C|A3C|A3D|A4D;trimestrielle;2.31;actif_net_avant_frais;exact/365;1;0.0;A3C:0.14;6;8
+cas_0788;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-06-30;;1;Solstice Patrimoine IV;FPCI;2019-09-01;1000;A4D;semestrielle;1.71;vl_prec_x_parts;exact/360;1;0.0;;9;2
+cas_0789;1;nombre_parts_errone;Nombre de parts publié différent du registre;2021-06-30;A1D;2;Opale Rendement II;FPCI;2020-10-01;1000;A1D;mensuelle;1.7;nominal_x_parts;exact/365;0;0.15;;10;4
+cas_0790;0;;;;;0;Quartz Croissance;FPCI;2019-08-01;1000;A1D|A2D;trimestrielle;0.59;nominal_x_parts;30/360;0;0.0;;9;3
+cas_0791;0;;;;;0;Héliade Patrimoine III;FIVG;2015-06-01;1000;A4D;mensuelle;1.13;vl_prec_x_parts;30/360;0;0.07;;7;3
+cas_0792;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2017-11-30;A1D;9;Sénéchal Croissance IV;FPCI;2016-12-01;100;A1C|A1D|A2D|A4C;mensuelle;1.88;vl_prec_x_parts;exact/360;1;0.0;A1D:0.34;13;16
+cas_0793;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2014-08-29;;28;Vermeil Expansion II;FPCI;2014-07-01;1000;A1C|A3D;mensuelle;2.22;actif_net_avant_frais;exact/365;0;0.29;;9;7
+cas_0794;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2014-12-31;;7;Solstice Transmission V;FPCI;2014-12-01;1000;A3C;semestrielle;0.83;vl_prec_x_parts;exact/360;1;0.0;;5;1
+cas_0795;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-12-31;A1D;1;Sénéchal Innovation III;FIVG;2021-05-01;1000;A1D|A2C|A4C;trimestrielle;2.37;an_prec_plus_souscriptions;exact/360;0;0.0;;7;5
+cas_0796;0;;;;;0;Obsidienne Entreprises III;FPCI;2023-06-01;100;A2D;trimestrielle;1.34;actif_net_moyen;exact/360;1;0.21;;5;1
+cas_0797;0;;;;;0;Sénéchal Avenir III;FIVG;2017-01-01;1000;A2C|A2D|A4D;mensuelle;0.59;nominal_x_parts;30/360;1;0.0;;7;6
+cas_0798;0;;;;;0;Méridien Innovation III;FIVG;2014-09-01;1000;A1C;trimestrielle;2.04;an_prec_plus_souscriptions;exact/360;1;0.0;;6;2
+cas_0799;0;;;;;0;Azuré Croissance;FPCI;2019-04-01;100;A2D|A3D|A4D;trimestrielle;1.71;vl_prec_x_parts;exact/360;0;0.0;;10;9
+cas_0800;1;nombre_parts_errone;Nombre de parts publié différent du registre;2020-03-31;A1D;2;Ménestrel Rendement V;FPCI;2019-10-01;1000;A1D;trimestrielle;1.88;vl_prec_x_parts;30/360;1;0.0;;9;2
+cas_0801;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2016-12-30;;18;Rubicon Développement V;FIVG;2016-12-01;1000;A2D|A3D;mensuelle;0.79;nominal_x_parts;30/360;1;0.0;;6;3
+cas_0802;0;;;;;0;Calliope Entreprises;FPCI;2022-05-01;100;A2C|A3D|A4C|A4D;mensuelle;2.44;an_prec_plus_souscriptions;exact/365;1;0.0;;13;10
+cas_0803;0;;;;;0;Rubicon Innovation II;FIVG;2014-08-01;100;A4D;mensuelle;0.65;nominal_x_parts;30/360;1;0.29;;7;2
+cas_0804;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2015-06-05;;28;Ménestrel Rendement III;FPCI;2015-06-01;1000;A2D;hebdomadaire;0.53;actif_net_moyen;exact/365;1;0.0;;15;2
+cas_0805;0;;;;;0;Tramontane Expansion;FPCI;2022-02-01;1000;A1D;mensuelle;1.8;actif_net_avant_frais;exact/365;0;0.0;;7;2
+cas_0806;0;;;;;0;Calliope Transmission;FPCI;2020-05-01;1000;A2D|A3D|A4C;mensuelle;0.77;nominal_x_parts;exact/365;1;0.23;A4C:0.76;12;8
+cas_0807;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-06-30;A4D;1;Alizé Capital II;FPCI;2016-02-01;1000;A3D|A4D;trimestrielle;2.3;actif_net_moyen;exact/365;0;0.16;;10;5
+cas_0808;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2017-10-31;A2D;12;Héliade Développement;FIVG;2017-07-01;100;A2D;mensuelle;0.89;an_prec_plus_souscriptions;30/360;1;0.16;;9;4
+cas_0809;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-12-31;A2D;2;Bastide Innovation;FPCI;2019-03-01;10;A1D|A2D|A3C;trimestrielle;2.09;an_prec_plus_souscriptions;30/360;0;0.25;;10;8
+cas_0810;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2020-12-31;;7;Héliade Entreprises IV;FPCI;2020-08-01;10;A4D;semestrielle;1.37;an_prec_plus_souscriptions;30/360;1;0.0;;7;3
+cas_0811;0;;;;;0;Sénéchal Horizon II;FPCI;2019-11-01;10;A1C|A2C|A2D|A4C;semestrielle;0.95;an_prec_plus_souscriptions;exact/365;1;0.29;;9;9
+cas_0812;0;;;;;0;Opale Expansion;FIVG;2020-11-01;1000;A3C;trimestrielle;1.1;actif_net_moyen;exact/365;1;0.1;;11;3
+cas_0813;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-02-08;A3D;2;Lumen Avenir III;FPCI;2019-01-01;1000;A3D;hebdomadaire;1.98;an_prec_plus_souscriptions;exact/360;1;0.0;;13;5
+cas_0814;0;;;;;0;Solstice Innovation;FPCI;2019-03-01;1000;A1C;hebdomadaire;2.36;nominal_x_parts;exact/360;1;0.0;;9;2
+cas_0815;1;frais_doubles;Frais de la période prélevés deux fois;2018-05-31;;4;Obsidienne Transmission V;FPCI;2018-05-01;10;A4C;mensuelle;2.22;actif_net_moyen;30/360;1;0.0;;13;1
+cas_0816;0;;;;;0;Rubicon Croissance;FPCI;2023-09-01;1000;A1D|A2D|A3C|A3D;mensuelle;0.74;actif_net_moyen;exact/365;1;0.0;A3D:0.61;9;9
+cas_0817;0;;;;;0;Opale Patrimoine II;FIVG;2014-09-01;100;A1D|A2C|A2D;mensuelle;1.57;actif_net_avant_frais;30/360;1;0.0;;8;4
+cas_0818;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2015-09-30;;28;Héliade Patrimoine III;FIVG;2015-07-01;1000;A1C|A2C;trimestrielle;1.94;actif_net_avant_frais;exact/365;0;0.16;A2C:0.67;8;5
+cas_0819;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-08-31;A2C;1;Equinoxe Développement;FPCI;2023-05-01;1000;A2C|A3C|A4D;mensuelle;1.23;actif_net_moyen;30/360;0;0.05;;6;5
+cas_0820;0;;;;;0;Pléiade Entreprises III;FPCI;2014-02-01;1000;A2D|A3D;semestrielle;1.76;vl_prec_x_parts;exact/360;1;0.0;A3D:0.34;5;2
+cas_0821;0;;;;;0;Solstice Avenir;FPCI;2019-02-01;1000;A2C|A3C;mensuelle;1.78;an_prec_plus_souscriptions;exact/365;1;0.0;A2C:0.59;8;2
+cas_0822;1;nombre_parts_errone;Nombre de parts publié différent du registre;2022-07-15;A2D;2;Cobalt Horizon II;FIVG;2022-07-01;100;A2D;hebdomadaire;2.37;nominal_x_parts;exact/365;0;0.27;;11;3
+cas_0823;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2022-08-31;A3D;21;Zénith Horizon III;FIVG;2022-06-01;10;A3D;mensuelle;2.04;vl_prec_x_parts;exact/360;0;0.0;;10;6
+cas_0824;0;;;;;0;Garance Capital V;FIVG;2020-08-01;10;A4C;mensuelle;0.87;vl_prec_x_parts;30/360;1;0.13;;10;2
+cas_0825;1;nombre_parts_errone;Nombre de parts publié différent du registre;2023-07-31;A2D;2;Pléiade Innovation V;FIVG;2023-03-01;1000;A2D|A4C|A4D;mensuelle;1.06;vl_prec_x_parts;exact/365;1;0.12;;10;8
+cas_0826;0;;;;;0;Tramontane Entreprises III;FIVG;2019-01-01;1000;A2C;mensuelle;2.03;actif_net_moyen;30/360;1;0.22;;9;2
+cas_0827;0;;;;;0;Opale Croissance III;FPCI;2022-02-01;1000;A3D|A4D;trimestrielle;0.88;an_prec_plus_souscriptions;30/360;0;0.0;A3D:0.15;6;3
+cas_0828;1;frais_doubles;Frais de la période prélevés deux fois;2017-03-31;;2;Sirocco Expansion IV;FPCI;2016-05-01;100;A2C;trimestrielle;0.69;actif_net_avant_frais;30/360;1;0.24;;5;1
+cas_0829;0;;;;;0;Sirocco Patrimoine;FIVG;2019-08-01;1000;A3C|A3D;hebdomadaire;2.21;actif_net_moyen;exact/360;1;0.14;;8;5
+cas_0830;1;nombre_parts_errone;Nombre de parts publié différent du registre;2022-06-30;A2D;2;Lumen Développement IV;FPCI;2020-03-01;100;A2D;semestrielle;1.18;nominal_x_parts;exact/365;1;0.17;;6;1
+cas_0831;0;;;;;0;Equinoxe Horizon II;FIVG;2018-03-01;100;A2D|A4C;mensuelle;1.17;nominal_x_parts;30/360;1;0.0;A4C:0.33;8;6
+cas_0832;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-03-31;;23;Garance Patrimoine;FIVG;2023-02-01;100;A1C|A4D;mensuelle;1.03;an_prec_plus_souscriptions;exact/365;1;0.0;;13;5
+cas_0833;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2024-06-28;A2D;1;Pléiade Transmission;FPCI;2022-10-01;100;A2D;semestrielle;1.06;actif_net_moyen;exact/360;1;0.07;;8;4
+cas_0834;0;;;;;0;Equinoxe Innovation II;FPCI;2017-01-01;1000;A1C|A4C;mensuelle;0.92;vl_prec_x_parts;exact/360;1;0.0;A1C:0.13;10;4
+cas_0835;0;;;;;0;Cobalt Horizon III;FPCI;2017-01-01;1000;A3C|A4C;mensuelle;1.36;actif_net_avant_frais;30/360;0;0.08;;11;6
+cas_0836;0;;;;;0;Pléiade Entreprises;FIVG;2014-07-01;10;A1C|A3C|A4C|A4D;mensuelle;0.67;an_prec_plus_souscriptions;exact/360;1;0.13;;9;10
+cas_0837;0;;;;;0;Tramontane Transmission IV;FIVG;2017-08-01;1000;A3C;trimestrielle;1.5;actif_net_avant_frais;exact/365;1;0.0;;6;2
+cas_0838;0;;;;;0;Azuré Entreprises;FPCI;2019-09-01;1000;A2C;mensuelle;0.95;actif_net_moyen;exact/365;1;0.0;;11;4
+cas_0839;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2018-07-31;;14;Bastide Avenir II;FPCI;2018-05-01;1000;A1C|A2D|A3D|A4C;mensuelle;1.7;vl_prec_x_parts;exact/365;1;0.26;;8;9
+cas_0840;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-12-29;;12;Equinoxe Avenir IV;FIVG;2021-05-01;1000;A1D|A4D;semestrielle;2.09;an_prec_plus_souscriptions;30/360;1;0.0;A1D:0.71;9;3
+cas_0841;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-12-31;A4C;1;Lumen Entreprises;FPCI;2019-03-01;1000;A4C;semestrielle;1.75;an_prec_plus_souscriptions;exact/360;1;0.11;;8;2
+cas_0842;0;;;;;0;Alizé Innovation II;FPCI;2019-07-01;1000;A1D|A3D;mensuelle;1.12;vl_prec_x_parts;exact/365;1;0.29;A1D:0.45;11;6
+cas_0843;0;;;;;0;Pléiade Capital;FPCI;2015-08-01;1000;A2C|A3C|A3D|A4D;trimestrielle;2.29;an_prec_plus_souscriptions;exact/365;1;0.19;A2C:0.46;7;6
+cas_0844;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2015-09-30;A2C;20;Héliade Développement;FIVG;2015-06-01;10;A2C|A3C|A3D;trimestrielle;1.29;actif_net_avant_frais;30/360;1;0.1;A3C:0.71;6;8
+cas_0845;0;;;;;0;Quartz Capital IV;FPCI;2014-01-01;1000;A1C;mensuelle;1.26;actif_net_moyen;exact/360;1;0.0;;10;2
+cas_0846;0;;;;;0;Orféo Entreprises IV;FIVG;2021-02-01;1000;A2C;mensuelle;1.31;nominal_x_parts;30/360;1;0.0;;6;2
+cas_0847;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2017-11-30;A2D;1;Zénith Transmission;FIVG;2017-01-01;100;A2D|A3C|A4C|A4D;mensuelle;0.91;actif_net_moyen;exact/365;0;0.14;A4D:0.44;12;14
+cas_0848;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2018-06-29;;6;Solstice Développement II;FPCI;2017-11-01;1000;A3C|A3D;trimestrielle;1.48;actif_net_avant_frais;exact/360;0;0.11;;5;2
+cas_0849;0;;;;;0;Ravel Développement;FIVG;2017-06-01;10;A1D;mensuelle;2.34;vl_prec_x_parts;30/360;1;0.22;;8;3
+cas_0850;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2022-03-31;A4C;1;Equinoxe Avenir II;FIVG;2021-12-01;100;A1C|A4C|A4D;trimestrielle;1.26;vl_prec_x_parts;exact/365;0;0.21;A4D:0.36;5;3
+cas_0851;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2021-06-30;A4C;1;Orféo Expansion;FPCI;2020-04-01;100;A1D|A4C|A4D;trimestrielle;0.58;actif_net_avant_frais;30/360;1;0.23;;6;6
+cas_0852;0;;;;;0;Tramontane Croissance;FIVG;2021-11-01;100;A3D;semestrielle;2.37;nominal_x_parts;exact/360;1;0.0;;9;1
+cas_0853;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2016-05-13;A1D;3;Lumen Croissance V;FPCI;2016-04-01;100;A1D;hebdomadaire;2.46;an_prec_plus_souscriptions;30/360;0;0.0;;7;3
+cas_0854;0;;;;;0;Méridien Innovation V;FIVG;2019-09-01;100;A3C|A4D;trimestrielle;2.17;actif_net_moyen;30/360;1;0.0;A3C:0.23;7;4
+cas_0855;0;;;;;0;Sirocco Développement;FPCI;2014-04-01;1000;A2D;mensuelle;2.2;actif_net_moyen;30/360;1;0.0;;8;1
+cas_0856;1;assiette_frais_erronee|inversion_chiffres;Assiette des frais de gestion différente du prospectus | Inversion de deux chiffres dans la VL publiée;2020-11-30|2020-07-31;|A1D;46;Calliope Transmission V;FPCI;2020-07-01;1000;A1D|A2D|A3D|A4D;mensuelle;2.3;an_prec_plus_souscriptions;exact/360;1;0.0;A3D:0.47;11;12
+cas_0857;0;;;;;0;Sirocco Horizon V;FIVG;2020-05-01;10;A2C|A3D|A4D;mensuelle;1.62;an_prec_plus_souscriptions;exact/365;1;0.0;;7;5
+cas_0858;0;;;;;0;Cobalt Patrimoine V;FPCI;2022-10-01;100;A2D;mensuelle;2.17;an_prec_plus_souscriptions;exact/365;1;0.0;;8;2
+cas_0859;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-09-29;;7;Garance Patrimoine II;FIVG;2023-08-01;1000;A2C;mensuelle;2.11;vl_prec_x_parts;30/360;1;0.0;;6;3
+cas_0860;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2022-12-30;;34;Opale Horizon V;FIVG;2022-11-01;1000;A1C|A2C|A3C|A3D;trimestrielle;1.57;vl_prec_x_parts;exact/360;0;0.24;A3C:0.4;6;6
+cas_0861;0;;;;;0;Calliope Croissance IV;FIVG;2017-11-01;100;A1C;mensuelle;2.32;an_prec_plus_souscriptions;exact/365;0;0.15;;12;4
+cas_0862;0;;;;;0;Héliade Avenir;FIVG;2023-10-01;1000;A2D|A3C|A4C|A4D;semestrielle;0.86;actif_net_avant_frais;exact/360;1;0.0;A2D:0.7;6;4
+cas_0863;1;taux_frais_errone|nombre_parts_errone;Taux de frais de gestion appliqué différent du prospectus | Nombre de parts publié différent du registre;2016-06-17|2016-07-08;|A4D;33;Quartz Expansion II;FIVG;2016-05-01;100;A2D|A3D|A4C|A4D;hebdomadaire;1.43;actif_net_moyen;30/360;1;0.13;;11;5
+cas_0864;0;;;;;0;Solstice Développement III;FIVG;2023-11-01;1000;A2C;trimestrielle;2.06;actif_net_moyen;exact/365;0;0.0;;5;1
+cas_0865;0;;;;;0;Ravel Avenir IV;FIVG;2015-03-01;100;A1C|A4C;trimestrielle;1.81;an_prec_plus_souscriptions;exact/360;0;0.12;;11;5
+cas_0866;0;;;;;0;Méridien Développement III;FPCI;2020-04-01;1000;A1D|A2C|A2D|A4D;mensuelle;1.58;actif_net_avant_frais;30/360;1;0.19;;12;12
+cas_0867;0;;;;;0;Cobalt Entreprises IV;FPCI;2020-05-01;1000;A3D|A4D;trimestrielle;2.0;an_prec_plus_souscriptions;exact/365;1;0.13;;10;7
+cas_0868;1;frais_doubles;Frais de la période prélevés deux fois;2021-12-31;;2;Sénéchal Horizon V;FPCI;2021-10-01;1000;A4D;mensuelle;0.56;actif_net_avant_frais;30/360;1;0.26;;8;2
+cas_0869;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2017-06-16;;18;Azuré Entreprises III;FIVG;2017-06-01;1000;A4C;hebdomadaire;2.42;actif_net_avant_frais;exact/360;1;0.0;;12;3
+cas_0870;0;;;;;0;Orféo Horizon IV;FIVG;2019-04-01;1000;A1D|A2C|A2D;trimestrielle;2.46;actif_net_moyen;exact/360;1;0.0;;9;10
+cas_0871;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2018-11-30;A2D;1;Ravel Innovation;FIVG;2018-11-01;100;A2D;mensuelle;1.5;actif_net_avant_frais;exact/360;1;0.0;;7;2
+cas_0872;0;;;;;0;Cobalt Croissance;FIVG;2015-05-01;1000;A1D|A2D;trimestrielle;2.45;actif_net_moyen;30/360;0;0.0;;10;5
+cas_0873;0;;;;;0;Bastide Capital;FPCI;2019-05-01;1000;A1C|A2D|A3D|A4C;semestrielle;0.77;actif_net_moyen;exact/360;0;0.25;A3D:0.62;6;6
+cas_0874;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2015-03-31;;8;Pléiade Rendement;FIVG;2015-03-01;10;A3C;mensuelle;0.84;actif_net_moyen;30/360;1;0.07;;8;3
+cas_0875;0;;;;;0;Azuré Rendement II;FIVG;2017-12-01;1000;A1C|A4C;semestrielle;1.73;vl_prec_x_parts;exact/365;0;0.16;A1C:0.53;6;4
+cas_0876;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2019-02-28;;12;Obsidienne Capital;FIVG;2018-09-01;1000;A3C|A4C;mensuelle;0.99;actif_net_avant_frais;30/360;0;0.07;A4C:0.59;9;7
+cas_0877;0;;;;;0;Ravel Capital II;FIVG;2020-02-01;100;A4D;semestrielle;2.17;vl_prec_x_parts;30/360;0;0.3;;6;2
+cas_0878;0;;;;;0;Rubicon Patrimoine III;FIVG;2020-02-01;100;A2C|A2D;mensuelle;0.99;nominal_x_parts;exact/360;1;0.0;A2C:0.53;7;5
+cas_0879;0;;;;;0;Rubicon Patrimoine;FIVG;2018-09-01;1000;A2C|A4D;mensuelle;1.76;an_prec_plus_souscriptions;30/360;1;0.0;A4D:0.29;11;6
+cas_0880;0;;;;;0;Rubicon Transmission IV;FPCI;2018-01-01;1000;A2C|A2D;mensuelle;0.78;nominal_x_parts;exact/360;0;0.1;;11;4
+cas_0881;0;;;;;0;Opale Innovation V;FPCI;2023-08-01;1000;A3C|A4C;hebdomadaire;2.32;actif_net_moyen;exact/365;1;0.0;;11;5
+cas_0882;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2018-06-29;A2D;28;Orféo Capital;FPCI;2018-01-01;100;A1C|A2D|A4C;mensuelle;1.39;nominal_x_parts;exact/360;1;0.0;A1C:0.45;11;9
+cas_0883;0;;;;;0;Azuré Capital V;FPCI;2017-01-01;100;A3C|A3D|A4D;trimestrielle;2.13;actif_net_moyen;exact/360;1;0.07;A4D:0.27;11;11
+cas_0884;0;;;;;0;Alizé Transmission V;FIVG;2022-12-01;100;A4D;mensuelle;1.98;actif_net_avant_frais;exact/365;1;0.28;;8;2
+cas_0885;0;;;;;0;Alizé Avenir III;FIVG;2020-01-01;1000;A1C|A2D|A4C;trimestrielle;2.12;an_prec_plus_souscriptions;30/360;1;0.27;;9;9
+cas_0886;1;nombre_parts_errone;Nombre de parts publié différent du registre;2022-12-30;A1C;2;Lumen Capital IV;FPCI;2021-12-01;10;A1C;semestrielle;0.83;actif_net_avant_frais;exact/360;0;0.18;;5;1
+cas_0887;0;;;;;0;Garance Expansion;FPCI;2014-06-01;100;A3C|A3D;trimestrielle;0.7;an_prec_plus_souscriptions;exact/360;1;0.0;;5;3
+cas_0888;0;;;;;0;Héliade Croissance;FIVG;2021-11-01;1000;A3C;trimestrielle;1.68;actif_net_avant_frais;30/360;0;0.22;;9;4
+cas_0889;0;;;;;0;Ravel Entreprises IV;FIVG;2016-12-01;1000;A1D|A2C|A3C|A4D;mensuelle;1.25;vl_prec_x_parts;exact/360;1;0.0;;8;11
+cas_0890;0;;;;;0;Zénith Capital II;FPCI;2015-08-01;100;A1C|A4C;mensuelle;2.27;actif_net_avant_frais;30/360;1;0.0;;13;6
+cas_0891;0;;;;;0;Calliope Capital;FPCI;2021-08-01;1000;A3D|A4C;trimestrielle;2.25;an_prec_plus_souscriptions;exact/365;1;0.0;;10;4
+cas_0892;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2022-01-31;;12;Vermeil Capital III;FIVG;2021-10-01;100;A1D|A3C|A3D;mensuelle;1.96;vl_prec_x_parts;exact/360;1;0.0;A3D:0.61;7;6
+cas_0893;1;nombre_parts_errone;Nombre de parts publié différent du registre;2024-06-28;A3C;2;Quartz Capital III;FIVG;2023-01-01;100;A1C|A2D|A3C|A4D;trimestrielle;1.04;actif_net_avant_frais;exact/360;1;0.0;;8;9
+cas_0894;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2014-05-30;;19;Pléiade Expansion;FIVG;2014-05-01;100;A2C|A2D|A3D|A4D;mensuelle;2.17;vl_prec_x_parts;exact/360;1;0.0;;7;9
+cas_0895;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-09-30;A4D;2;Lumen Horizon II;FIVG;2015-06-01;1000;A1C|A3C|A3D|A4D;trimestrielle;1.03;actif_net_avant_frais;exact/360;1;0.0;A3C:0.59;7;6
+cas_0896;0;;;;;0;Garance Transmission;FIVG;2019-05-01;100;A1C;hebdomadaire;0.89;nominal_x_parts;exact/360;1;0.0;;12;3
+cas_0897;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2020-05-29;A1C;1;Equinoxe Innovation;FPCI;2020-05-01;1000;A1C;mensuelle;1.49;actif_net_moyen;exact/365;1;0.12;;6;1
+cas_0898;0;;;;;0;Orféo Expansion;FPCI;2022-10-01;10;A3C|A3D|A4D;semestrielle;1.15;nominal_x_parts;exact/365;1;0.0;A3C:0.64;6;6
+cas_0899;0;;;;;0;Ravel Expansion IV;FIVG;2019-02-01;1000;A3D;semestrielle;2.16;nominal_x_parts;exact/360;1;0.0;;5;2
+cas_0900;1;souscription_omise|nombre_parts_errone;Souscription du registre non prise en compte dans les parts et l'actif net | Nombre de parts publié différent du registre;2019-09-30|2020-03-31;A4D|A4D;15;Ravel Innovation;FIVG;2018-12-01;10;A4D;trimestrielle;1.14;vl_prec_x_parts;30/360;0;0.21;;9;2
+cas_0901;0;;;;;0;Lumen Rendement;FIVG;2023-06-01;1000;A2D;trimestrielle;1.47;actif_net_moyen;30/360;1;0.0;;7;2
+cas_0902;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2017-01-31;A1D;11;Opale Transmission IV;FIVG;2016-08-01;1000;A1D|A2D;mensuelle;0.85;nominal_x_parts;exact/365;1;0.0;;9;4
+cas_0903;0;;;;;0;Opale Horizon;FIVG;2017-12-01;1000;A1C|A3C|A3D|A4D;semestrielle;2.2;actif_net_avant_frais;exact/365;1;0.2;A4D:0.13;9;9
+cas_0904;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2020-08-31;A2D;10;Quartz Patrimoine V;FPCI;2020-05-01;1000;A1D|A2C|A2D|A4D;mensuelle;2.27;actif_net_avant_frais;exact/365;1;0.0;A1D:0.62;6;9
+cas_0905;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2015-06-30;A3D;1;Orféo Avenir V;FIVG;2014-02-01;1000;A1C|A2D|A3D;semestrielle;2.27;actif_net_avant_frais;30/360;1;0.15;;6;6
+cas_0906;0;;;;;0;Zénith Rendement III;FIVG;2017-04-01;1000;A1D|A2C|A4D;mensuelle;2.3;actif_net_avant_frais;exact/365;1;0.0;;7;5
+cas_0907;0;;;;;0;Orféo Horizon;FPCI;2023-05-01;1000;A1C;trimestrielle;0.93;an_prec_plus_souscriptions;30/360;0;0.14;;11;5
+cas_0908;1;convention_jours_erronee|nombre_parts_errone;Convention de décompte des jours différente du prospectus | Nombre de parts publié différent du registre;2019-06-28|2018-12-31;|A4D;9;Alizé Entreprises V;FPCI;2018-12-01;100;A3C|A4D;mensuelle;1.55;an_prec_plus_souscriptions;exact/360;1;0.0;;11;3
+cas_0909;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2018-10-31;A4D;15;Cobalt Innovation III;FIVG;2018-06-01;10;A1C|A2C|A4D;mensuelle;1.63;actif_net_avant_frais;exact/360;1;0.0;A2C:0.11;9;5
+cas_0910;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2018-12-28;A2C;15;Rubicon Développement II;FPCI;2018-12-01;1000;A1D|A2C;hebdomadaire;2.22;actif_net_avant_frais;30/360;1;0.0;;7;5
+cas_0911;1;convention_jours_erronee|inversion_chiffres;Convention de décompte des jours différente du prospectus | Inversion de deux chiffres dans la VL publiée;2018-12-31|2017-06-30;|A4C;3;Alizé Transmission;FIVG;2017-01-01;1000;A4C;trimestrielle;1.83;actif_net_avant_frais;exact/360;0;0.18;;9;4
+cas_0912;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2023-12-29;;2;Rubicon Innovation III;FIVG;2022-01-01;1000;A2C;trimestrielle;1.46;vl_prec_x_parts;exact/360;1;0.0;;9;5
+cas_0913;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2018-12-31;A4C;1;Orféo Avenir III;FIVG;2016-10-01;100;A3D|A4C;semestrielle;1.07;vl_prec_x_parts;exact/365;1;0.08;A3D:0.69;7;5
+cas_0914;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-12-30;A4C;1;Bastide Innovation;FPCI;2014-04-01;1000;A2C|A4C;semestrielle;0.89;nominal_x_parts;exact/360;1;0.0;;7;3
+cas_0915;0;;;;;0;Sirocco Rendement;FPCI;2019-07-01;1000;A3D;mensuelle;2.39;actif_net_moyen;exact/365;1;0.0;;13;3
+cas_0916;0;;;;;0;Obsidienne Expansion IV;FIVG;2017-09-01;1000;A1D|A2C|A2D|A3D;hebdomadaire;0.59;an_prec_plus_souscriptions;30/360;1;0.0;A2D:0.66;8;8
+cas_0917;1;frais_doubles;Frais de la période prélevés deux fois;2023-12-29;;2;Calliope Entreprises II;FPCI;2021-02-01;10;A3C;semestrielle;2.11;actif_net_moyen;exact/360;0;0.0;;7;3
+cas_0918;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-06-30;;12;Pléiade Avenir IV;FIVG;2021-07-01;1000;A4C|A4D;trimestrielle;0.55;actif_net_moyen;exact/360;1;0.0;A4D:0.75;11;6
+cas_0919;0;;;;;0;Obsidienne Croissance II;FPCI;2015-05-01;1000;A1C|A1D|A2C;mensuelle;1.98;actif_net_moyen;30/360;0;0.0;;11;9
+cas_0920;0;;;;;0;Cobalt Innovation;FPCI;2022-10-01;1000;A1D;semestrielle;1.76;actif_net_moyen;exact/365;1;0.05;;7;1
+cas_0921;1;frais_doubles;Frais de la période prélevés deux fois;2018-06-29;;12;Pléiade Patrimoine;FPCI;2015-03-01;1000;A1C|A3D|A4C;semestrielle;1.21;actif_net_moyen;30/360;1;0.24;;9;7
+cas_0922;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2021-11-19;A4C;24;Equinoxe Croissance;FPCI;2021-10-01;1000;A4C;hebdomadaire;2.11;nominal_x_parts;30/360;1;0.26;;15;5
+cas_0923;0;;;;;0;Vermeil Entreprises;FPCI;2020-07-01;1000;A1C;semestrielle;0.69;vl_prec_x_parts;exact/365;1;0.0;;5;1
+cas_0924;1;nombre_parts_errone;Nombre de parts publié différent du registre;2018-12-31;A4C;2;Solstice Développement III;FPCI;2017-06-01;1000;A3D|A4C;semestrielle;2.03;vl_prec_x_parts;30/360;1;0.26;A3D:0.4;5;2
+cas_0925;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-12-30;A3D;1;Héliade Développement III;FIVG;2016-09-01;1000;A3D|A4C;trimestrielle;2.48;vl_prec_x_parts;exact/365;1;0.06;;6;2
+cas_0926;0;;;;;0;Cobalt Capital;FIVG;2014-03-01;100;A1D|A2C|A4C;mensuelle;2.15;actif_net_avant_frais;exact/360;0;0.0;A2C:0.37;10;5
+cas_0927;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2023-12-29;;2;Garance Innovation III;FIVG;2021-09-01;100;A2D;trimestrielle;2.31;vl_prec_x_parts;30/360;1;0.15;;11;3
+cas_0928;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2018-01-31;A3D;1;Sirocco Horizon II;FPCI;2017-06-01;1000;A3D;mensuelle;1.22;vl_prec_x_parts;30/360;0;0.18;;9;3
+cas_0929;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2022-12-09;;3;Opale Croissance V;FIVG;2022-11-01;100;A2C|A4C;hebdomadaire;2.41;vl_prec_x_parts;exact/365;0;0.22;A4C:0.47;7;5
+cas_0930;1;nombre_parts_errone;Nombre de parts publié différent du registre;2014-12-31;A1C;2;Héliade Développement IV;FIVG;2014-01-01;100;A1C;trimestrielle;0.97;an_prec_plus_souscriptions;30/360;1;0.0;;9;3
+cas_0931;0;;;;;0;Solstice Croissance III;FPCI;2023-05-01;10;A1D|A2D|A4C|A4D;trimestrielle;1.61;actif_net_avant_frais;exact/365;1;0.0;;10;10
+cas_0932;0;;;;;0;Zénith Capital III;FPCI;2015-08-01;1000;A3C;trimestrielle;0.88;an_prec_plus_souscriptions;exact/360;1;0.0;;5;2
+cas_0933;1;taux_frais_errone|inversion_chiffres;Taux de frais de gestion appliqué différent du prospectus | Inversion de deux chiffres dans la VL publiée;2020-06-30|2020-05-29;|A3C;43;Tramontane Entreprises IV;FPCI;2020-01-01;1000;A1C|A3C|A4D;mensuelle;1.38;an_prec_plus_souscriptions;exact/360;1;0.22;;13;8
+cas_0934;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2019-06-14;;3;Equinoxe Transmission III;FIVG;2019-05-01;100;A1C;hebdomadaire;0.75;vl_prec_x_parts;30/360;1;0.0;;10;2
+cas_0935;0;;;;;0;Alizé Expansion III;FIVG;2015-05-01;100;A2D|A3C|A4D;mensuelle;1.78;actif_net_moyen;exact/360;0;0.26;A3C:0.16;10;8
+cas_0936;0;;;;;0;Méridien Croissance III;FPCI;2021-10-01;1000;A2D;semestrielle;0.99;an_prec_plus_souscriptions;exact/360;1;0.0;;9;2
+cas_0937;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2021-07-23;;5;Cobalt Entreprises IV;FIVG;2021-06-01;1000;A1C;hebdomadaire;1.15;vl_prec_x_parts;30/360;1;0.0;;11;5
+cas_0938;0;;;;;0;Azuré Entreprises IV;FPCI;2018-12-01;1000;A1C|A1D|A2D|A4C;trimestrielle;2.1;actif_net_avant_frais;exact/360;1;0.11;;10;9
+cas_0939;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2018-08-31;;20;Opale Rendement II;FIVG;2018-08-01;1000;A2C;mensuelle;1.59;actif_net_avant_frais;exact/365;1;0.18;;11;3
+cas_0940;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-09-30;;16;Pléiade Patrimoine III;FPCI;2021-08-01;1000;A3D|A4C;mensuelle;1.74;actif_net_avant_frais;exact/365;1;0.0;;6;4
+cas_0941;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2015-09-04;A4C;1;Héliade Transmission IV;FPCI;2015-07-01;10;A4C;hebdomadaire;1.7;actif_net_avant_frais;30/360;0;0.0;;12;4
+cas_0942;0;;;;;0;Obsidienne Innovation II;FIVG;2014-02-01;10;A1D;hebdomadaire;0.74;actif_net_moyen;exact/365;1;0.06;;8;2
+cas_0943;1;frais_doubles;Frais de la période prélevés deux fois;2024-06-28;;3;Azuré Horizon II;FIVG;2023-10-01;1000;A4C;mensuelle;0.51;vl_prec_x_parts;exact/365;1;0.16;;13;4
+cas_0944;1;nombre_parts_errone;Nombre de parts publié différent du registre;2015-09-30;A4C;2;Lumen Capital IV;FPCI;2014-10-01;100;A4C;trimestrielle;1.68;an_prec_plus_souscriptions;30/360;0;0.19;;7;2
+cas_0945;0;;;;;0;Opale Entreprises IV;FPCI;2015-04-01;1000;A1C|A2C|A4C;trimestrielle;0.59;vl_prec_x_parts;exact/360;1;0.0;;8;6
+cas_0946;0;;;;;0;Vermeil Croissance IV;FIVG;2022-11-01;100;A1C|A2C|A4C|A4D;semestrielle;2.4;vl_prec_x_parts;exact/365;1;0.0;A2C:0.41;9;10
+cas_0947;0;;;;;0;Héliade Développement V;FIVG;2022-02-01;100;A1C|A2D;semestrielle;2.05;nominal_x_parts;30/360;1;0.08;A1C:0.46;5;2
+cas_0948;0;;;;;0;Héliade Développement;FIVG;2014-09-01;100;A1C|A3C;mensuelle;0.54;nominal_x_parts;exact/360;1;0.0;;7;3
+cas_0949;0;;;;;0;Méridien Rendement V;FIVG;2021-04-01;100;A1D;mensuelle;1.51;actif_net_moyen;exact/360;1;0.0;;12;3
+cas_0950;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2022-02-28;A4D;10;Bastide Avenir III;FPCI;2021-10-01;1000;A4D;mensuelle;1.16;actif_net_avant_frais;30/360;0;0.0;;10;2
+cas_0951;0;;;;;0;Obsidienne Patrimoine II;FIVG;2016-08-01;10;A1C|A2C|A4D;semestrielle;1.1;an_prec_plus_souscriptions;exact/365;1;0.1;;7;5
+cas_0952;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2016-01-29;A2C;1;Zénith Développement II;FIVG;2015-08-01;1000;A2C;mensuelle;1.52;vl_prec_x_parts;exact/360;0;0.21;;11;6
+cas_0953;1;nombre_parts_errone;Nombre de parts publié différent du registre;2024-12-31;A2D;2;Sénéchal Entreprises;FIVG;2022-09-01;100;A2D;semestrielle;0.68;vl_prec_x_parts;exact/360;1;0.06;;8;3
+cas_0954;0;;;;;0;Opale Capital;FPCI;2021-11-01;1000;A1D|A3D|A4D;mensuelle;1.04;an_prec_plus_souscriptions;30/360;1;0.0;A4D:0.21;11;10
+cas_0955;0;;;;;0;Alizé Expansion;FPCI;2018-08-01;1000;A1C;mensuelle;2.08;nominal_x_parts;exact/365;1;0.0;;8;3
+cas_0956;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2014-12-31;;2;Pléiade Transmission III;FIVG;2014-08-01;100;A3D|A4C;mensuelle;0.84;an_prec_plus_souscriptions;exact/365;1;0.21;A3D:0.26;6;3
+cas_0957;1;convention_jours_erronee;Convention de décompte des jours différente du prospectus;2019-06-28;;9;Rubicon Patrimoine;FPCI;2018-09-01;100;A2C|A2D|A3D|A4C;semestrielle;0.58;vl_prec_x_parts;30/360;1;0.26;;5;4
+cas_0958;1;frais_doubles;Frais de la période prélevés deux fois;2022-12-30;;16;Alizé Innovation III;FPCI;2022-06-01;10;A4C|A4D;trimestrielle;1.31;vl_prec_x_parts;exact/360;0;0.21;;10;6
+cas_0959;0;;;;;0;Sénéchal Expansion III;FIVG;2018-06-01;1000;A4D;mensuelle;1.18;vl_prec_x_parts;exact/365;1;0.0;;8;2
+cas_0960;0;;;;;0;Equinoxe Capital II;FIVG;2017-03-01;10;A1D|A2D|A3C;trimestrielle;2.42;an_prec_plus_souscriptions;exact/360;0;0.25;;8;8
+cas_0961;0;;;;;0;Quartz Développement;FPCI;2014-10-01;1000;A1D|A3C|A4D;mensuelle;1.34;vl_prec_x_parts;30/360;0;0.18;;9;4
+cas_0962;1;convention_jours_erronee|nombre_parts_errone;Convention de décompte des jours différente du prospectus | Nombre de parts publié différent du registre;2019-09-30|2020-05-29;|A1C;44;Azuré Transmission II;FPCI;2019-09-01;100;A1C|A2C|A2D|A3D;mensuelle;1.73;actif_net_avant_frais;30/360;1;0.0;A1C:0.58;11;10
+cas_0963;0;;;;;0;Sénéchal Capital V;FIVG;2019-03-01;1000;A3C;mensuelle;0.87;vl_prec_x_parts;exact/365;0;0.0;;9;4
+cas_0964;0;;;;;0;Vermeil Patrimoine;FPCI;2021-12-01;10;A1C|A2C|A2D;mensuelle;2.19;vl_prec_x_parts;exact/360;1;0.16;A2C:0.57;11;7
+cas_0965;0;;;;;0;Calliope Expansion;FPCI;2019-04-01;100;A1C|A1D|A2D|A3D;semestrielle;1.58;nominal_x_parts;exact/360;0;0.06;;9;10
+cas_0966;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2014-05-30;A2C;1;Méridien Entreprises IV;FPCI;2014-03-01;100;A1D|A2C;mensuelle;1.49;nominal_x_parts;30/360;0;0.0;;8;5
+cas_0967;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2015-01-30;;1;Alizé Développement II;FPCI;2014-07-01;1000;A4D;mensuelle;1.02;nominal_x_parts;exact/360;0;0.0;;8;2
+cas_0968;1;nombre_parts_errone;Nombre de parts publié différent du registre;2016-12-30;A3D;2;Héliade Transmission;FIVG;2015-05-01;100;A3D;semestrielle;1.89;actif_net_avant_frais;exact/360;0;0.09;;5;2
+cas_0969;1;frais_doubles;Frais de la période prélevés deux fois;2019-10-31;;2;Ravel Entreprises III;FPCI;2019-02-01;1000;A2D;mensuelle;2.36;nominal_x_parts;30/360;1;0.11;;13;2
+cas_0970;0;;;;;0;Garance Patrimoine IV;FPCI;2019-11-01;10;A1D|A4D;mensuelle;2.02;actif_net_avant_frais;30/360;1;0.0;A1D:0.6;12;7
+cas_0971;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-11-30;;12;Obsidienne Rendement III;FIVG;2017-06-01;1000;A2C|A3D|A4C;mensuelle;2.26;actif_net_avant_frais;30/360;1;0.0;;8;5
+cas_0972;1;taux_frais_errone;Taux de frais de gestion appliqué différent du prospectus;2021-01-29;;4;Quartz Transmission IV;FIVG;2020-12-01;1000;A1C|A2C;hebdomadaire;1.58;vl_prec_x_parts;exact/360;0;0.0;;10;3
+cas_0973;1;nombre_parts_errone;Nombre de parts publié différent du registre;2021-06-30;A2D;2;Equinoxe Avenir;FPCI;2019-11-01;100;A1C|A2D|A3C|A4D;semestrielle;1.07;an_prec_plus_souscriptions;exact/365;0;0.0;;5;5
+cas_0974;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2018-09-28;A1C;1;Solstice Capital;FIVG;2017-04-01;10;A1C|A2C;trimestrielle;0.61;actif_net_moyen;30/360;1;0.0;A1C:0.45;10;6
+cas_0975;0;;;;;0;Alizé Expansion;FIVG;2015-02-01;10;A2C;trimestrielle;0.59;an_prec_plus_souscriptions;exact/365;0;0.0;;11;3
+cas_0976;1;inversion_chiffres;Inversion de deux chiffres dans la VL publiée;2023-10-31;A1D;1;Cobalt Développement;FIVG;2023-05-01;1000;A1D|A3D;mensuelle;2.35;nominal_x_parts;30/360;1;0.0;;7;6
+cas_0977;0;;;;;0;Sirocco Développement III;FPCI;2017-09-01;100;A4D;hebdomadaire;1.93;vl_prec_x_parts;exact/360;1;0.0;;9;7
+cas_0978;0;;;;;0;Solstice Développement;FIVG;2021-01-01;10;A1D|A2C|A3D|A4C;semestrielle;2.1;nominal_x_parts;exact/360;0;0.0;;5;5
+cas_0979;0;;;;;0;Opale Expansion V;FPCI;2019-03-01;1000;A1C|A2C|A2D|A3C;mensuelle;1.61;actif_net_avant_frais;exact/360;1;0.0;;11;8
+cas_0980;0;;;;;0;Lumen Développement III;FPCI;2020-12-01;10;A3C;semestrielle;1.68;nominal_x_parts;30/360;1;0.0;;8;2
+cas_0981;0;;;;;0;Azuré Capital III;FPCI;2019-09-01;100;A3C|A3D;mensuelle;2.03;nominal_x_parts;30/360;1;0.0;A3C:0.38;11;3
+cas_0982;1;nombre_parts_errone;Nombre de parts publié différent du registre;2023-12-29;A2C;2;Héliade Horizon;FPCI;2021-11-01;100;A2C|A3C;semestrielle;0.93;vl_prec_x_parts;exact/365;1;0.0;;6;3
+cas_0983;0;;;;;0;Pléiade Horizon;FPCI;2018-03-01;1000;A1C|A1D|A2C|A2D;hebdomadaire;1.59;an_prec_plus_souscriptions;exact/360;1;0.0;;14;12
+cas_0984;0;;;;;0;Bastide Horizon II;FPCI;2017-05-01;1000;A2D|A3C|A4C|A4D;mensuelle;1.09;an_prec_plus_souscriptions;30/360;1;0.0;;8;10
+cas_0985;0;;;;;0;Equinoxe Entreprises;FPCI;2015-02-01;1000;A1C|A1D|A3D;hebdomadaire;0.91;nominal_x_parts;30/360;1;0.0;A1C:0.32;10;9
+cas_0986;0;;;;;0;Rubicon Patrimoine II;FIVG;2020-08-01;100;A4D;semestrielle;2.01;vl_prec_x_parts;30/360;1;0.0;;6;3
+cas_0987;0;;;;;0;Quartz Innovation;FPCI;2014-01-01;1000;A2C;mensuelle;1.17;actif_net_avant_frais;30/360;1;0.0;;8;1
+cas_0988;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2017-12-29;;8;Sénéchal Expansion V;FPCI;2015-12-01;1000;A1D|A2D|A3D|A4C;semestrielle;0.86;an_prec_plus_souscriptions;30/360;0;0.09;A2D:0.36;6;7
+cas_0989;1;frais_specifiques_mal_affectes;Frais propres à une catégorie imputés à une autre catégorie;2017-09-29;A3D;10;Sénéchal Entreprises III;FPCI;2017-02-01;100;A1D|A3D|A4D;trimestrielle;0.69;an_prec_plus_souscriptions;exact/360;0;0.26;A4D:0.12;5;4
+cas_0990;1;souscription_omise;Souscription du registre non prise en compte dans les parts et l'actif net;2019-10-31;A1C;5;Ménestrel Transmission;FIVG;2019-05-01;10;A1C|A2D;mensuelle;1.79;an_prec_plus_souscriptions;exact/360;0;0.25;;7;3
+cas_0991;0;;;;;0;Méridien Expansion III;FPCI;2022-03-01;1000;A3C;mensuelle;1.6;vl_prec_x_parts;exact/365;1;0.0;;7;2
+cas_0992;0;;;;;0;Ravel Patrimoine;FIVG;2020-08-01;10;A2D|A4D;mensuelle;2.26;vl_prec_x_parts;30/360;0;0.11;;10;7
+cas_0993;0;;;;;0;Alizé Transmission IV;FPCI;2015-05-01;1000;A1C;trimestrielle;2.39;actif_net_avant_frais;exact/365;0;0.21;;8;4
+cas_0994;0;;;;;0;Orféo Entreprises;FIVG;2014-03-01;10;A1D;semestrielle;0.6;vl_prec_x_parts;exact/365;1;0.15;;6;1
+cas_0995;1;assiette_frais_erronee;Assiette des frais de gestion différente du prospectus;2023-11-30;;16;Tramontane Croissance III;FIVG;2023-10-01;1000;A1C;mensuelle;2.36;actif_net_moyen;exact/365;0;0.0;;11;4
+cas_0996;1;nombre_parts_errone;Nombre de parts publié différent du registre;2019-03-29;A4C;2;Zénith Expansion;FPCI;2018-12-01;1000;A1C|A1D|A2D|A4C;mensuelle;1.71;actif_net_avant_frais;30/360;1;0.0;A1C:0.24;7;7
+cas_0997;0;;;;;0;Calliope Rendement;FPCI;2023-06-01;100;A1D|A2C|A3D|A4D;mensuelle;1.14;vl_prec_x_parts;exact/360;0;0.29;A3D:0.16;12;9
+cas_0998;0;;;;;0;Ravel Expansion V;FIVG;2014-03-01;10;A1D|A2D|A3D|A4C;mensuelle;1.63;actif_net_moyen;exact/365;1;0.0;A2D:0.66;11;13
+cas_0999;0;;;;;0;Sénéchal Avenir III;FPCI;2020-06-01;10;A1C|A2D|A3D|A4D;mensuelle;1.35;actif_net_moyen;exact/365;0;0.0;A1C:0.39;9;12
+cas_1000;0;;;;;0;Equinoxe Expansion III;FPCI;2021-04-01;10;A1C|A2D|A4C;trimestrielle;0.92;an_prec_plus_souscriptions;exact/365;1;0.0;A2D:0.76;6;4

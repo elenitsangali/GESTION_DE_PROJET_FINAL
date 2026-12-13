@@ -1,0 +1,25 @@
+# Installation :  python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+
+# --- Données et fichiers ---
+numpy>=2.0
+pandas>=2.0
+openpyxl>=3.1            # fichiers Excel
+reportlab>=4.0           # prospectus PDF synthétiques (generate_dataset.py)
+
+# --- Lecture des prospectus ---
+pymupdf>=1.24            # texte des PDF et rendu des pages pour l'OCR
+pyobjc-framework-Vision; sys_platform == "darwin"   # OCR des prospectus scannés (Apple Vision, macOS)
+pyobjc-framework-Cocoa; sys_platform == "darwin"    # « Foundation », utilisé par l'OCR
+
+# --- Modèles de langue (nouveauté v4) ---
+torch>=2.5               # calcul (utilise la puce Apple via « mps » si disponible)
+transformers>=4.45       # CamemBERT et fine-tuning
+sentence-transformers>=3.1   # modèles d'embeddings de phrases et fine-tuning contrastif
+datasets>=3.0            # requis par l'entraînement de sentence-transformers
+accelerate>=1.0          # requis par l'entraînement de transformers
+
+# --- Machine learning classique ---
+scikit-learn>=1.5
+catboost>=1.2            # ml_anomalies.py
+xgboost>=2.0             # ml_anomalies.py (Mac : brew install libomp)
+lightgbm>=4.0            # ml_anomalies.py (Mac : brew install libomp)

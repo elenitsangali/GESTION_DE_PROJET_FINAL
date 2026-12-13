@@ -1,0 +1,204 @@
+[
+ {
+  "dossier": "cas_0010 copie",
+  "fonds": "Bastide Capital III",
+  "regles": {
+   "management_fee.rate_pct": 0.72,
+   "nominal": 10.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1C",
+    "A1D",
+    "A2C",
+    "A2D",
+    "A3C",
+    "A3D"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0001",
+  "fonds": "Ravel Capital",
+  "regles": {
+   "management_fee.rate_pct": 2.07,
+   "nominal": 1000.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1D"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0002 copie",
+  "fonds": "Ménestrel Croissance IV",
+  "regles": {
+   "management_fee.rate_pct": 1.63,
+   "nominal": 1000.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": "30/360",
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "A1C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0003 copie",
+  "fonds": "Ménestrel Développement II",
+  "regles": {
+   "management_fee.rate_pct": 1.65,
+   "nominal": 100.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1C",
+    "A1D"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0004 copie",
+  "fonds": "Solstice Expansion",
+  "regles": {
+   "management_fee.rate_pct": 1.5,
+   "nominal": 100.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "A1C",
+    "A1D"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0005 copie",
+  "fonds": "Obsidienne Transmission II",
+  "regles": {
+   "management_fee.rate_pct": 1.48,
+   "nominal": 1000.0,
+   "management_fee.basis": "initial_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1C",
+    "A2C",
+    "A3C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0006",
+  "fonds": "Méridien Transmission",
+  "regles": {
+   "management_fee.rate_pct": 1.75,
+   "nominal": 10.0,
+   "management_fee.basis": "initial_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "semiannual",
+   "share_classes.codes": [
+    "A1D",
+    "A2D",
+    "A3C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0007",
+  "fonds": "Méridien Capital IV",
+  "regles": {
+   "management_fee.rate_pct": 1.1,
+   "nominal": 1000.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "weekly",
+   "share_classes.codes": [
+    "A1C",
+    "A1D",
+    "A2C",
+    "A2D"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0008",
+  "fonds": "Méridien Capital",
+  "regles": {
+   "management_fee.rate_pct": 0.5,
+   "nominal": 1000.0,
+   "management_fee.basis": "current_nav_x_units",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "semiannual",
+   "share_classes.codes": [
+    "A1D",
+    "A2C",
+    "A3D",
+    "A4C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0009 copie",
+  "fonds": "Solstice Expansion II",
+  "regles": {
+   "management_fee.rate_pct": 1.6,
+   "nominal": 10.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": "30/360",
+   "vl_schedule.frequency": "weekly",
+   "share_classes.codes": [
+    "A1C",
+    "A1D",
+    "A2C",
+    "A2D"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0011 copie",
+  "fonds": "Bastide Capital IV",
+  "regles": {
+   "management_fee.rate_pct": 0.81,
+   "nominal": 100.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1C",
+    "A1D",
+    "A2C",
+    "A2D",
+    "A3C",
+    "A3D",
+    "A4C",
+    "A4D"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0012 copie",
+  "fonds": "Horizon Participations III",
+  "regles": {
+   "management_fee.rate_pct": 1.21,
+   "nominal": 10.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "weekly",
+   "share_classes.codes": [
+    "A1C",
+    "A1D",
+    "A2C",
+    "A2D",
+    "A3C",
+    "A3D",
+    "A4C",
+    "A4D"
+   ]
+  }
+ }
+]

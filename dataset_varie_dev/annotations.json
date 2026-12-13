@@ -1,0 +1,853 @@
+[
+ {
+  "dossier": "cas_0001",
+  "fonds": "Sémaphore Transition",
+  "style": "definitions",
+  "difficultes": [
+   "style_definitions"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.65,
+   "nominal": 10000.0,
+   "management_fee.basis": "initial_nav_x_units",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0002",
+  "fonds": "Jade Ventures",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.7,
+   "nominal": 500.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "semiannual",
+   "share_classes.codes": [
+    "A2"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0003",
+  "fonds": "Atlas Innovation PME",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "ancien_taux_mentionne",
+   "distracteurs_frequence",
+   "deux_colonnes",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.92,
+   "nominal": 10000.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "I"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0004",
+  "fonds": "Hermine Mezzanine",
+  "style": "faq",
+  "difficultes": [
+   "style_faq",
+   "taux_format_pour_cent"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.89,
+   "nominal": 20.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "semiannual",
+   "share_classes.codes": [
+    "B1",
+    "P",
+    "R"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0005",
+  "fonds": "Kerguelen Santé",
+  "style": "faq",
+  "difficultes": [
+   "style_faq",
+   "taux_format_pour_cent",
+   "nominal_format_lettres",
+   "ancien_taux_mentionne",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.52,
+   "nominal": 50.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1",
+    "B1",
+    "P"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0006",
+  "fonds": "Presqu'île Selection",
+  "style": "articles",
+  "difficultes": [
+   "style_articles",
+   "modalite_rare",
+   "taux_format_pour_cent",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.24,
+   "nominal": 5000.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "daily",
+   "share_classes.codes": [
+    "A1"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0007",
+  "fonds": "Orion Infrastructures",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "taux_format_point",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.0,
+   "nominal": 10000.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "weekly",
+   "share_classes.codes": [
+    "A",
+    "R"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0008",
+  "fonds": "Cassiopée Proximité",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.9,
+   "nominal": 500.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "A1",
+    "B1",
+    "I"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0009",
+  "fonds": "Cassiopée Proximité",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "modalite_rare",
+   "taux_format_point",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.82,
+   "nominal": 1000.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "semimonthly",
+   "share_classes.codes": [
+    "B1",
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0010",
+  "fonds": "Faubourg Impact",
+  "style": "articles",
+  "difficultes": [
+   "style_articles",
+   "modalite_rare",
+   "taux_format_point",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.7,
+   "nominal": 250.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "daily",
+   "share_classes.codes": [
+    "A2",
+    "B",
+    "R"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0011",
+  "fonds": "Vauban Industrie",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "modalite_rare",
+   "nominal_format_lettres",
+   "ancien_taux_mentionne"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.1,
+   "nominal": 100.0,
+   "management_fee.basis": "current_nav_x_units",
+   "management_fee.day_count": "30/360",
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "P"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0012",
+  "fonds": "Atlas Ventures",
+  "style": "articles",
+  "difficultes": [
+   "style_articles",
+   "modalite_rare",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.7,
+   "nominal": 50.0,
+   "management_fee.basis": "current_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "weekly",
+   "share_classes.codes": [
+    "B",
+    "C",
+    "I"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0013",
+  "fonds": "Kerguelen Innovation PME",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "ancien_taux_mentionne",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.77,
+   "nominal": 1000.0,
+   "management_fee.basis": "initial_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "semiannual",
+   "share_classes.codes": [
+    "A2"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0014",
+  "fonds": "Iroise Transition",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "taux_format_point",
+   "nominal_format_lettres"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.2,
+   "nominal": 20.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "I"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0015",
+  "fonds": "Atlas Ventures",
+  "style": "faq",
+  "difficultes": [
+   "style_faq",
+   "taux_format_point",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.54,
+   "nominal": 500.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0016",
+  "fonds": "Ressac Santé",
+  "style": "faq",
+  "difficultes": [
+   "style_faq",
+   "nominal_format_eur_devant",
+   "deux_colonnes",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.75,
+   "nominal": 150.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": "30/360",
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "I"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0017",
+  "fonds": "Orion Proximité",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "modalite_rare",
+   "ancien_taux_mentionne",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.83,
+   "nominal": 250.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "annual",
+   "share_classes.codes": [
+    "A1"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0018",
+  "fonds": "Jade Transition",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "ancien_taux_mentionne",
+   "distracteurs_frequence",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.41,
+   "nominal": 10.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A",
+    "I",
+    "P"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0019",
+  "fonds": "Hermine Mezzanine",
+  "style": "definitions",
+  "difficultes": [
+   "style_definitions",
+   "modalite_rare",
+   "distracteurs_frequence",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.38,
+   "nominal": 10000.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "annual",
+   "share_classes.codes": [
+    "A2",
+    "B1"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0020",
+  "fonds": "Kerguelen Impact",
+  "style": "articles",
+  "difficultes": [
+   "style_articles",
+   "modalite_rare",
+   "nominal_format_eur_devant",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.08,
+   "nominal": 5000.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "daily",
+   "share_classes.codes": [
+    "I",
+    "P"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0021",
+  "fonds": "Kerguelen Santé",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "taux_format_points_de_base",
+   "deux_colonnes",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.8,
+   "nominal": 50.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "R"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0022",
+  "fonds": "Ysée Mezzanine",
+  "style": "definitions",
+  "difficultes": [
+   "style_definitions",
+   "modalite_rare",
+   "taux_format_pour_cent",
+   "nominal_format_lettres",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.7,
+   "nominal": 10000.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "annual",
+   "share_classes.codes": [
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0023",
+  "fonds": "Dauphiné Santé",
+  "style": "articles",
+  "difficultes": [
+   "style_articles",
+   "nominal_format_lettres",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.9,
+   "nominal": 10.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": "30/360",
+   "vl_schedule.frequency": "weekly",
+   "share_classes.codes": [
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0024",
+  "fonds": "Jade Impact",
+  "style": "faq",
+  "difficultes": [
+   "style_faq",
+   "taux_format_point",
+   "nominal_format_lettres"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.55,
+   "nominal": 1000.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": "30/360",
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "R"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0025",
+  "fonds": "Faubourg Santé",
+  "style": "faq",
+  "difficultes": [
+   "style_faq",
+   "modalite_rare",
+   "taux_format_points_de_base"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.5,
+   "nominal": 10000.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "annual",
+   "share_classes.codes": [
+    "B1"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0026",
+  "fonds": "Dauphiné Industrie",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "modalite_rare",
+   "nominal_format_lettres",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.94,
+   "nominal": 5000.0,
+   "management_fee.basis": "current_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "A",
+    "A2",
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0027",
+  "fonds": "Ressac Santé",
+  "style": "articles",
+  "difficultes": [
+   "style_articles",
+   "taux_format_point",
+   "ancien_taux_mentionne",
+   "distracteurs_frequence",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.4,
+   "nominal": 250.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "A",
+    "B",
+    "R"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0028",
+  "fonds": "Jade Mezzanine",
+  "style": "articles",
+  "difficultes": [
+   "style_articles",
+   "taux_format_pour_cent",
+   "distracteurs_frequence",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 3.08,
+   "nominal": 500.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1",
+    "B1",
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0029",
+  "fonds": "Atlas Santé",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "taux_format_point",
+   "ancien_taux_mentionne"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 0.6,
+   "nominal": 1000.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A",
+    "A2",
+    "I"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0030",
+  "fonds": "Orion Mezzanine",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "distracteurs_frequence",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.94,
+   "nominal": 10000.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "B"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0031",
+  "fonds": "Nacre Industrie",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "modalite_rare",
+   "taux_format_pour_cent",
+   "ancien_taux_mentionne",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.6,
+   "nominal": 10.0,
+   "management_fee.basis": "initial_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "semimonthly",
+   "share_classes.codes": [
+    "I",
+    "P",
+    "R"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0032",
+  "fonds": "Sémaphore Santé",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "modalite_rare",
+   "distracteurs_frequence",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.26,
+   "nominal": 1000.0,
+   "management_fee.basis": "current_nav_x_units",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "annual",
+   "share_classes.codes": [
+    "A2",
+    "B1",
+    "I"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0033",
+  "fonds": "Hermine Transition",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "distracteurs_frequence",
+   "deux_colonnes",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.1,
+   "nominal": 100.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "P"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0034",
+  "fonds": "Dauphiné Proximité",
+  "style": "definitions",
+  "difficultes": [
+   "style_definitions",
+   "distracteurs_frequence"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.79,
+   "nominal": 100.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "A1",
+    "A2",
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0035",
+  "fonds": "Kerguelen Infrastructures",
+  "style": "puces",
+  "difficultes": [
+   "style_puces",
+   "distracteurs_frequence",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.16,
+   "nominal": 1000.0,
+   "management_fee.basis": "nav_before_period_fees",
+   "management_fee.day_count": 360,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "B"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0036",
+  "fonds": "Mistral Opportunités",
+  "style": "tableau",
+  "difficultes": [
+   "style_tableau",
+   "ancien_taux_mentionne",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.33,
+   "nominal": 1000.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0037",
+  "fonds": "Faubourg Infrastructures",
+  "style": "faq",
+  "difficultes": [
+   "style_faq",
+   "deux_colonnes"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.2,
+   "nominal": 5000.0,
+   "management_fee.basis": "initial_nav_x_units",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A2"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0038",
+  "fonds": "Vauban Innovation PME",
+  "style": "definitions",
+  "difficultes": [
+   "style_definitions",
+   "nominal_format_lettres",
+   "distracteurs_frequence",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.34,
+   "nominal": 150.0,
+   "management_fee.basis": "last_nav_x_units",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "A1",
+    "A2",
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0039",
+  "fonds": "Granit Innovation PME",
+  "style": "faq",
+  "difficultes": [
+   "style_faq"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 2.8,
+   "nominal": 1000.0,
+   "management_fee.basis": "prev_nav_plus_subscriptions",
+   "management_fee.day_count": 365,
+   "vl_schedule.frequency": "monthly",
+   "share_classes.codes": [
+    "C"
+   ]
+  }
+ },
+ {
+  "dossier": "cas_0040",
+  "fonds": "Lagune Innovation PME",
+  "style": "definitions",
+  "difficultes": [
+   "style_definitions",
+   "taux_format_pour_cent",
+   "ancien_taux_mentionne",
+   "deux_colonnes",
+   "scan"
+  ],
+  "regles": {
+   "management_fee.rate_pct": 1.34,
+   "nominal": 50.0,
+   "management_fee.basis": "average_nav",
+   "management_fee.day_count": null,
+   "vl_schedule.frequency": "quarterly",
+   "share_classes.codes": [
+    "B",
+    "R"
+   ]
+  }
+ }
+]

@@ -1,0 +1,17 @@
+﻿difficulte;methode;n_docs;precision_regles;prospectus_entiers
+(tous);llm_retenu;40;0.91;0.625
+ancien_taux_mentionne;llm_retenu;11;0.927;0.727
+deux_colonnes;llm_retenu;13;0.892;0.615
+distracteurs_frequence;llm_retenu;23;0.93;0.696
+modalite_rare;llm_retenu;13;0.954;0.769
+nominal_format_eur_devant;llm_retenu;2;0.7;0.0
+nominal_format_lettres;llm_retenu;8;0.9;0.625
+scan;llm_retenu;11;0.873;0.545
+style_articles;llm_retenu;7;0.914;0.571
+style_definitions;llm_retenu;6;0.967;0.833
+style_faq;llm_retenu;8;0.825;0.375
+style_puces;llm_retenu;9;0.956;0.778
+style_tableau;llm_retenu;10;0.9;0.6
+taux_format_point;llm_retenu;8;0.9;0.625
+taux_format_points_de_base;llm_retenu;2;0.8;0.0
+taux_format_pour_cent;llm_retenu;7;0.971;0.857
